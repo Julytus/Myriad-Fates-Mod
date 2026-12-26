@@ -17,8 +17,8 @@ Mod chỉ thay đổi hình ảnh và giao diện. Chỉ số, sức chiến đ�
 
 | Tệp | Dùng cho | Bản |
 |---|---|---|
-| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Máy tính, đủ bốn phần | 1.1.14 |
-| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Điện thoại, đủ bốn phần | 1.1.14 |
+| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Máy tính, đủ bốn phần | 1.1.15 |
+| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Điện thoại, đủ bốn phần | 1.1.15 |
 
 Link GitHub báo lỗi (HTTP 503...) thì dùng link dự phòng: [máy tính](https://julytus.github.io/Myriad-Fates-Mod/chan_dung.zip), [điện thoại](https://julytus.github.io/Myriad-Fates-Mod/chan_dung-dien_thoai.zip). Từ bản 1.1.9 mod tự chuyển sang link này khi cập nhật và khi tải hình.
 
@@ -38,7 +38,7 @@ Tệp cài chỉ khoảng 3 MB. Lần đầu bật, mod tải thêm hình (137 M
 
 ### Đúng với thân phận
 
-- Trang phục theo môn phái, nghề và cảnh giới. Người lớn tuổi có nét già.
+- Trang phục theo môn phái, nghề và cảnh giới. Người lớn tuổi có nét già: qua 70% thọ nguyên, phần lớn mọi người điểm bạc, từ 85% thì bạc hẳn, nam có thêm râu. Ai dùng Định Nhan Đan hay trẻ mãi tự nhiên thì không già. Tắt được ở mục **Dung nhan già đi** trong tùy chọn (từ bản 1.1.15).
 - Tăng ni không có tóc, kể cả võ tăng gặp trong trận. Người yêu tộc mang dấu của tộc mình: tai sói, sừng giao, vảy rắn, dấu nhện...
 - Trẻ dưới 16 tuổi giữ tranh gốc.
 
@@ -260,6 +260,7 @@ Gỡ mod thì mọi hình trở về tranh gốc của game, save vẫn chơi đ
 
 ## Lịch sử
 
+- **Quỷ Cốc Dị Dung 1.1.15:** dung nhan già đi theo thọ nguyên, tắt được trong tùy chọn; hình bạn tự chọn giữ nguyên. Chưa có tác dụng với tóc của yêu tộc. Kho hình không đổi.
 - **Quỷ Cốc Dị Dung 1.1.14:** mục Công pháp bỏ hình nhân vật để mạch to hết chỗ và hiện trọn ở mọi cỡ màn máy tính; trang bị xem ở mục Vật phẩm; khuôn mặt ghép ở luồng nền nên mở Nhân mạch đỡ khựng. Kho hình không đổi.
 - **Quỷ Cốc Dị Dung 1.1.13:** kiểu viền áp dụng cho cả màn Mods và ruột cuộn giấy Nhân vật; sửa lỗi thẻ người bị mất viền phải. Kho hình không đổi.
 - **Quỷ Cốc Dị Dung 1.1.12:** thêm sáu kiểu viền cho bảng và nút, chọn ở mục Kiểu viền trong tùy chọn; mặc định vẫn là mực vàng. Kho hình không đổi.

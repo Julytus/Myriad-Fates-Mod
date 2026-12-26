@@ -1,15 +1,15 @@
 {
- "ban": "1.1.14",
- "vi": "Mục Công pháp bỏ hình nhân vật để mạch to hết chỗ, dễ xếp hơn, vừa mọi cỡ màn. Mở Nhân mạch hiện mặt nhanh hơn, đỡ khựng.",
- "en": "Techniques no longer shows the character, so the meridian grid fills the space, is easier to arrange and fits every screen size. Faces in Connections appear sooner with less stutter.",
+ "ban": "1.1.15",
+ "vi": "Dung nhan già đi: qua 70% thọ nguyên, phần lớn mọi người điểm bạc, từ 85% thì bạc hẳn, nam có thêm râu. Ai dùng Định Nhan Đan hay trẻ mãi tự nhiên thì không già. Tắt được trong tùy chọn.",
+ "en": "Faces grow old: past 70% of their lifespan most people start to grey, and from 85% their hair turns white, with beards on men. Those with a frozen face stay young. Can be turned off in the options.",
  "goi": {
   "chan_dung.zip": [
-   3467025,
-   "80bb1706732f2f05f27e135f5594e7a1a6936c492d489c11f05ede0968d7491d"
+   3468416,
+   "683881233399645e450a6948e6e5cb317069289467cf6f6e73fb142e80096869"
   ],
   "chan_dung-dien_thoai.zip": [
-   3465514,
-   "57e0cdc6ab668b60fc90d9ea798ecc47e8d62ff5ff83efd1e5a214eabed5f8ea"
+   3466905,
+   "695d5435fe1e744b2952e95e881739d03254373a3bb89880ef0db058f9535101"
   ]
  }
 }

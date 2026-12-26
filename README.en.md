@@ -17,8 +17,8 @@ The mod changes only the art and the interface. Stats, combat strength, cultivat
 
 | File | For | Version |
 |---|---|---|
-| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Desktop, all four parts | 1.1.14 |
-| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Phone, all four parts | 1.1.14 |
+| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Desktop, all four parts | 1.1.15 |
+| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Phone, all four parts | 1.1.15 |
 
 If the GitHub links fail (HTTP 503 and the like), use the backup links: [desktop](https://julytus.github.io/Myriad-Fates-Mod/chan_dung.zip), [phone](https://julytus.github.io/Myriad-Fates-Mod/chan_dung-dien_thoai.zip). From version 1.1.9 the mod switches to them by itself for updates and for its art files.
 
@@ -40,7 +40,7 @@ The screenshots show the game in Vietnamese. The mod also has English text, see 
 
 ### True to who they are
 
-- Outfits follow sect, trade and realm. Older people look older.
+- Outfits follow sect, trade and realm. Older people look older: past 70% of their lifespan most people start to grey, and from 85% their hair turns white, with beards on men. Those with a frozen face stay young. Turn it off under **Faces grow old** in the options (from 1.1.15).
 - Monks and nuns have no hair, including warrior monks you fight. People of the beast tribes carry the marks of their tribe: wolf ears, jiao horns, snake scales, a spider mark and so on.
 - Children under 16 keep the original art.
 
@@ -262,6 +262,7 @@ All art goes back to the game's original, and your saves still work.
 
 ## Changelog
 
+- **Guigu Visuals 1.1.15:** faces grow old with lifespan, can be turned off in the options; looks you picked yourself stay as they are. Beastfolk hair does not change yet. Art files are unchanged.
 - **Guigu Visuals 1.1.14:** Techniques no longer shows the character, so the meridian grid fills the space and fits whole on every desktop screen size; equipment stays under Items; faces are composed in a background thread, so Connections opens with less stutter. Art files are unchanged.
 - **Guigu Visuals 1.1.13:** the chosen frame also covers the Mods screen and the inside of the Character scroll; fixed people cards missing their right border. Art files are unchanged.
 - **Guigu Visuals 1.1.12:** six new frames for panels and buttons, chosen under Panel and button frame in the options; ink and gold is still the default. Art files are unchanged.
