@@ -95,5 +95,67 @@
  "CT": {
   "0": "Khi nào người quay lại?",
   "1": "Đường xa, người bảo trọng."
+ },
+ "DC": {
+  "0": "(Vẫn tiến vào, đưa đan cho cô)",
+  "1": "Được. Ta đợi tỷ."
+ },
+ "DC2": {},
+ "TD6": {
+  "0": "Tỷ đứng gần hơn rồi.",
+  "1": "(Giả vờ không để ý)"
+ },
+ "XN": {
+  "0": "(Mua hai xiên, đưa cô một)",
+  "1": "Vậy mình đi tiếp."
+ },
+ "TB": {
+  "0": "Lần đầu đấy.",
+  "1": "Tỷ uống cùng ta nhé?"
+ },
+ "CD": {
+  "0": "Vì người.",
+  "1": "Vì trà."
+ },
+ "BK": {
+  "0": "Hay là chiêu này đẹp hơn?",
+  "1": "Ta sai rồi. Làm lại nhé."
+ },
+ "TH": {
+  "0": "(Chia cho bà nửa cái bánh)",
+  "1": "Hay là người về họp đi."
+ },
+ "NT": {
+  "0": "Sao chúng đứng xa thế?",
+  "1": "Người bên trái giống ta."
+ },
+ "DK": {
+  "0": "Ta sẽ mặc mãi.",
+  "1": "Hơi lệch thật."
+ },
+ "MN": {
+  "0": "Sao tỷ không nói sớm?",
+  "1": "Sư phụ biết chưa?"
+ },
+ "NC": {
+  "0": "Ta tới thì cần gì cớ.",
+  "1": "Vậy để ta nhận thua."
+ },
+ "HN": {
+  "0": "Vậy chiếc này để cầu cho người sống lâu.",
+  "1": "Để ta vớt lên."
+ },
+ "DU": {
+  "0": "Ta ước năm sau lại được ngồi đây.",
+  "1": "Ta không tin mấy thứ này."
+ },
+ "LK": {},
+ "AT.doi_tra": {
+  "0": "Ta đợi.",
+  "1": "Hay để ta nhóm lửa?"
+ },
+ "AT": {
+  "0": "Miếng ngọc của tỷ là của Khuynh Thành. Sư phụ đã trộm nó để cứu người.",
+  "1": "Không có gì đâu."
  }
 }
