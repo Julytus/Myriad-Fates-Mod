@@ -17,8 +17,8 @@ Mod chỉ thay đổi hình ảnh và giao diện. Chỉ số, sức chiến đ�
 
 | Tệp | Dùng cho | Bản |
 |---|---|---|
-| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Máy tính, đủ bốn phần | 1.1.15 |
-| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Điện thoại, đủ bốn phần | 1.1.15 |
+| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Máy tính, đủ bốn phần | 1.1.16 |
+| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Điện thoại, đủ bốn phần | 1.1.16 |
 
 Link GitHub báo lỗi (HTTP 503...) thì dùng link dự phòng: [máy tính](https://julytus.github.io/Myriad-Fates-Mod/chan_dung.zip), [điện thoại](https://julytus.github.io/Myriad-Fates-Mod/chan_dung-dien_thoai.zip). Từ bản 1.1.9 mod tự chuyển sang link này khi cập nhật và khi tải hình.
 
@@ -249,6 +249,11 @@ Dùng chung được với mod đổi màu giao diện như Thiên Hạ Họa C�
 
 Gỡ mod thì mọi hình trở về tranh gốc của game, save vẫn chơi được.
 
+Hình đã tải nằm riêng trong máy (137 MB trên máy tính, 92 MB trên điện thoại), nên dọn trước khi gỡ (từ bản 1.1.16):
+
+1. Trong tùy chọn của mod, bật **Xóa kho hình** rồi tải lại game.
+2. Khi game báo đã xóa kho hình, gỡ mod trong màn Mods.
+
 ## Giới hạn đã biết
 
 - Màn Mod của game không dịch được tên và mô tả mod, nên hai chỗ đó ghi sẵn cả tiếng Việt lẫn tiếng Anh.
@@ -260,6 +265,7 @@ Gỡ mod thì mọi hình trở về tranh gốc của game, save vẫn chơi đ
 
 ## Lịch sử
 
+- **Quỷ Cốc Dị Dung 1.1.16:** tắt Hình trọn thì phần hình đó được xóa khỏi máy; thêm mục Xóa kho hình để dọn trước khi gỡ mod; từ nay thêm hình thì chỉ phải tải phần mới. Kho hình không đổi.
 - **Quỷ Cốc Dị Dung 1.1.15:** dung nhan già đi theo thọ nguyên, tắt được trong tùy chọn; hình bạn tự chọn giữ nguyên. Chưa có tác dụng với tóc của yêu tộc. Kho hình không đổi.
 - **Quỷ Cốc Dị Dung 1.1.14:** mục Công pháp bỏ hình nhân vật để mạch to hết chỗ và hiện trọn ở mọi cỡ màn máy tính; trang bị xem ở mục Vật phẩm; khuôn mặt ghép ở luồng nền nên mở Nhân mạch đỡ khựng. Kho hình không đổi.
 - **Quỷ Cốc Dị Dung 1.1.13:** kiểu viền áp dụng cho cả màn Mods và ruột cuộn giấy Nhân vật; sửa lỗi thẻ người bị mất viền phải. Kho hình không đổi.

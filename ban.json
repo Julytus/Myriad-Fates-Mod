@@ -1,15 +1,15 @@
 {
- "ban": "1.1.15",
- "vi": "Dung nhan già đi: qua 70% thọ nguyên, phần lớn mọi người điểm bạc, từ 85% thì bạc hẳn, nam có thêm râu. Ai dùng Định Nhan Đan hay trẻ mãi tự nhiên thì không già. Tắt được trong tùy chọn.",
- "en": "Faces grow old: past 70% of their lifespan most people start to grey, and from 85% their hair turns white, with beards on men. Those with a frozen face stay young. Can be turned off in the options.",
+ "ban": "1.1.16",
+ "vi": "Gọn máy hơn: tắt Hình trọn thì phần hình đó (khoảng 32 MB) được xóa. Thêm mục Xóa kho hình để dọn sạch trước khi gỡ mod. Từ nay thêm hình mới chỉ phải tải phần mới.",
+ "en": "Uses less space: turning off Full art deletes its pictures (about 32 MB). New Delete pictures option to clean up before removing the mod. From now on, new pictures only download what changed.",
  "goi": {
   "chan_dung.zip": [
-   3468416,
-   "683881233399645e450a6948e6e5cb317069289467cf6f6e73fb142e80096869"
+   3469040,
+   "c2fa13a5994b14baa9318973c0204911c5a2dd2348db8a372b78cb6e55f70f5e"
   ],
   "chan_dung-dien_thoai.zip": [
-   3466905,
-   "695d5435fe1e744b2952e95e881739d03254373a3bb89880ef0db058f9535101"
+   3467528,
+   "1265b735496b42ea25b8dc58b5d8685f9799009f475f1c98f7e5db36c8962570"
   ]
  }
 }
