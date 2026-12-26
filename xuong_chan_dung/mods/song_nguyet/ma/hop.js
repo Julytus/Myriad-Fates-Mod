@@ -11,7 +11,7 @@ let canhNay; // cảnh đang mở, để người ấy mặc đúng áo của c�
 export const datCanh = (sk) => { canhNay = sk; };
 export function dien(cau) {
   const r = kiep(), d = duLieu(r), ta = r.nhanVat;
-  const bien = { han: ta.gioiTinh === 'nu' ? 'muội ấy' : 'hắn', noi: d.truyen && cau.includes('{noi}') && tenTong(r, noiHen('ll')), thanh: d.truyen && cau.includes('{thanh}') && tenTong(r, noiHen('thanh')), ta: ta.ten, tong: tenTong(r, tongTruyen(r)) ?? 'bản tông', que: tenTong(r, d.que) ?? 'tông ta', cong_phap: (d.tang && tenVat(d.tang)) || 'Vô Danh Tâm Pháp' };
+  const bien = { han: ta.gioiTinh === 'nu' ? 'muội ấy' : 'hắn', noi: d.truyen && cau.includes('{noi}') && tenTong(r, noiHen('ll')), thanh: d.truyen && cau.includes('{thanh}') && tenTong(r, noiHen('thanh')), ta: ta.ten, tong: tenTong(r, tongTruyen(r)) ?? 'bản tông', que: tenTong(r, d.que) ?? 'tông ta', tong_kt: tenTong(r, r.npc?.[d.kt]?.que) ?? 'tông bên', cong_phap: (d.tang && tenVat(d.tang)) || 'Vô Danh Tâm Pháp' };
   return cau.replace(/\{(\w+)\}/g, (_, k) => bien[k] ?? '');
 }
 /** Đồng môn góp chuyện: người trẻ nhất đang ở tông của người chơi, không phải người của cốt truyện hay đối thủ. */

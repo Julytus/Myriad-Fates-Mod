@@ -12,7 +12,6 @@
 | `truyen/chuong_<n>.js` | Cốt truyện, mỗi chương một tệp |
 | `truyen/tham_tuyet_dao.js` | Cửa khóa, bị đuổi khi tới thăm lúc cô không có chuyện |
 | `truyen/nhan_vat.js` | Nhân vật: tên, hình, áo theo cảnh, bậc, màu |
-| `truyen/loi_beta.js` | Lời của hai người bản beta 0.2, chỉ dùng cho kiếp cũ |
 | `ma/` | Mã theo việc, xem bảng dưới |
 | `tranh/`, `tieng/`, `hinh/` | Thẻ tranh (webp 1120x700), giọng (mp3), hình cả người đóng gói |
 
@@ -23,9 +22,10 @@
 | `tien_trinh.js` | Cảnh nào đang mở, ở đâu, đã đủ ngày chưa |
 | `noi_hen.js` | Vùng hoang lịch luyện, tòa thành chương 2 |
 | `chay_truyen.js` | Chạy một cảnh từng bước |
-| `chay_beta.js` | Trò chuyện của bản beta |
+| `bo_cu.js` | Xóa hai nhân vật của bản beta 0.2 khỏi kiếp cũ |
 | `luc_hien.js` | Chọn lúc tự mở khung |
 | `hop.js`, `hop.css` | Khung đối thoại |
+| `duyen.js` | Khóa Kết giao, Tỏ lòng, Ngỏ ý với ba người tới khi truyện cho phép; mở bằng `mo_duyen` trong `nhan_vat.js` |
 | `tang.js` | Chọn công pháp Khuynh Thành tặng ở `CT` |
 | `cap_nhat.js`, `nhac.js` | Tự cập nhật từ `ban.json` trên nhánh, thẻ nhắc |
 | `hinh.js`, `giong.js`, `dau.js` | Hình người, phát giọng, dấu "!" trên bản đồ |

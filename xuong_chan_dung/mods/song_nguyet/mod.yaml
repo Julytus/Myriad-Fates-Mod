@@ -1,16 +1,16 @@
 id: song_nguyet
 name: Song Nguyệt
-version: 0.3.2
+version: 0.4.0
 api_version: 1
 author: Julytus
 description: |
   Cốt truyện có lồng tiếng về hai người phụ nữ cùng mang hàn thể. Mộ Tuyết Dao, đại đệ tử của tông bạn, bắt ai cũng phải đứng cách cô ba bước. Cơ Khuynh Thành, đại trưởng lão tông bên, đi tới đâu người ta tránh tới đó. Hai mươi năm trước, cả một tòa thành chết trong một đêm, và chuyện ấy dính tới cả hai.
-  Bản này có 23 sự kiện, từ ngày nhập môn tới lúc Khuynh Thành từ biệt; mạch truyện sẽ còn viết tiếp. Gia nhập tông môn là gặp Tuyết Dao, đang ở sẵn trong tông thì về tông là gặp; rời tông rồi truyện vẫn tiếp tục ở tông của cô. Lên Trúc Cơ thì truyện mở tiếp, mỗi cảnh cách nhau vài ngày tới vài tháng. Ai đang có chuyện thì có dấu "!" trên bản đồ và trong cột Trước mắt.
-  Lựa chọn của bạn được lưu trong kiếp, cập nhật mod không mất. Kiếp đã chơi bản 0.2 vẫn giữ hai nhân vật cũ, muốn chơi truyện này thì sang kiếp mới.
-  Không sửa luật hay cân bằng, không khóa Tỉ thí. Phần thưởng duy nhất là một công pháp có sẵn của game ở cuối truyện. Có Quỷ Cốc Dị Dung thì hiện hình cả người, có cử động.
+  Bản này có 39 sự kiện, từ ngày nhập môn tới lúc bạn biết miếng ngọc trên cổ Tuyết Dao là của ai; mạch truyện sẽ còn viết tiếp. Gia nhập tông môn là gặp Tuyết Dao, đang ở sẵn trong tông thì về tông là gặp; rời tông rồi truyện vẫn tiếp tục ở tông của cô. Lên Trúc Cơ thì truyện mở tiếp, tới Trúc Cơ Đại viên mãn thì mở nửa sau, mỗi cảnh cách nhau vài ngày tới vài tháng. Ai đang có chuyện thì có dấu "!" trên bản đồ và trong cột Trước mắt.
+  Lựa chọn của bạn được lưu trong kiếp, cập nhật mod không mất. Kiếp đã chơi bản 0.2: hai nhân vật cũ được gỡ khỏi kiếp, rồi gặp Mộ Tuyết Dao như kiếp mới.
+  Ba nhân vật của truyện tạm chưa kết giao, tỏ lòng hay thành đạo lữ được; ai đã lỡ kết thì về lại Quen biết, hảo cảm giữ nguyên. Ngoài ra không sửa luật hay cân bằng, không khóa Tỉ thí. Phần thưởng duy nhất là một công pháp có sẵn của game. Có Quỷ Cốc Dị Dung thì hiện hình cả người, có cử động.
   Hình của Quỷ Cốc Bát Hoang, thuộc về nhà phát triển game đó; vài tranh và phần lớn giọng do AI tạo. Mod chia sẻ miễn phí, không bán.
 
-  EN: A voiced story (Vietnamese text, Chinese voice) about two women born with a freezing body: your sect's senior disciple, who keeps everyone three steps away, and the grand elder of a nearby sect, whom everyone avoids. 23 scenes so far, more to come. It starts when you join a sect and continues from Foundation Establishment. Choices are saved in your life and survive updates. No rule changes; Sparring stays open.
+  EN: A voiced story (Vietnamese text, Chinese voice) about two women born with a freezing body: your sect's senior disciple, who keeps everyone three steps away, and the grand elder of a nearby sect, whom everyone avoids. 39 scenes so far, more to come. It starts when you join a sect and continues from Foundation Establishment. Choices are saved in your life and survive updates. The three story characters cannot be befriended or courted yet; existing bonds with them return to acquaintance. No other rule changes; Sparring stays open.
 options:
   - key: tieng
     label: Lồng tiếng · Voice

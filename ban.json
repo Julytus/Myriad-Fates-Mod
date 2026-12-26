@@ -1,11 +1,11 @@
 {
- "ban": "0.3.2",
- "vi": "Mộ Tuyết Dao ở Trúc Cơ Hậu kỳ; ba nhân vật tự lên cảnh giới theo năm tháng và theo bạn; sửa lỗi hiện tuổi thọ quá cao.",
- "en": "Mộ Tuyết Dao is now at late Foundation Establishment. The three characters advance with time and with you. Fixed their inflated lifespans.",
+ "ban": "0.4.0",
+ "vi": "16 sự kiện mới, từ Trúc Cơ Đại viên mãn. Chưa thể kết giao hay cưới ba nhân vật truyện: ai đã kết thì về Quen biết, giữ hảo cảm. Hai nhân vật bản 0.2 bị gỡ khỏi kiếp cũ.",
+ "en": "16 new scenes from peak Foundation. The three story characters can't be befriended or wed yet; existing bonds reset, affection kept. The two 0.2 characters are removed from old lives.",
  "goi": {
   "song_nguyet.zip": [
-   5163376,
-   "e2b4bed9716d2337784220d4cf0f9833dd360876541abdf66838e747c13d4289"
+   5867978,
+   "3224021a73014d8708567a784995baac36c21abfd35e61a3d6a5c3fedc1f9a73"
   ]
  }
 }

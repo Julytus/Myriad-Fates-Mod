@@ -29,21 +29,8 @@ export function hanhGap(ctx, a, h) {
     for (const ai of ['td', 'mo']) { const n = ctx.run.npc[d[ai]]; if (!n || (doi && !n.song)) d[ai] = taoNguoi(ctx, h, F, ai, toi); else if (doi && n.que !== toi) { F.placeInFaction(ctx, d[ai], toi, NGUOI[ai].bac); n.que = n.home = n.noiGap = toi; } }
     d.tong = toi; h.setData(d); return giuThongBao(ctx, a);
   }
-  if (h.data()?.suong || h.data()?.truyen || typeof slot !== 'string') return giuThongBao(ctx, a);
-  const F = tt.src['core/world/faction'], d = { da: {}, luot: {} };
-  if (!a.cu) { h.setData({ truyen: 1, tong: slot, td: taoNguoi(ctx, h, F, 'td', slot), mo: taoNguoi(ctx, h, F, 'mo', slot), xong: {} }); return giuThongBao(ctx, a); } // cu: chỉ bài thử dùng, để dựng lại kiếp của bản beta
-  d.suong = taoNguoi(ctx, h, F, 'suong', slot);
-  const khac = tongKhac(ctx, F, slot, h);
-  if (khac) { d.dao = taoNguoi(ctx, h, F, 'dao', khac); d.que = khac; }
-  h.setData(d);
-  return giuThongBao(ctx, a);
-}
-/** Ghi đã nói cảnh nào: gap thì không lặp lại, chuyện thường thì lần sau đổi câu khác. */
-export function hanhNoi(ctx, a, h) {
-  const d = JSON.parse(JSON.stringify(h.data() ?? {}));
-  if (!d.suong) return giuThongBao(ctx, a);
-  if (a.canh === 'gap') (d.da ??= {})[a.ai] = 1; else (d.luot ??= {})[a.ai] = (d.luot[a.ai] ?? 0) + 1;
-  h.setData(d);
+  if (h.data()?.suong || h.data()?.dao || h.data()?.truyen || typeof slot !== 'string') return giuThongBao(ctx, a);
+  const F = tt.src['core/world/faction']; h.setData({ ...h.data(), truyen: 1, tong: slot, td: taoNguoi(ctx, h, F, 'td', slot), mo: taoNguoi(ctx, h, F, 'mo', slot), xong: {} });
   return giuThongBao(ctx, a);
 }
 

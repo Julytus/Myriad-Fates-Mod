@@ -53,7 +53,7 @@ export default {
       ] },
     ],
   },
-  // Tuyết Dao không hôn mê: từ hôm trở về cô tự nhốt mình vì bệnh hàn khí. Xong cảnh này thì chuyện của cô đóng băng tới khi người chơi lên Trúc Cơ: lúc nào cũng tới thăm được, lần nào cũng bị đuổi (DUOI). Cảnh kế tiếp của cô phải đòi nhanVat.canhGioi >= 2. (Julytus chốt 25/12/2026)
+  // Tuyết Dao không hôn mê: từ hôm trở về cô tự nhốt mình vì bệnh hàn khí. Xong cảnh này thì chuyện của cô đóng băng tới DC (Trúc Cơ Đại viên mãn, chuong_5.js): lúc nào cũng tới thăm được, lần nào cũng bị đuổi (DUOI). (Julytus chốt 26/12/2026)
   TD5: { // xong.TD5: 0 là đã nói "Ta không sợ"
     ten: 'Trước cửa phòng', ai: 'td', sau: 'KT1', nghi: 15 / 365, an: 1, dong: 'Tới phòng Mộ Tuyết Dao',
     buoc: [

@@ -1,4 +1,4 @@
-// Chương 5: những ngày Khuynh Thành ở lại. Cách viết một bước: đầu index.js.
+// Chương 5: những ngày Khuynh Thành ở lại, rồi chuyện của Tuyết Dao mở lại (từ DC). Cách viết một bước: đầu index.js.
 export default {
   // Bỏ cảnh 5.1 Lời ghi giả (Julytus chốt 25/12/2026).
   KT5: {
@@ -126,6 +126,64 @@ export default {
       { noi: ['kt', 'Cầm lấy. Ở đây ai cũng tránh ta, chỉ có ngươi ngày nào cũng tới.'] },
       { noi: ['kt', 'Câu hỏi hôm nay, ta để dành. Lần sau gặp, ngươi phải trả lời thật.'] },
       { tranh: 'ct_b', ke: 'Bà đi rồi. Chén trà bà để lại cho bạn, lần đầu tiên vẫn còn ấm.', nut: 'Uống hết' },
+    ],
+  },
+  // Nửa sau chương 5, chuyện của Tuyết Dao mở lại: người chơi phải từ Trúc Cơ Đại viên mãn trở lên (Julytus chốt 26/12/2026)
+  DC: { // nút 0 dùng viên Ôn Dương Đan của DG, nút 1 thì còn giữ (xong.DC === 1 là còn đan). Không cho hai người nắm tay: để dành cho lời hẹn ở TD9
+    ten: 'Đêm cửa mở', ai: 'td', sau: 'CT', nghi: 2 / 12, canh_gioi: 2, tieu: 3,
+    buoc: [
+      { tranh: 'td5a', ke: 'Cửa vẫn khóa. Sương trắng tràn ra từ khe cửa, dày hơn lần trước.', nut: 'Lại gần' },
+      { ta: 'Tình trạng của sư tỷ sao rồi?', an: 1 },
+      { noi: ['td', 'Ta cần một đoạn thời gian nữa. Ngươi đừng tiến vào.', 'td_dc'], an: 1, zh: '我还需要一段时间。你别进来。', cach: '年轻女子，声音清冷虚弱，隔着门，强忍着痛' },
+      { an: 1, hoi: [
+        { ma: 0, chu: '(Vẫn tiến vào, đưa đan cho cô)', than: 1, roi: [
+          { tranh: 'dc_b', ke: 'Bạn đẩy cửa. Bão tuyết ập vào mặt, bạn lần từng bước.', nut: 'Đi tiếp' },
+          { tranh: 'td5d', ke: 'Cô co người trong góc, môi tái nhợt.', nut: 'Lại gần' },
+          { noi: ['td', 'Ta đã bảo đừng vào…'] },
+          { ta: 'Tỷ uống đi. Uống xong rồi hẵng mắng.' },
+          { noi: ['td', '…Ôn Dương Đan? Ngươi lấy đâu ra?'] },
+          { ta: 'Có người mua cho tỷ.' },
+          { tranh: 'dc_c', ke: 'Gió lặng dần. Trên cổ cô có một miếng ngọc, lúc sáng lúc tắt.', nut: 'Nhìn kỹ' },
+          { ta: '(Miếng ngọc này… là thứ đại trưởng lão đang tìm.)', tham: 1 },
+          { noi: ['td', '…Sao ngươi không bao giờ chịu nghe lời ta?'] },
+        ] },
+        { ma: 1, chu: 'Được. Ta đợi tỷ.', roi: [{ noi: ['td', '…'], an: 1 }] },
+      ] },
+    ],
+  },
+  DC2: { // chỉ có khi ở DC đã chịu đợi: sáu tháng sau cô tự ra
+    ten: 'Cửa tự mở', ai: 'td', sau: 'DC', neu: ['DC', 1], nghi: 6 / 12,
+    buoc: [
+      { tranh: 'dc_d', ke: 'Sáng sớm, cửa phòng mở. Cô đứng ở bậc cửa, gầy đi nhiều.', nut: 'Bước tới' },
+      { noi: ['td', 'Ta ra rồi.', 'td_dc2'], zh: '我出来了。', cach: '年轻女子，声音清冷，虚弱但平静，带一点温柔' },
+      { ta: 'Sáu tháng. Tỷ có biết ta đợi bao lâu không?' },
+      { noi: ['td', 'Biết. Ngày nào ta cũng nghe tiếng bước chân ngươi.'] },
+      { tranh: 'dc_c', ke: 'Gió hất mái tóc cô sang bên. Trên cổ cô, một miếng ngọc sáng lên, rồi mờ đi.', nut: 'Nhìn kỹ' },
+      { ta: '(Miếng ngọc này… là thứ đại trưởng lão đang tìm.)', tham: 1 },
+    ],
+  },
+  TD6: { // một tháng sau DC (đã đưa đan) hoặc sau DC2 (đã đợi). Người chơi biết miếng ngọc mà chưa nói ra. Vẫn chưa nắm tay
+    ten: 'Hai bước', ai: 'td', sau: 'DC2', nghi: 1 / 12,
+    buoc: [
+      { tranh: 'td6a', ke: 'Sân luyện kiếm, sáng sớm. Cô tra kiếm vào vỏ, đi về phía bạn, rồi dừng lại.', nut: 'Nhìn cô' },
+      { ta: '(Hai bước. Trước giờ tỷ ấy luôn đứng cách ba bước.)', tham: 1 },
+      { neu: ['DC', 0], noi: ['td', 'Viên đan đó đắt lắm, đúng không?', 'td_6a'], zh: '那颗丹药，很贵吧？', cach: '年轻女子，声音清冷，平静，略带关心' },
+      { neu: ['DC', 0], ta: 'Tỷ khỏe là được.' },
+      { neu: ['DC', 0], noi: ['td', 'Lần sau ta bảo đừng vào thì đừng vào.'] },
+      { neu: ['DC', 0], ta: 'Lần sau ta vẫn vào.' },
+      { neu: ['DC', 1], noi: ['td', 'Sáu tháng đó, sao ngươi không hỏi ta câu nào?', 'td_6b'], zh: '那六个月，你怎么一句都没问过我？', cach: '年轻女子，声音清冷，平静，略带委屈' },
+      { neu: ['DC', 1], ta: 'Tỷ bảo đợi thì ta đợi.' },
+      { neu: ['DC', 1], noi: ['td', '…Ngốc. Có lúc ta đã mong ngươi gõ cửa thêm một lần.'] },
+      { noi: ['td', 'Nhìn gì? Có gì muốn nói thì nói đi.'] },
+      { hoi: [
+        { ma: 0, chu: 'Tỷ đứng gần hơn rồi.', than: 1, roi: [
+          { noi: ['td', '…Ngươi đếm sai rồi.'] },
+          { ta: 'Vậy để ta đếm lại. Một, hai…' },
+          { noi: ['td', 'Không được đếm.'] },
+        ] },
+        { ma: 1, chu: '(Giả vờ không để ý)', roi: [{ noi: ['td', 'Không có gì thì luyện kiếm đi.'] }] },
+      ] },
+      { tranh: 'td6b', ke: 'Cô quay đi luyện kiếm tiếp. Suốt buổi sáng, khoảng cách ấy vẫn là hai bước.', nut: 'Luyện cùng cô' },
     ],
   },
 };

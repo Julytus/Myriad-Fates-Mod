@@ -20,6 +20,7 @@ export async function moTruyen(sk) {
     const buoc = tatCa.filter(hop1);
     for (const [k, b] of buoc.entries()) {
       if (h.xong()) return;
+      if (!b.tranh) h.goc.classList.toggle('an', !!(T.an || b.an));
       if (b.tranh) {
         let ds = b.hoi ?? [{ chu: b.nut, roi: [] }];
         for (;;) { // nút lai: nghe xong thì quay về thẻ, nút ấy không còn

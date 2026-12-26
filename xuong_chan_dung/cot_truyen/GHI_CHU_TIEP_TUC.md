@@ -4,8 +4,8 @@ Chỗ nào để gì, cách thêm cảnh, cách thử: `../SO_DO.md`.
 
 ## Đang ở đâu
 - Bản đã phát hành: **0.3.0** (25/12/2026), từ 1.1 tới CT, 23 sự kiện. Cách phát hành: `../SO_DO.md`.
-- Tiếp theo (chưa bàn): cảnh ngắn của sư tỷ giữa 1.1 và Trúc Cơ; nửa sau chương 5.
-- Kiếp mới có cốt truyện; kiếp bắt đầu từ bản 0.2.0 giữ hai nhân vật cũ.
+- Đang làm: nửa sau chương 5 (mục cuối). Chưa bàn: cảnh ngắn của sư tỷ giữa 1.1 và Trúc Cơ.
+- Kiếp mới có cốt truyện; kiếp bắt đầu từ bản 0.2.0 thì hai nhân vật cũ bị xóa, rồi gặp Tuyết Dao như kiếp mới.
 
 ## Đã chốt
 - Lời kể 1–2 câu chỉ nằm trong thẻ tranh; khung đối thoại chỉ có lời nói. Hai nhân vật đứng yên. Không có vòng trang trí sau lưng.
@@ -110,4 +110,45 @@ Tóc đen dài xõa, búi nhỏ có mũ bạc, áo trắng cổ kín, tay dài. 
 - `DG`: bà mua viên Ôn Dương Đan cho người chơi mang về cho sư tỷ, trong khi bà cũng cần nó. Viên đan **người chơi còn giữ**, để dành cho một sự kiện sau (Tuyết Dao phát bệnh nguy cấp); chỉ có trong truyện, không thành vật phẩm. Đã xong `DG` là đang có đan.
 - `CT`: "Câu hỏi hôm nay, ta để dành. Lần sau gặp, ngươi phải trả lời thật." Lần gặp lại phải dùng câu này. Bà đã thôi ý định gặp Tuyết Dao.
 - Tranh lấy từ QCBH, dựng bằng `cong_cu_song_nguyet/tranh_c5.py`. Chơi thử: `choi_thu/hoi_den.bat`, `dau_gia.bat`, `chia_tay.bat`.
-- Còn lại của chương 5 (Tuyết Dao ra khỏi phòng, 5.3, TD7, 5.4) chưa bàn.
+- Còn lại của chương 5: xem mục cuối.
+
+## Chương 5, nửa sau (từ 26/12/2026)
+
+- **Julytus chốt:** chuyện của Tuyết Dao chỉ mở lại khi người chơi từ **Trúc Cơ Đại viên mãn** trở lên (`canh_gioi: 2, tieu: 3`), cách `CT` hai tháng. Mốc này thay cho mọi chỗ "chờ Trúc Cơ" ở trên. Cảnh đầu là `DC` Đêm cửa mở, hai ngả (lời đã duyệt): nút 0 vẫn tiến vào, đưa Ôn Dương Đan (hết đan, +1 thân); nút 1 chịu đợi, **còn giữ đan** (`xong.DC === 1`), cô không nói gì, sáu tháng sau tự ra (`DC2` Cửa tự mở). Cả hai ngả đều thấy miếng ngọc trên cổ cô. Mộ trưởng lão không có mặt.
+- `DC`, `DC2` đã nối vào `truyen/`, chưa phát hành, đã có giọng (`td_dc`, `td_dc2`, 26/12/2026). Tranh lấy từ QCBH (`tranh_c5.py`), cửa và trong phòng dùng lại `td5a`, `td5d`. Không cho hai người nắm tay: để dành cho TD9. Chơi thử: `choi_thu/dem_cua_mo.bat`. Thử: `bash kich_ban/chay.sh dc`. Tranh miếng ngọc `dc_c` làm bằng Gemini theo `prompt_dc.md` (áo kín cổ), giữ ánh xanh của ngọc.
+- Trước `DC`, chưa đủ cảnh giới thì câu đuổi đầu tiên là "Chưa tới Trúc Cơ Đại viên mãn thì đừng bước qua cửa này." (`duoi_cg`, không giọng). Julytus dặn chưa phát hành (26/12/2026).
+- `TD6` Hai bước (lời đã duyệt): một tháng sau `DC` (ngả đưa đan) hoặc `DC2` (ngả đợi), lời đầu khác theo ngả. Người chơi biết miếng ngọc mà chưa nói ra. Giọng `td_6a`, `td_6b`. Tiếp theo: Mộ trưởng lão tìm tới (Lời khẩn cầu).
+- Tới thăm sau `DC`: đã đưa đan thì gặp cảnh nhỏ `ngu`; chịu đợi thì `cho` (đáp qua cửa) tới `DC2`, sau đó là câu của game. Từ `TD6` thì luôn là câu của game.
+- **Đề xuất, Julytus chưa chốt:** bỏ 5.2, 5.3; tiếp theo là Lời khẩn cầu (5.4), Ấm trà đóng băng (TD7), Cuốn sổ tên (KT7, bà quay lại hỏi câu để dành). Hứa giữ kín cho Mộ trưởng lão thì truyện vẫn đi tiếp, tính là lừa Tuyết Dao. Hai bát thuốc (TL1) dời sang chương 7.
+
+## Kỉ niệm (Julytus chốt danh sách, thứ tự và khoảng cách 26/12/2026)
+
+Nằm giữa `TD6` và Lời khẩn cầu, mã ở `truyen/ki_niem.js`. Số tháng là khoảng cách với cảnh trước; Julytus dặn cảnh nào cũng phải cách nhau.
+
+1. `XN` Xuống núi (sư tỷ, 1 tháng): xiên hồ lô cô cất mãi không ăn. Đã dựng.
+2. `TB` Lá thư một dòng (sư tỷ, 1): thư "Còn sống không?", cô hơi ghen. Đã dựng.
+3. `CD` Câu để dành (Khuynh Thành, 1), ở tông của bà: dùng câu hỏi để dành ở `CT`. Đã dựng.
+4. `BK` Bài kiếm hai người (sư tỷ, 2), đã dựng: chiêu sai thành chiêu của riêng hai người; sau này phải múa một mình.
+5. `TH` Trốn họp (Khuynh Thành, 1), đã dựng: bà bỏ họp trưởng lão, kéo người chơi lên mái nhà.
+6. `NT` Người tuyết (sư tỷ, 2), đã dựng: hai người tuyết cách hai bước, hôm sau sát nhau; mùa xuân chỉ còn một.
+7. Đường kim lệch `DK` (Khuynh Thành, 1), đã dựng: bà vá áo, xấu mà cấm chê.
+8. `MN` Miếng ngọc nguội dần (sư tỷ, 1), đã dựng: cô kể ngọc do sư phụ cho từ nhỏ, dạo này yếu đi. Thay cảnh Bát mì của sư phụ, Julytus bỏ 26/12/2026.
+9. `NC` Nước cờ cuối (Khuynh Thành, 1), đã dựng: bà không chịu thắng, "Đánh xong rồi, ngươi còn cớ gì mà tới?".
+10. `HN` Hội đèn năm sau (Khuynh Thành, 1), đã dựng: nối câu cuối của `HD`; thả đèn viết tên bà.
+11. `DU` Điều ước (sư tỷ, 1), đã dựng: đêm sao băng, miếng ngọc tối đi một nhịp, dẫn vào Lời khẩn cầu.
+
+- Tông của Khuynh Thành do game chọn, viết `{tong_kt}`, đừng viết "Bắc Minh".
+- Tranh: `cong_cu_song_nguyet/tranh_kn.py`; Các tranh mới vẽ lại bằng Gemini theo `prompt_ki_niem.md`, gửi tự động bằng `ve_loat.sh` và `gemini.ps1` (chạy ngầm, tự xóa khung chat). Người và đồ vật không được nét hơn nền: `mem_net.py`. `du_b` lấy từ `dc_c`. Thử: `bash kich_ban/chay.sh ki_niem`. Chơi thử: `choi_thu/ki_niem.bat`, từ Đường kim lệch: `ki_niem_2.bat`, từ Miếng ngọc nguội dần: `mieng_ngoc.bat`.
+
+## Bí mật của miếng ngọc (mã ở `truyen/bi_mat.js`)
+- `LK` Lời khẩn cầu, một tháng sau `DU`: người chơi tự đi hỏi Mộ trưởng lão miếng ngọc có phải của Khuynh Thành không. Ông nhận đã trộm, xin giữ kín. Không có nút chọn, không còn đoạn hòm giày (tranh `lk_b` bỏ).
+- `AT` Ấm trà đóng băng, một tháng sau `LK`: nói thật (nút 0) hay giấu sư tỷ (nút 1, `lua: 'td'`, về sau phải trả giá). Cả hai ngả cô vẫn đeo ngọc.
+- Julytus chốt lời cả ba cảnh `MN`, `LK`, `AT` và duyệt bốn tranh `mn_a`, `at_a`, `at_b`, `at_c` ngày 26/12/2026. Đã dựng ở máy, chưa phát hành. Giọng `td_mn`, `mo_lk`, `td_at` đã gắn.
+- Tiếp theo: Cuốn sổ tên, cách ít nhất một tháng. Dòng để trống như kịch bản gốc ("Bé gái, chừng năm tuổi, nhà cuối phố. Không tìm thấy xác."); người chơi khớp với câu "Đêm ấy ta nhặt được Tuyết Dao". Lời phải gửi duyệt.
+
+## Khóa tình duyên (Julytus chốt 26/12/2026)
+- Người chơi chưa được kết giao, tỏ lòng, ngỏ ý với Tuyết Dao, Khuynh Thành, Mộ trưởng lão. Mã ở `ma/duyen.js`: giấu nút trên thẻ người, sự kiện của game có gắn tình ý hay hôn phối thì gỡ sau khi sự kiện xong. Hảo cảm giữ nguyên.
+- **Chặn từ gốc (Julytus dặn 27/12/2026):** game không tự gắn được tình ý, bằng hữu, đạo lữ, hôn phối cho ba người. Dùng hai cửa có sẵn của game `bondBlockers` và `marriageHooks.gate` (`chanTuGoc` trong `ma/duyen.js`); gỡ sau chỉ còn là lưới phòng hờ. NPC khác vẫn cưới nhau như thường.
+- **Hai nhân vật beta (Hàn Nguyệt Sương, Thư Nguyệt Dao) đã bỏ hẳn.** Kiếp cũ còn hai người ấy thì `ma/bo_cu.js` xóa khỏi kiếp, rồi gặp Tuyết Dao như kiếp mới. Mã, lời và 44 tệp tiếng cũ cất ở `cot_truyen/bo/beta/`. Khi phát hành phải ghi rõ.
+- Kiếp cũ đã là bằng hữu, có tình ý hoặc đã cưới: đưa về Quen biết. Khi phát hành phải ghi rõ trong `moi.json` và README.
+- Mở khóa: ghi `mo_duyen: '<mã cảnh>'` cho từng người ở `truyen/nhan_vat.js`. **Chưa chọn cảnh nào**, bàn với Julytus trước. Thử: `bash kich_ban/chay.sh duyen`.
