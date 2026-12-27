@@ -2,7 +2,7 @@
 
 **Tiếng Việt** | [English](README.en.md)
 
-Mod cho *Vạn Kiếp Tu Tiên* (Myriad Fates), bản 1.1.0, thử trên game 0.3.4b. Tác giả: **Julytus**.
+Mod cho *Vạn Kiếp Tu Tiên* (Myriad Fates), bản 1.2.0, thử trên bản game ngày 2026-12-26. Tác giả: **Julytus**.
 
 Bảng chỉnh chỉ số ngay trong game: tu vi, linh thạch, vật phẩm, thọ mệnh, sát thương và nhiều thứ khác.
 
@@ -23,7 +23,9 @@ Bảng chỉnh chỉ số ngay trong game: tu vi, linh thạch, vật phẩm, th
 
 ## Cách dùng
 
-Vào một kiếp, bấm **F8** để mở bảng, bấm **F8** lần nữa để đóng. Không có phím F8 thì bấm biểu tượng mảnh ghép ở góc dưới bên phải rồi chọn **Mở trainer**.
+Vào một kiếp, bấm nút **Trainer** ở mép phải màn hình để mở bảng. Nút kéo thả được tới bất cứ chỗ nào và nhớ chỗ cho lần sau. Phím **F8** cũng mở và đóng bảng.
+
+Không muốn thấy nút thì tắt **Nút Trainer trên màn hình** ở tùy chọn của mod trong **Cấu hình → Mods**.
 
 Với ô số: gõ số mới rồi nhấn Enter hoặc bấm **Đặt**.
 

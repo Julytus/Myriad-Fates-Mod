@@ -2,7 +2,7 @@
 
 [Tiếng Việt](README.md) | **English**
 
-A trainer for *Myriad Fates* (Vạn Kiếp Tu Tiên), version 1.1.0, tested on game 0.3.4b. Author: **Julytus**. The mod's own interface is in Vietnamese only.
+A trainer for *Myriad Fates* (Vạn Kiếp Tu Tiên), version 1.2.0, tested on the 2026-12-26 game build. Author: **Julytus**. The mod's own interface is in Vietnamese only.
 
 ![Resources tab](anh/tai_nguyen.png)
 
@@ -21,7 +21,9 @@ A trainer for *Myriad Fates* (Vạn Kiếp Tu Tiên), version 1.1.0, tested on g
 
 ## Use
 
-Start a life and press **F8** to open or close the panel. Without an F8 key, use the puzzle-piece icon in the bottom right corner.
+Start a life and click the **Trainer** button at the right edge of the screen. Drag it anywhere; it remembers its place. **F8** also opens and closes the panel.
+
+To hide the button, turn off **Nút Trainer trên màn hình** in the mod's options under **Settings → Mods**.
 
 Tabs cover cultivation, stats, lifespan, resources, items, professions, factions, other characters, familiars, natal artifact, combat and world.
 
