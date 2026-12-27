@@ -17,8 +17,8 @@ Mod chỉ thay đổi hình ảnh và giao diện. Chỉ số, sức chiến đ�
 
 | Tệp | Dùng cho | Bản |
 |---|---|---|
-| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Máy tính, đủ bốn phần | 1.1.16 |
-| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Điện thoại, đủ bốn phần | 1.1.16 |
+| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Máy tính, đủ bốn phần | 1.1.17 |
+| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Điện thoại, đủ bốn phần | 1.1.17 |
 
 Link GitHub báo lỗi (HTTP 503...) thì dùng link dự phòng: [máy tính](https://julytus.github.io/Myriad-Fates-Mod/chan_dung.zip), [điện thoại](https://julytus.github.io/Myriad-Fates-Mod/chan_dung-dien_thoai.zip). Từ bản 1.1.9 mod tự chuyển sang link này khi cập nhật và khi tải hình.
 
@@ -265,6 +265,7 @@ Hình đã tải nằm riêng trong máy (137 MB trên máy tính, 92 MB trên �
 
 ## Lịch sử
 
+- **Quỷ Cốc Dị Dung 1.1.17:** sửa lỗi nhân vật bị đổi mặt, đổi trang phục trong trận: địch bỏ chạy rồi bị đuổi kịp vẫn giữ nguyên hình, còn người quen khi tỉ thí hay thi đại bỉ mang đúng khuôn mặt ở thẻ của họ. Kho hình không đổi.
 - **Quỷ Cốc Dị Dung 1.1.16:** tắt Hình trọn thì phần hình đó được xóa khỏi máy; thêm mục Xóa kho hình để dọn trước khi gỡ mod; từ nay thêm hình thì chỉ phải tải phần mới. Kho hình không đổi.
 - **Quỷ Cốc Dị Dung 1.1.15:** dung nhan già đi theo thọ nguyên, tắt được trong tùy chọn; hình bạn tự chọn giữ nguyên. Chưa có tác dụng với tóc của yêu tộc. Kho hình không đổi.
 - **Quỷ Cốc Dị Dung 1.1.14:** mục Công pháp bỏ hình nhân vật để mạch to hết chỗ và hiện trọn ở mọi cỡ màn máy tính; trang bị xem ở mục Vật phẩm; khuôn mặt ghép ở luồng nền nên mở Nhân mạch đỡ khựng. Kho hình không đổi.

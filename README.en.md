@@ -17,8 +17,8 @@ The mod changes only the art and the interface. Stats, combat strength, cultivat
 
 | File | For | Version |
 |---|---|---|
-| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Desktop, all four parts | 1.1.16 |
-| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Phone, all four parts | 1.1.16 |
+| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Desktop, all four parts | 1.1.17 |
+| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Phone, all four parts | 1.1.17 |
 
 If the GitHub links fail (HTTP 503 and the like), use the backup links: [desktop](https://julytus.github.io/Myriad-Fates-Mod/chan_dung.zip), [phone](https://julytus.github.io/Myriad-Fates-Mod/chan_dung-dien_thoai.zip). From version 1.1.9 the mod switches to them by itself for updates and for its art files.
 
@@ -267,6 +267,7 @@ The downloaded pictures are stored separately (137 MB on desktop, 92 MB on phone
 
 ## Changelog
 
+- **Guigu Visuals 1.1.17:** fixed characters changing face and outfit in combat: an enemy who flees and is caught again keeps the same look, and people you know now wear the same face as on their card when sparring or fighting in the sect tournament. Art files are unchanged.
 - **Guigu Visuals 1.1.16:** turning off Full art deletes its pictures from your device; new Delete pictures option to clean up before removing the mod; new pictures now only download what changed. Art files are unchanged.
 - **Guigu Visuals 1.1.15:** faces grow old with lifespan, can be turned off in the options; looks you picked yourself stay as they are. Beastfolk hair does not change yet. Art files are unchanged.
 - **Guigu Visuals 1.1.14:** Techniques no longer shows the character, so the meridian grid fills the space and fits whole on every desktop screen size; equipment stays under Items; faces are composed in a background thread, so Connections opens with less stutter. Art files are unchanged.
