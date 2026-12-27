@@ -1,7 +1,7 @@
 // Cốt truyện đã tới đâu: ai đang có chuyện, ở đâu, đã đủ ngày chưa. Chỉ đọc, không ghi.
 import { NGUOI } from '../truyen/nhan_vat.js';
 import { DUOI, DUOI_CANH_GIOI, TRUYEN } from '../truyen/index.js';
-import { coMat, duLieu, kiep, nguoi, thieuQua, tongCon, tongTruyen, tt } from './chung.js';
+import { coMat, dich, duLieu, kiep, nguoi, thieuQua, tongCon, tongTruyen, tt } from './chung.js';
 import { anhGoc, congThuc } from './hinh.js';
 import { noiHen } from './noi_hen.js';
 
@@ -12,7 +12,7 @@ export function viecXa() {
   const r = kiep(), ra = []; if (r?.ketThuc) return ra;
   for (const [ai, sk] of dangViec()) {
     const slot = TRUYEN[sk].noi_o ? noiHen(TRUYEN[sk].noi_o) : tt.src['core/character/npc_place'].npcLocation(tt.game.readCtx(), nguoi(ai)); if (!slot || slot === r.oNoi) continue;
-    const ct = congThuc(ai); ra.push({ slot, ten: NGUOI[ai].ten, khoa: ai + (ct ?? ''), anh: async () => { if (!ct) return [anhGoc(ai)]; await window.chanDung.sanSang; await window.hinhTron?.sanSang; return [await window.chanDung.layHinh(ct), [76, 46, 232]]; } }); // phần mặt trong ảnh ngực 384x480, như ghim.js của Quỷ Cốc Dị Dung
+    const ct = congThuc(ai); ra.push({ slot, ten: dich(NGUOI[ai].ten), khoa: ai + (ct ?? ''), anh: async () => { if (!ct) return [anhGoc(ai)]; await window.chanDung.sanSang; await window.hinhTron?.sanSang; return [await window.chanDung.layHinh(ct), [76, 46, 232]]; } }); // phần mặt trong ảnh ngực 384x480, như ghim.js của Quỷ Cốc Dị Dung
   }
   return ra;
 }

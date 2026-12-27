@@ -5,7 +5,7 @@
 // Kiếp bắt đầu từ bản beta 0.2 ({ suong: id, dao: id, ... }): hai người cũ bị xóa khỏi kiếp (ma/bo_cu.js), rồi gặp Tuyết Dao như kiếp mới
 import { NGUOI } from './truyen/nhan_vat.js';
 import { TRUYEN } from './truyen/index.js';
-import { ID, aiCua, coMat, duLieu, el, ganGame, goi, kiep, mod, tt } from './ma/chung.js';
+import { ID, aiCua, coMat, dich, duLieu, el, ganGame, goi, kiep, mod, tt } from './ma/chung.js';
 import { canBo, hanhBo } from './ma/bo_cu.js';
 import { moTruyen } from './ma/chay_truyen.js';
 import { dauNpc } from './ma/dau.js';
@@ -26,7 +26,7 @@ function boot(a, b) {
   mod.addAction('gap', hanhGap); mod.addAction('xong', hanhXong); mod.addAction('phu', hanhPhu); mod.addAction('cuu', hanhCuu); mod.addAction('duyen', hanhDuyen); mod.addAction('bo', hanhBo); mod.addAction('ngau', hanhNgau); mod.addAction('ngau_xong', hanhNgauXong);
   // Có hình trọn riêng thì mọi chỗ hiện mặt hai người (thẻ, Nhân mạch) dùng cùng hình với hộp thoại. Ảnh đã mang dấu của Quỷ Cốc Dị Dung thì mod ấy giữ nguyên.
   try {
-    mod.patch('hud/place/placeGroups', 'activitiesOf', (goc) => (ds, loai) => { const cu = goc(ds, loai); if (loai !== 'su_kien') return cu; try { return [...dangCho().map(([ai, sk]) => ({ id: DONG + sk, ten: TRUYEN[sk].dong ?? `${NGUOI[ai].ten} có chuyện`, note: TRUYEN[sk].ten, loai })), ...cu, ...(dongCua() && !keTiep('td') && coMat('td') ? [{ id: DONG + 'tham', ten: THAM, note: 'Cô không muốn gặp ai', loai: 'tham' /* khác su_kien thì game không gắn dấu "!": chỉ có chuyện mới thì mới giục */ }] : [])]; } catch (e) { console.warn('[song_nguyet] không thêm được dòng Trước mắt', e); return cu; } });
+    mod.patch('hud/place/placeGroups', 'activitiesOf', (goc) => (ds, loai) => { const cu = goc(ds, loai); if (loai !== 'su_kien') return cu; try { return [...dangCho().map(([ai, sk]) => ({ id: DONG + sk, ten: TRUYEN[sk].dong ? dich(TRUYEN[sk].dong) : dich('{ai} có chuyện', { ai: dich(NGUOI[ai].ten) }), note: dich(TRUYEN[sk].ten), loai })), ...cu, ...(dongCua() && !keTiep('td') && coMat('td') ? [{ id: DONG + 'tham', ten: dich(THAM), note: dich('Cô không muốn gặp ai'), loai: 'tham' /* khác su_kien thì game không gắn dấu "!": chỉ có chuyện mới thì mới giục */ }] : [])]; } catch (e) { console.warn('[song_nguyet] không thêm được dòng Trước mắt', e); return cu; } });
   } catch (e) { console.warn('[song_nguyet] không nối được vào cột Trước mắt, vẫn gặp được bằng Trò chuyện', e); }
   try {
     mod.patch('hud/art/combatArt', 'npcFace', (goc) => (id, ...con) => { const u = goc(id, ...con), ai = u && window.chanDung && aiCua(id), ct = ai && hinhTron(ai); return ct ? u.split('#')[0] + DAU_HIEU + ct : u; });
@@ -41,7 +41,7 @@ function ready() {
   tt.on('sectRankChange', () => xet(700));
   // Tới tận nơi, bấm vào người ấy rồi bấm Trò chuyện như với mọi NPC: hảo cảm và số lần do game tính, mod chỉ mở khung này thay cho dòng chữ trong thẻ.
   tt.on('notice', ({ text, kind }) => {
-    if (kind !== 'say' || hop) return; const ai = Object.keys(NGUOI).find((k) => text?.startsWith(`${NGUOI[k].ten}:`));
+    if (kind !== 'say' || hop) return; const ai = Object.keys(NGUOI).find((k) => [NGUOI[k].ten, dich(NGUOI[k].ten)].some((x) => text?.startsWith(`${x}:`)));
     if (ai) { if (ai === 'td' && duLieu()?.xong?.['1.1'] === undefined && coMat(ai)) { choGapLai(); xet(60); } else setTimeout(() => { const sk = !hop && !kiep()?.active && (keTiep(ai) ?? (ai === 'td' ? tham() : undefined)); if (sk && dungCho(sk)) moTruyen(sk).catch((e) => console.error('[song_nguyet]', e)); }, 60); } // người của cốt truyện: còn sự kiện thì mở, hết thì để câu của game
   });
   for (const x of ['pointerup', 'touchend', 'keydown']) addEventListener(x, moKhoa, { capture: true, passive: true });
@@ -49,7 +49,7 @@ function ready() {
   try { chanNut(); } catch (e) { console.warn('[song_nguyet] không chặn được nút Tỏ lòng', e); }
   let slot, noi; let cuu = 0, go = 0, ng = 0, bo; const soat = () => { const r = kiep(); if (canBo(r) && bo !== `${r.seed}|${r.kiep}|${r.oNoi}`) { bo = `${r.seed}|${r.kiep}|${r.oNoi}`; setTimeout(() => { goi('bo'); xet(900); }, 0); } if (canGo(r).length && Date.now() - go > 1500) { go = Date.now(); setTimeout(() => goi('duyen'), 0); } if (canCuu(r).length && Date.now() - cuu > 1500) { cuu = Date.now(); setTimeout(() => goi('cuu'), 0); } if (Date.now() - ng > 1500 && canXet(r)) { ng = Date.now(); setTimeout(() => goi('ngau', { than: canNang() }), 0); } const s = r && `${r.seed}|${r.kiep}|${r.flags?.mon_phai}`; if (s !== slot) { slot = s; if (r) xet(900); } if (r?.oNoi !== noi) { noi = r?.oNoi; choGapLai(); if (noi) xet(900); } };
   // Màn nơi chốn của Quỷ Cốc Dị Dung gắn "!" cho mọi dòng Trước mắt: đánh dấu riêng dòng thăm để hop.css giấu đi.
-  const danhDau = () => { for (const b of document.getElementsByClassName('truoc-mat')) b.toggleAttribute('data-sn-tham', b.textContent.includes(THAM)); }; new MutationObserver(danhDau).observe(document.body, { childList: true, subtree: true }); danhDau();
+  const danhDau = () => { for (const b of document.getElementsByClassName('truoc-mat')) b.toggleAttribute('data-sn-tham', b.textContent.includes(dich(THAM))); }; new MutationObserver(danhDau).observe(document.body, { childList: true, subtree: true }); danhDau();
   tt.subscribe(soat); soat();
   nhacBan().catch((e) => console.warn('[song_nguyet] nhắc bản mới', e));
 }

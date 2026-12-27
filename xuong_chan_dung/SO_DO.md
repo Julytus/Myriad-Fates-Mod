@@ -12,6 +12,7 @@
 | `truyen/chuong_<n>.js` | Cốt truyện, mỗi chương một tệp |
 | `truyen/tham_tuyet_dao.js` | Cửa khóa, bị đuổi khi tới thăm lúc cô không có chuyện |
 | `truyen/tham_hoi.js` | Ghé thăm bất ngờ: hỏi thăm, trả thù, đòi nợ về, ghen (17 cảnh) |
+| `truyen/tieng_anh.js` | Bản tiếng Anh của mọi câu; thêm hay sửa câu thì sửa cả ở đây |
 | `truyen/nhan_vat.js` | Nhân vật: tên, hình, áo theo cảnh, bậc, màu |
 | `ma/` | Mã theo việc, xem bảng dưới |
 | `tranh/`, `tieng/`, `hinh/` | Thẻ tranh (webp 1120x700), giọng (mp3), hình cả người đóng gói |

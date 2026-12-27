@@ -1,13 +1,13 @@
 id: song_nguyet
 name: Song Nguyệt
-version: 0.5.0
+version: 0.5.1
 api_version: 1
 author: Julytus
 description: |
   Cốt truyện có lồng tiếng. Mod kích hoạt khi bạn về tông môn. Khởi đầu trọn vẹn nhất: gia nhập tông môn từ Luyện Khí cảnh.
   Hình của Quỷ Cốc Bát Hoang, thuộc về nhà phát triển game đó; mod miễn phí.
 
-  EN: A voiced story. It starts when you return to your sect; for the true start, join a sect at Qi Refining.
+  EN: A voiced story in full English text. It starts when you return to your sect; for the true start, join a sect at Qi Refining.
 options:
   - key: tieng
     label: Lồng tiếng · Voice

@@ -1,7 +1,7 @@
 // Khung đối thoại: hai người, hộp chữ, nút, thẻ tranh. Kiểu ở hop.css. Chỉ dựng và điều khiển khung; nội dung do chay_truyen.js, chay_beta.js đưa vào.
 import { NGUOI } from '../truyen/nhan_vat.js';
 import { TRUYEN } from '../truyen/index.js';
-import { aiCua, doi, duLieu, el, kiep, mod, tenTong, tongTruyen, tt } from './chung.js';
+import { aiCua, dich, doi, duLieu, el, kiep, mod, tenHien, tenTong, tongTruyen, tt } from './chung.js';
 import { im } from './giong.js';
 import { anhGoc, anhTa, congThuc, ctTa } from './hinh.js';
 import { tenVat } from './tang.js';
@@ -12,14 +12,14 @@ let canhNay; // cảnh đang mở, để người ấy mặc đúng áo của c�
 export const datCanh = (sk) => { canhNay = sk; };
 /** {qua}: tên món vừa nhận ở cảnh đang mở · {duoc}: câu nghĩ sau khi được chỉ cách vận khí · {bu}: câu nghĩ khi nhận túi đưa bù. */
 function loiQua(d) {
-  const id = d.qua?.[canhNay], ten = (id && tenVat(id)) || 'Băng Phách Đan', bu = (d.bu ?? []).map((k) => d.qua?.[k]).filter(Boolean), mon = [...new Set(bu.map(tenVat).filter(Boolean))].join(', ') || (d.bu ? '' : 'Băng Phách Đan, Dưỡng Anh Đan');
+  const id = d.qua?.[canhNay], ten = (id && tenVat(id)) || dich('Băng Phách Đan'), bu = (d.bu ?? []).map((k) => d.qua?.[k]).filter(Boolean), mon = [...new Set(bu.map(tenVat).filter(Boolean))].join(', ') || (d.bu ? '' : dich('Băng Phách Đan, Dưỡng Anh Đan'));
   const n = d.ngau ?? {}, ngau = TRUYEN[canhNay]?.ngau, ke = ngau && (n.ve?.canh === canhNay ? n.ve : n.cho?.canh === canhNay ? n.cho : undefined)?.npc;
-  if (ngau) return { qua: (n.qua && tenVat(n.qua)) || 'đan trị thương', ke_thu: kiep().npc[ke]?.ten ?? n.ten ?? 'kẻ đó', doi_lai: n.doi_lai ?? 100 };
-  return { linh_thach: d.linh_thach ?? 100, qua: ten, duoc: id && id !== 'tu_vi' ? `Bà ấy nhét vào tay mình một viên ${ten}.` : 'Linh khí chạy thông hẳn. Tu vi tăng lên rồi.', bu: [mon && `Trong túi có ${mon}.`, (!d.bu || bu.includes('tu_vi')) && 'Linh khí tràn vào người, tu vi tăng lên rồi.'].filter(Boolean).join(' ') || 'Mình phải cất kỹ mới được.' };
+  if (ngau) return { qua: (n.qua && tenVat(n.qua)) || dich('đan trị thương'), ke_thu: (kiep().npc[ke] && tenHien(kiep().npc[ke])) ?? n.ten ?? dich('kẻ đó'), doi_lai: n.doi_lai ?? 100 };
+  return { linh_thach: d.linh_thach ?? 100, qua: ten, duoc: id && id !== 'tu_vi' ? dich('Bà ấy nhét vào tay mình một viên {mon}.', { mon: ten }) : dich('Linh khí chạy thông hẳn. Tu vi tăng lên rồi.'), bu: [mon && dich('Trong túi có {mon}.', { mon }), (!d.bu || bu.includes('tu_vi')) && dich('Linh khí tràn vào người, tu vi tăng lên rồi.')].filter(Boolean).join(' ') || dich('Mình phải cất kỹ mới được.') };
 }
-export function dien(cau) {
-  const r = kiep(), d = duLieu(r), ta = r.nhanVat;
-  const bien = { han: ta.gioiTinh === 'nu' ? 'muội ấy' : 'hắn', noi: d.truyen && cau.includes('{noi}') && tenTong(r, noiHen('ll')), thanh: d.truyen && cau.includes('{thanh}') && tenTong(r, noiHen('thanh')), ta: ta.ten, tong: tenTong(r, tongTruyen(r)) ?? 'bản tông', que: tenTong(r, d.que) ?? 'tông ta', tong_kt: tenTong(r, r.npc?.[d.kt]?.que) ?? 'tông bên', cong_phap: (d.tang && tenVat(d.tang)) || 'Vô Danh Tâm Pháp', ...loiQua(d) };
+export function dien(goc) {
+  const cau = dich(goc), r = kiep(), d = duLieu(r), ta = r.nhanVat;
+  const bien = { han: dich(ta.gioiTinh === 'nu' ? 'muội ấy' : 'hắn'), noi: d.truyen && cau.includes('{noi}') && tenTong(r, noiHen('ll')), thanh: d.truyen && cau.includes('{thanh}') && tenTong(r, noiHen('thanh')), ta: tenHien(ta), tong: tenTong(r, tongTruyen(r)) ?? dich('bản tông'), que: tenTong(r, d.que) ?? dich('tông ta'), tong_kt: tenTong(r, r.npc?.[d.kt]?.que) ?? dich('tông bên'), cong_phap: (d.tang && tenVat(d.tang)) || dich('Vô Danh Tâm Pháp'), ...loiQua(d) };
   return cau.replace(/\{(\w+)\}/g, (_, k) => bien[k] ?? '');
 }
 /** Đồng môn góp chuyện: người trẻ nhất đang ở tông của người chơi, không phải người của cốt truyện hay đối thủ. */
@@ -44,8 +44,8 @@ function theoVien(goc) {
 export function dungHop(ai, tenAi, ...chucAi) {
   const r = kiep(), loi = el('div', { className: 'sn-loi' }), nut = el('div', { className: 'sn-nut' });
   const the = (ben, ten, phu) => el('div', { className: `sn-ten ${ben}` }, el('b', { textContent: ten }), ...phu.filter(Boolean).map((x) => el('span', { textContent: x })));
-  const oTa = el('div', { className: 'sn-hinh ta' }), oAi = el('div', { className: 'sn-hinh ai' }), dong = el('button', { type: 'button', className: 'sn-dong', textContent: '×', title: 'Đóng' });
-  const khung = el('div', { className: 'sn-khung' }, the('ta', r.nhanVat.ten, [tenTong(r, r.flags.mon_phai)]), the('ai', tenAi, chucAi), loi, nut);
+  const oTa = el('div', { className: 'sn-hinh ta' }), oAi = el('div', { className: 'sn-hinh ai' }), dong = el('button', { type: 'button', className: 'sn-dong', textContent: '×', title: dich('Đóng') });
+  const khung = el('div', { className: 'sn-khung' }, the('ta', tenHien(r.nhanVat), [tenTong(r, r.flags.mon_phai)]), the('ai', tenAi, chucAi), loi, nut);
   const goc = hop = el('div', { className: 'sn-hop' }, el('div', { className: 'sn-san' }, oTa, oAi, khung), dong); goc.setAttribute('role', 'dialog'); goc.setAttribute('aria-label', tenAi); goc.dataset.noi = 'ai';
   goc.style.setProperty('--sn-mau', NGUOI[ai].mau);
   // Quỷ Cốc Dị Dung đang bật Bảng kiểu mực vàng: tên người nói nằm trên nét mực của mod ấy
@@ -77,8 +77,8 @@ export function dungHop(ai, tenAi, ...chucAi) {
     goc, het, thoi, xong: () => xong,
     /** Đổi người đứng bên phải: người phụ trong KHACH, còn lại là người của cốt truyện. */
     doiVai(k) {
-      if (k === vai) return; vai = k; const kh = KHACH[k], id = kh ? kh.tim() : duLieu()[k], ten = kh ? kiep().npc[id]?.ten ?? kh.chuc : NGUOI[k].ten; cts[1] = congThuc(k, id, canhNay); goc.dataset.hinhAi = cts[1] ?? ""; ve(1, ghep ? undefined : anhGoc(k, id));
-      goc.querySelector('.sn-ten.ai').replaceWith(the('ai', ten, kh ? (ten === kh.chuc ? [] : [kh.chuc]) : k === ai ? chucAi : [NGUOI[k].chuc, tenTong(kiep(), k === 'kt' ? kiep().npc[id]?.que : tongTruyen())])); goc.style.setProperty('--sn-mau', (NGUOI[k] ?? { mau: '#b8b09a' }).mau); goc.dataset.vai = k;
+      if (k === vai) return; vai = k; const kh = KHACH[k], id = kh ? kh.tim() : duLieu()[k], chuc = dich((kh ?? NGUOI[k]).chuc), ten = kh ? (kiep().npc[id] && tenHien(kiep().npc[id])) ?? chuc : dich(NGUOI[k].ten); cts[1] = congThuc(k, id, canhNay); goc.dataset.hinhAi = cts[1] ?? ""; ve(1, ghep ? undefined : anhGoc(k, id));
+      goc.querySelector('.sn-ten.ai').replaceWith(the('ai', ten, kh ? (ten === chuc ? [] : [chuc]) : k === ai ? chucAi : [chuc, tenTong(kiep(), k === 'kt' ? kiep().npc[id]?.que : tongTruyen())])); goc.style.setProperty('--sn-mau', (NGUOI[k] ?? { mau: '#b8b09a' }).mau); goc.dataset.vai = k;
     },
     /** Giữ sẵn chỗ cho câu dài nhất và đủ các nút, để hộp không đổi cỡ giữa chừng làm hai người nhảy lên xuống. */
     giuCho(cau, muc) {

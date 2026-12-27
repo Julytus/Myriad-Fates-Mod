@@ -1,11 +1,11 @@
 {
- "ban": "0.5.0",
- "vi": "4 cảnh kỉ niệm mới, Khuynh Thành tặng quà giúp tu luyện, hai người ghé thăm bất ngờ khi bạn bị thương hay có kẻ thù, đôi khi còn ghen. Đã qua cảnh có quà thì được đưa bù.",
- "en": "4 new memory scenes, gifts from Khuynh Thành to help you cultivate, and surprise visits when you are hurt, wronged or making them jealous. Gifts you missed are handed over later.",
+ "ban": "0.5.1",
+ "vi": "Thêm bản tiếng Anh cho toàn bộ cốt truyện. Chơi tiếng Việt thì lời truyện giữ nguyên.",
+ "en": "The whole story is now in English. Names in English: Mu Xueyao, Ji Qingcheng, Elder Mu.",
  "goi": {
   "song_nguyet.zip": [
-   7797754,
-   "6768c9cecc24a5bd6e2523d25ac963f0285e33994027b3f3b09c907f28eeda68"
+   7828682,
+   "89e6bd1ac51fb091052282a5ba9622c95ea62f9f070dd1c6c17208bc0583069e"
   ]
  }
 }

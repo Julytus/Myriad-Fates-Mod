@@ -1,7 +1,7 @@
 // Hành động ghi vào kiếp: tạo người, ghi cảnh đã qua. Chỉ ba hàm hanh... được sửa dữ liệu của kiếp, và chỉ trong modData.song_nguyet.
 import { NGUOI } from '../truyen/nhan_vat.js';
 import { TRUYEN } from '../truyen/index.js';
-import { duLieu, giuThongBao, thieuQua, tongCon, tongTruyen, tt } from './chung.js';
+import { dich, duLieu, giuThongBao, thieuQua, tongCon, tongTruyen, tt } from './chung.js';
 import { boVaoTui, chonCongPhap, traoQua } from './tang.js';
 
 /** Tông khác cùng phe, còn đứng, gần tông slot, không phải tông người chơi đang theo. Không còn tông cùng phe thì lấy tông phe khác: thiếu Khuynh Thành là truyện kẹt. */
@@ -13,7 +13,7 @@ function tongKhac(ctx, F, slot, h) {
 }
 function taoNguoi(ctx, h, F, ai, slot) {
   const info = F.sectInfo(ctx, slot), { ten, bac, gioi = 'nu', tuoi, tuChat, tuVi } = NGUOI[ai], theoChuc = Math.max(1, F.realmRange(info, bac)[0]), realm = tuChat ? tuVi[0] : Math.max(tuVi?.[0] ?? 1, theoChuc);
-  const id = h.createNpc({ realm, gender: gioi, place: slot, name: ten }), n = ctx.run.npc[id];
+  const id = h.createNpc({ realm, gender: gioi, place: slot, name: dich(ten) }), n = ctx.run.npc[id];
   const som = () => tt.src['core/character/npc'].npcMinAge(realm, n.phamChat, 0) + 1; // tuổi nhỏ nhất kịp tới tu vi này
   if (tuChat) { n.namSinh = ctx.run.nam - tuoi; n.phamChat = tuChat; } // 25 tuổi mà Trúc Cơ thì chỉ thiên kiêu mới kịp (npcMinAge: thiên kiêu 22, tư chất thường 56)
   else n.namSinh = ctx.run.nam - Math.max(tuoi ?? 18, som()); // game cho người của mod tuổi khá cao
@@ -68,9 +68,10 @@ export function mucTuVi(r) {
   return ra;
 }
 const yeu = (r, k, n) => so(n) < (mucTuVi(r)[k] ?? 0);
-/** Số liệu cần chỉnh: thọ sắp cạn, thọ cộng thừa của bản 0.3.0 và 0.3.1 (đúng 2000), tu vi thấp hơn mức của cốt truyện. */
-const lech = (r, k, n) => n.extraLifespan === 2000 || yeu(r, k, n) || thoCon(r, n) < GAN_HET;
+/** Số liệu cần chỉnh: thọ sắp cạn, thọ cộng thừa của bản 0.3.0 và 0.3.1 (đúng 2000), tu vi thấp hơn mức của cốt truyện, tên chưa theo tiếng của game (người chơi đổi tiếng giữa kiếp). */
+const lech = (r, k, n) => n.ten !== dich(NGUOI[k].ten) || n.extraLifespan === 2000 || yeu(r, k, n) || thoCon(r, n) < GAN_HET;
 function chinh(r, k, n) {
+  n.ten = dich(NGUOI[k].ten);
   if (n.extraLifespan === 2000) delete n.extraLifespan;
   if (yeu(r, k, n)) { const m = mucTuVi(r)[k]; n.canhGioi = Math.floor(m / BAC); n.tieuCanhGioi = m % BAC; n.tuVi = 0; }
   const con = thoCon(r, n); if (con < GAN_HET) n.extraLifespan = Math.ceil((n.extraLifespan ?? 0) + THEM - con);

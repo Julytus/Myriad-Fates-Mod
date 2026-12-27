@@ -28,6 +28,11 @@ try {
     } if (!T.lap) nut[k] ??= {};
     for (const b of phang(T.buoc)) { if (b.tranh) tranh.add(b.tranh); if (b.noi?.[2]) tieng.add(b.noi[2]); if (b.thieu) thieu.push(b.thieu); }
   }
+  const { EN } = await import(pathToFileURL(path.join(tam, 'truyen/tieng_anh.js'))), cau = new Set(), oDau = (s) => (s.match(/\{\w+\}/g) ?? []).sort().join(); // bản tiếng Anh: đủ câu, đúng chỗ điền, không thừa
+  for (const T of Object.values(TRUYEN)) for (const x of [T.ten, T.dong, ...phang(T.buoc).flatMap((b) => [b.noi?.[1], b.ta, b.ke, b.nut, ...(b.hoi ?? []).map((n) => n.chu)])]) if (x) cau.add(x);
+  const trongMa = Object.entries(ma).filter(([f]) => !f.startsWith('truyen/') || f.endsWith('nhan_vat.js')).map(([, s]) => s).join('\n');
+  for (const x of cau) if (!EN[x]) hong.push(`tieng_anh.js: chưa dịch: ${x}`); for (const [k, v] of Object.entries(EN)) { if (oDau(k) !== oDau(v)) hong.push(`tieng_anh.js: chỗ điền khác câu gốc: ${k}`); if (!cau.has(k) && !trongMa.includes(`'${k}'`)) hong.push(`tieng_anh.js: câu không còn ai dùng: ${k}`); }
+  for (const m of trongMa.matchAll(/\bdich\('([^']+)'/g)) if (!EN[m[1]]) hong.push(`tieng_anh.js: chưa dịch chữ của mod: ${m[1]}`);
   const PHAT = path.join(import.meta.dirname, 'nut_da_phat.json'); // cảnh và nút của các bản đã phát: kiếp của người chơi đang giữ các mã này
   if (process.argv.includes('--da-phat')) fs.writeFileSync(PHAT, JSON.stringify(nut, null, 1) + '\n');
   else if (fs.existsSync(PHAT)) for (const [k, ds] of Object.entries(JSON.parse(fs.readFileSync(PHAT, 'utf8')))) { if (!nut[k]) hong.push(`cảnh đã phát hành mà bị bỏ hoặc đổi tên: ${k}`); else for (const m of Object.keys(ds)) if (!(m in nut[k])) hong.push(`${k}: nút đã phát hành mà bị bỏ hoặc đổi mã: ${m} ${ds[m]}`); }

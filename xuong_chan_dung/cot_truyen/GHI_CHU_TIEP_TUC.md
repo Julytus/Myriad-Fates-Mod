@@ -106,7 +106,7 @@ Tóc đen dài xõa, búi nhỏ có mũ bạc, áo trắng cổ kín, tay dài. 
 - Thứ tự: KT3, KT5 Áo hồng, `HD` Hội đèn, KT6 Ván cờ, `DG` Đấu giá, KT4 Chén trà rơi, `CT` Chén trà còn ấm. Mỗi cảnh cách nhau một tháng. Sau `CT` bà về tông bên (xóa `trip` trong `ma/hanh_dong.js`).
 - KT4 cần 3 điểm thân, chỉ tính các cảnh trước nó. Chưa đủ thì bỏ qua hẳn, `CT` mở hai tháng sau `DG`.
 - Ở `CT` bà tặng một công pháp có sẵn của game, hợp linh căn và cảnh giới người chơi (`ma/tang.js`). Không được khóa Tỉ thí.
-- Cuối `KT5` bà hẹn đi hội đèn ("Ta xuống trước. Ngươi liệu mà tới."), nên tới `HD` bà đã ở thành. `KT1` mở ngay sau 3.2, không chờ (Julytus chốt 27/12/2026, chưa phát hành).
+- Cuối `KT5` bà hẹn đi hội đèn ("Ta xuống trước. Ngươi liệu mà tới."), nên tới `HD` bà đã ở thành. `KT1` mở ngay sau 3.2, không chờ (Julytus chốt 27/12/2026, phát hành ở 0.5.0).
 - `HD` mở ở tòa thành của chương 2, nơi cả thành chết hai mươi năm trước: tên bà viết trên đèn là tên những người ấy, chưa nói ra, để dành cho cảnh Cuốn sổ tên.
 - `DG`: bà mua viên Ôn Dương Đan cho người chơi mang về cho sư tỷ, trong khi bà cũng cần nó. Viên đan **người chơi còn giữ**, để dành cho một sự kiện sau (Tuyết Dao phát bệnh nguy cấp); chỉ có trong truyện, không thành vật phẩm. Đã xong `DG` là đang có đan.
 - `CT`: "Câu hỏi hôm nay, ta để dành. Lần sau gặp, ngươi phải trả lời thật." Lần gặp lại phải dùng câu này. Bà đã thôi ý định gặp Tuyết Dao.
@@ -154,13 +154,18 @@ Nằm giữa `TD6` và Lời khẩn cầu, mã ở `truyen/ki_niem.js`. Số th�
 - Kiếp cũ đã là bằng hữu, có tình ý hoặc đã cưới: đưa về Quen biết. Khi phát hành phải ghi rõ trong `moi.json` và README.
 - Mở khóa: ghi `mo_duyen: '<mã cảnh>'` cho từng người ở `truyen/nhan_vat.js`. **Chưa chọn cảnh nào**, bàn với Julytus trước. Thử: `bash kich_ban/chay.sh duyen`.
 
-## Sau 0.4.0, chưa phát hành (27/12/2026)
+## Bản 0.5.0, đã phát hành (27/12/2026)
 
 - Quà tu luyện của Khuynh Thành: `qua` ở KT2, TH (tu vi 18%), KT6 (đan tu vi), NC (đan đột phá); `BU` đưa bù cho kiếp đã qua. Thử: `bash kich_ban/chay.sh qua`.
 - `DC`: câu đầu của Tuyết Dao đổi thành "Đừng vào! Ta cần thêm thời gian… Ngươi đừng vào!", giọng hét (Julytus chọn bản E). Tạo bằng IndexTTS-2, mức cảm xúc giận 0,45, buồn 0,1, sợ 0,6, nâng to 1,8 lần: cách này ra tiếng hét tốt hơn lời dặn đọc. Giọng cũ: `giong_mau/tieng_bo/td_dc_040.mp3`.
 - Bốn kỉ niệm mới: lời ở `nhap_4_ki_niem.md` (đã duyệt), tranh theo `prompt_4_ki_niem.md` (chờ duyệt). Kế hoạch chung: `ke_hoach_tiep.md`.
 
-## Ghé thăm bất ngờ (Julytus chốt 27/12/2026, chưa phát hành)
+## Bản tiếng Anh (Julytus dặn 27/12/2026, phát hành trong 0.5.1)
+
+- Mọi câu ở `truyen/tieng_anh.js`, khóa là câu tiếng Việt. Viết hay sửa câu nào cũng phải dịch, `kiem_ma.mjs` báo câu thiếu. Tên: Mu Xueyao, Ji Qingcheng, Elder Mu (Julytus chốt), tên NPC trong kiếp đổi theo tiếng của game.
+- Thử: `bash kich_ban/chay.sh tieng_anh`.
+
+## Ghé thăm bất ngờ (Julytus chốt 27/12/2026, phát hành ở 0.5.0)
 
 - Lời ở `truyen/tham_hoi.js`, lúc tới ở `ma/ngau.js`. Không ghi vào `xong`, không cộng điểm thân.
 - Hỏi thăm: thương nhẹ 20%, thương nặng 50%, hai lần hỏi thăm hoặc trả thù cách nhau ít nhất một năm (Julytus chốt 27/12/2026); cho đan trị thương theo cảnh giới. Trả thù: 50% khi có mối thù mới (`run.grudges` của game, chỉ có ở kiếp Thế giới sống); để đi thì một tháng sau về, kèm linh thạch. Ghen: 40%, mỗi năm một lần. Ba loại chỉ mở khi vào tông, thành, trấn, kinh đô.

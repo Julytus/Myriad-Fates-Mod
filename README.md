@@ -2,7 +2,7 @@
 
 **Tiếng Việt** | [English](README.en.md)
 
-Mod cốt truyện có lồng tiếng cho *Vạn Kiếp Tu Tiên* (Myriad Fates). Tác giả: **Julytus**. Bản **0.5.0**: 43 sự kiện và những lần ghé thăm bất ngờ, mạch truyện sẽ còn viết tiếp.
+Mod cốt truyện có lồng tiếng cho *Vạn Kiếp Tu Tiên* (Myriad Fates). Tác giả: **Julytus**. Bản **0.5.1**: 43 sự kiện và những lần ghé thăm bất ngờ, mạch truyện sẽ còn viết tiếp. Lời truyện theo tiếng của game: tiếng Việt, các tiếng khác thì hiện tiếng Anh. Giọng là tiếng Trung.
 
 Hai người phụ nữ cùng mang hàn thể. Hai mươi năm trước, cả một tòa thành chết trong một đêm, và chuyện ấy dính tới cả hai.
 
@@ -76,6 +76,7 @@ Hình nhân vật và phần lớn tranh là của game *Quỷ Cốc Bát Hoang*
 
 ## Lịch sử
 
+- **0.5.1:** thêm bản tiếng Anh cho toàn bộ lời truyện và chữ của mod, tự đổi theo tiếng của game.
 - **0.5.0:** bốn cảnh kỉ niệm mới (Câu cá, Thả diều, Người kể chuyện, Hợp tấu); Khuynh Thành tặng quà giúp tu luyện, có đưa bù; hai người ghé thăm bất ngờ khi bạn bị thương, có kẻ thù mới, hoặc vì ghen; sửa lời và giọng ở đêm Tuyết Dao mở cửa, thêm lời ở Áo hồng và Hội đèn.
 - **0.4.0:** 16 sự kiện mới, từ đêm Tuyết Dao mở cửa tới lúc bạn biết miếng ngọc là của ai; tạm khóa kết giao và đạo lữ với ba nhân vật của truyện, ai đã kết thì về lại Quen biết; gỡ hẳn hai nhân vật của bản 0.2 khỏi kiếp cũ.
 - **0.3.2:** Mộ Tuyết Dao xuất hiện ở Trúc Cơ Hậu kỳ; ba nhân vật tự lên cảnh giới theo năm tháng và theo bạn; tuổi thọ của họ hiện đúng như người cùng cảnh giới; tranh mới cho cảnh bát canh đóng băng.

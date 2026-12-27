@@ -1,7 +1,7 @@
 // Khóa tình duyên với người của cốt truyện tới khi truyện cho phép (Julytus chốt 26/12/2026): giữ ở mức Quen biết, giấu nút Kết giao, Tỏ lòng, Ngỏ ý. Hảo cảm vẫn tăng như thường.
 // Mở khóa: ghi mo_duyen: '<mã cảnh>' cho người ấy ở truyen/nhan_vat.js, xong cảnh đó thì game lại như cũ.
 import { NGUOI } from '../truyen/nhan_vat.js';
-import { aiCua, duLieu, giuThongBao, kiep, tt } from './chung.js';
+import { aiCua, dich, duLieu, giuThongBao, kiep, tt } from './chung.js';
 
 const THAN = ['bang_huu', 'tri_ky', 'ket_nghia', 'dao_lu', 'concubine']; // bằng hữu cũng chặn: từ đó game tự mở Rung động, Nhân duyên, Thăm bạn cũ, đồng hành
 const dangKhoa = (ai, r) => { const d = duLieu(r), mo = NGUOI[ai]?.mo_duyen; return !!d?.truyen && ['td', 'mo', 'kt'].includes(ai) && !(mo && d.xong?.[mo] !== undefined); };
@@ -11,7 +11,7 @@ const honPhoi = (r, n) => (n.bonds ?? []).filter((b) => b.kind === 'consort' && 
  *  marriageHooks.gate: mọi lần NPC tự cưới nhau đều hỏi qua đây. Ba người này không bao giờ tự cưới, kể cả khi đã mở khóa. */
 export function chanTuGoc() {
   const N = tt.core['character/npc'], H = tt.core['character/npc_bonds'].marriageHooks /* hai bảng này không phải hàm nên chỉ có ở tuTien.core, tuTien.src không có */, laNguoi = (r, id) => { const d = duLieu(r); return !!d?.truyen && ['td', 'mo', 'kt'].some((k) => d[k] && d[k] === id); };
-  N.bondBlockers.push((ctx, n, bac) => { if (!THAN.includes(bac)) return undefined; const d = duLieu(ctx.run), k = d && ['td', 'mo', 'kt'].find((k) => d[k] && ctx.run.npc[d[k]] === n); return k && dangKhoa(k, ctx.run) ? 'duyên chưa tới' : undefined; });
+  N.bondBlockers.push((ctx, n, bac) => { if (!THAN.includes(bac)) return undefined; const d = duLieu(ctx.run), k = d && ['td', 'mo', 'kt'].find((k) => d[k] && ctx.run.npc[d[k]] === n); return k && dangKhoa(k, ctx.run) ? dich('duyên chưa tới') : undefined; });
   const goc = H.gate; H.gate = (ctx, a, b) => laNguoi(ctx.run, a) || laNguoi(ctx.run, b) || !!goc?.call(H, ctx, a, b);
 }
 /** Gỡ sạch tình ý, hôn phối, đồng hành của một NPC với người chơi và với NPC khác; hảo cảm giữ nguyên. */

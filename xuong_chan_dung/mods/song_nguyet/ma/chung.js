@@ -1,11 +1,17 @@
 // Tay cầm dùng chung: game (tt), mod, kiếp đang chơi, người của mod. main.js gọi ganGame ở pha boot; các tệp khác chỉ đọc tt và mod.
 import { NGUOI } from '../truyen/nhan_vat.js';
 import { TRUYEN } from '../truyen/index.js';
+import { EN } from '../truyen/tieng_anh.js';
 
 export const ID = 'song_nguyet';
 export let tt, mod;
 export const ganGame = (a, b) => { tt = a; mod = b; };
 export const el = (ten, them, ...con) => { const e = Object.assign(document.createElement(ten), them); e.append(...con); return e; };
+/** Câu theo tiếng của game: tiếng Việt là câu gốc, mọi tiếng khác dùng tiếng Anh (truyen/tieng_anh.js). Game ghi tiếng vào <html lang> và tải lại trang khi đổi. */
+export const tiengViet = () => /^vi\b/i.test(document.documentElement.lang || 'vi');
+export const dich = (cau, bien) => { const x = tiengViet() ? cau : EN[cau] ?? cau; return bien ? x.replace(/\{(\w+)\}/g, (m, k) => bien[k] ?? m) : x; };
+/** Tên người như game đang hiện: bản tiếng Anh viết tên kiểu bính âm. */
+export const tenHien = (n) => { try { return tt.src['core/character/person_name'].personName(n); } catch { return n?.ten; } };
 export const kiep = () => { try { return tt.state()?.run; } catch { return undefined; } }; // trước pha ready game chưa cho hỏi
 export const duLieu = (r = kiep()) => r?.modData?.[ID];
 export const nguoi = (ai, r = kiep()) => { const id = duLieu(r)?.[ai], n = id && r.npc[id]; return n?.song ? n : undefined; };
