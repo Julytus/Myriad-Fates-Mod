@@ -16,7 +16,7 @@ Open **Settings → Mods → Install mod**, paste this link and press **Install*
 https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chi-duong/chi_duong.zip
 ```
 
-Open the panel from the puzzle-piece icon in the bottom right corner.
+Click the arrow icon at the right edge of the screen to open the panel; drag it to move it. A red icon means the mod is running, and a "!" means it is waiting for you. You can hide the icon in the mod's options and open the panel with the game's Mod (puzzle) button instead.
 
 ## Goals
 

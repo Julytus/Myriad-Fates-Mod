@@ -16,7 +16,7 @@ Vào **Cấu hình → Mods → Cài mod**, dán link này rồi bấm **Cài**:
 https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chi-duong/chi_duong.zip
 ```
 
-Mở bảng bằng biểu tượng mảnh ghép ở góc dưới bên phải.
+Bấm icon mũi tên ở mép phải màn hình để mở bảng, kéo thả để đổi chỗ. Icon nền đỏ là mod đang tự làm, có dấu "!" là mod chờ bạn quyết. Muốn ẩn icon thì tắt trong cấu hình của mod, khi đó mở bảng bằng nút Mod (mảnh ghép) của game.
 
 ## Mục tiêu chọn được
 
