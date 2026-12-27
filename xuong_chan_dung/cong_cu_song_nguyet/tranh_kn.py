@@ -5,8 +5,10 @@ from PIL import Image, ImageOps
 G = os.path.expanduser("~/Pictures/QCBH_TatCa/1_AnhGoc/texture/fortuitous/")
 # tên: (tranh gốc, khung cắt theo tỉ lệ hoặc None)
 BO = {"cd_a": ("jinhua-shuxian-shuzhihua26", None)}
-# vẽ bằng Gemini theo cot_truyen/prompt_ki_niem.md, đã xóa dấu sao (xoa_sao_lon.py): nguon/gemini/<tên>_sach.png. nt_a, nt_b còn làm mềm nét bằng mem_net.py
-BO |= {t: (f"cot_truyen/nguon/gemini/{t}_sach.png", None) for t in ("xn_a", "xn_b", "tb_a", "cd_b", "nt_a", "nt_b", "td6a", "bk_a", "th_a", "dk_a", "dk_b", "nc_a", "hn_a", "hn_b", "du_a")}
+# vẽ bằng Gemini theo cot_truyen/prompt_ki_niem.md và prompt_4_ki_niem.md, đã xóa dấu sao (xoa_sao_lon.py): nguon/gemini/<tên>_sach.png. nt_a, nt_b còn làm mềm nét bằng mem_net.py
+BO |= {t: (f"cot_truyen/nguon/gemini/{t}_sach.png", None) for t in ("xn_a", "xn_b", "tb_a", "cd_b", "nt_a", "nt_b", "td6a", "bk_a", "th_a", "dk_a", "dk_b", "nc_a", "hn_a", "hn_b", "du_a", "cau_a", "cau_b", "cau_c", "dieu_a", "dieu_b", "quan_a", "quan_b", "dan_a", "dan_b", "dan_c")}
+# ghé thăm bất ngờ (truyen/tham_hoi.js), prompt ở cot_truyen/prompt_ghe_tham.md; ba tranh chibi (gt_td_hoi2, gt_kt_ve, gt_td_ghen2) làm mềm nét mức 1.2
+BO |= {t: (f"cot_truyen/nguon/gemini/{t}_sach.png", None) for t in ("gt_td_hoi", "gt_td_hoi2", "gt_kt_hoi", "gt_td_thu", "gt_kt_thu", "gt_td_ve", "gt_kt_ve", "gt_kt_ve2", "gt_td_ghen", "gt_td_ghen2", "gt_kt_ghen", "gt_kt_ghen2")}
 def du_b():  # miếng ngọc của dc_c, ban đêm, ngọc tối đi: lấy từ tranh dc_c đã dựng (tranh_c5.py)
     a = np.asarray(Image.open("cot_truyen/tranh/dc_c.png").convert("RGB"), float); y, x = np.mgrid[0:700, 0:1120]; d = np.hypot((x - 568) / 1.0, (y - 548) / 1.25)
     quang = np.clip(1 - d / 230, 0, 1)[..., None]; ngoc = np.clip((38 - d) / 9, 0, 1)[..., None]; dem = a * .5 + a * .1 * quang

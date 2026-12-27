@@ -1,7 +1,7 @@
 // Cốt truyện đã tới đâu: ai đang có chuyện, ở đâu, đã đủ ngày chưa. Chỉ đọc, không ghi.
 import { NGUOI } from '../truyen/nhan_vat.js';
 import { DUOI, DUOI_CANH_GIOI, TRUYEN } from '../truyen/index.js';
-import { coMat, duLieu, kiep, nguoi, tongCon, tongTruyen, tt } from './chung.js';
+import { coMat, duLieu, kiep, nguoi, thieuQua, tongCon, tongTruyen, tt } from './chung.js';
 import { anhGoc, congThuc } from './hinh.js';
 import { noiHen } from './noi_hen.js';
 
@@ -16,8 +16,8 @@ export function viecXa() {
   }
   return ra;
 }
-/** Sự kiện kế tiếp của người này, mở bằng Trò chuyện: chưa qua, và sự kiện đứng trước đã xong. */
-export const keTiep = (ai) => { const x = duLieu()?.xong ?? {}; return Object.keys(TRUYEN).find((k) => TRUYEN[k].ai === ai && TRUYEN[k].sau && x[k] === undefined && !boQuaSk(k) && x[sauCua(k)] !== undefined && duNghi(k) && duCanhGioi(k)); };
+/** Sự kiện kế tiếp của người này, mở bằng Trò chuyện: chưa qua, và sự kiện đứng trước đã xong. Khuynh Thành còn nợ quà thì đưa bù trước, trừ lúc đã chia tay mà chưa gặp lại (CT tới CD). */
+export const keTiep = (ai) => { const x = duLieu()?.xong ?? {}; if (ai === 'kt' && (x.CT === undefined || x.CD !== undefined) && thieuQua(duLieu()).length) return 'BU'; return Object.keys(TRUYEN).find((k) => TRUYEN[k].ai === ai && TRUYEN[k].sau && x[k] === undefined && !boQuaSk(k) && x[sauCua(k)] !== undefined && duNghi(k) && duCanhGioi(k)); };
 /** Điểm thân với một người: cộng than của các nút đã chọn, tính lại từ xong (nút chính) và phu (nút phụ). truoc: chỉ cộng các cảnh đứng trước cảnh này. */
 export const diemThan = (ai, truoc) => { const x = duLieu()?.xong ?? {}, p = duLieu()?.phu ?? {}, het = Object.keys(TRUYEN); return het.slice(0, truoc ? het.indexOf(truoc) : undefined).filter((k) => TRUYEN[k].ai === ai && x[k] !== undefined).reduce((t, k) => t + (TRUYEN[k].buoc.find((b) => b.hoi && !b.phu && (!b.tranh || b.ghi))?.hoi.find((n) => n.ma === x[k])?.than ?? 0) + TRUYEN[k].buoc.filter((b) => b.hoi && b.nho).reduce((c, b) => c + b.hoi.reduce((q, n) => q + ((p[`${k}.${b.nho}`] ?? []).includes(n.ma) ? n.than ?? 0 : 0), 0), 0), 0); };
 /** Đủ thân để có sự kiện này, chỉ tính các cảnh trước nó: thân thêm ở cảnh sau thì cũng không quay lại nữa. Cửa sổ chơi thử bỏ chờ thì bỏ luôn điều kiện này. */

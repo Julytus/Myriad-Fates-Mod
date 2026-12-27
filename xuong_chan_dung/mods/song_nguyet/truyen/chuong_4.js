@@ -35,7 +35,7 @@ export default {
     ],
   },
   KT2: {
-    ten: 'Lò than còn đỏ', ai: 'kt', sau: '4.2', nghi: 15 / 365, neu: ['4.1', 0],
+    ten: 'Lò than còn đỏ', ai: 'kt', sau: '4.2', nghi: 15 / 365, neu: ['4.1', 0], qua: 'tu_vi',
     buoc: [
       { ta: 'Sao người còn giữ cái lò than này?' },
       { noi: ['kt', 'Để hâm trà.', 'kt_2a'], zh: '温茶用的。' },
@@ -44,6 +44,8 @@ export default {
         { ma: 0, chu: '(Hôm sau mang tới một cái ấm)', than: 1, roi: [{ noi: ['kt', 'Vạch trần người ta mà còn mang theo tang vật. Đặt đó đi.', 'kt_2b'], zh: '拆穿我也就罢了，还带着赃物上门。放那儿吧。' }] },
         { ma: 1, chu: '(Không nói gì)', roi: [{ noi: ['kt', 'Nhìn cái gì. Uống trà đi.', 'kt_2c'], zh: '看什么看。喝你的茶。' }] },
       ] },
+      { noi: ['kt', 'Ngồi không cũng phí. Vận khí đi, ta xem.'] },
+      { ta: '({duoc})', tham: 1 },
     ],
   },
   KT3: {

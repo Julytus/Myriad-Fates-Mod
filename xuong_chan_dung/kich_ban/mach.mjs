@@ -32,10 +32,10 @@ export default async ({ chay, sleep, gui }) => {
   }
   const d = await chay(() => { const { xong, luc } = window.tuTien.state().run.modData.song_nguyet; return { xong, luc }; });
   const than = bamHet.filter(([sk]) => T[sk].ai === 'kt' && Object.keys(T).indexOf(sk) < Object.keys(T).indexOf('KT4')).reduce((t, [sk, b]) => t + (T[sk].nut.find(([c]) => c === b)?.[1] ?? 0), 0);
-  const can = Object.keys(T).filter((k) => (!T[k].neu || d.xong[T[k].neu[0]] === T[k].neu[1]) && (k !== 'KT4' || than >= T.KT4.du)), thieu = can.filter((k) => !qua.includes(k)), thua = qua.filter((k) => !can.includes(k));
-  kiem(`đủ cảnh theo nút đã chọn: ${qua.length} cảnh`, !thieu.length && !thua.length, { thieu, thua, than }); kiem('ghi vào kiếp đúng các cảnh đã qua', JSON.stringify(Object.keys(d.xong).sort()) === JSON.stringify([...qua].sort()), Object.keys(d.xong));
+  const can = Object.keys(T).filter((k) => k !== 'BU' && (!T[k].neu || d.xong[T[k].neu[0]] === T[k].neu[1]) && (k !== 'KT4' || than >= T.KT4.du)), thieu = can.filter((k) => !qua.includes(k)), thua = qua.filter((k) => !can.includes(k));
+  kiem(`đủ cảnh theo nút đã chọn: ${qua.length} cảnh`, !thieu.length && !thua.length /* BU chỉ dành cho kiếp cũ còn thiếu quà: kiếp mới mà thấy là sai */, { thieu, thua, than }); kiem('ghi vào kiếp đúng các cảnh đã qua', JSON.stringify(Object.keys(d.xong).sort()) === JSON.stringify([...qua].sort()), Object.keys(d.xong));
   const som = qua.filter((k) => { let s = T[k].sau, n = T[k].nghi; while (s && !qua.includes(s)) s = T[s].sau; return s && (qua.indexOf(s) > qua.indexOf(k) || d.luc[k] < d.luc[s] + n - 1e-6); }); kiem('đúng thứ tự, đủ ngày nghỉ', !som.length, som);
-  kiem('chỉ dừng ở ba chỗ: chờ Trúc Cơ, chờ Đại viên mãn, hết truyện', JSON.stringify(kep) === JSON.stringify(['1.1', T.TD5 && qua.indexOf('TD5') > qua.indexOf('CT') ? 'TD5' : 'CT', qua.at(-1)]) && qua.at(-1) === 'AT', kep);
+  kiem('chỉ dừng ở ba chỗ: chờ Trúc Cơ, chờ Đại viên mãn, hết truyện', JSON.stringify(kep) === JSON.stringify(['1.1', T.TD5 && qua.indexOf('TD5') > qua.indexOf('CT') ? 'TD5' : 'CT', qua.at(-1)]) && qua.at(-1) === 'DA', kep);
   const g = await chay(() => ({ loi: window.tuTien.state().error ?? null, dev: window.tuTien.state().run.devUsed ?? null })); kiem('không lỗi, không cờ Dev', !g.loi && !g.dev, g);
   console.log('mạch:', qua.join(' '), '| nút:', JSON.stringify(d.xong), '| số năm:', (d.luc[qua.at(-1)] - d.luc['1.1']).toFixed(1)); console.log(hong ? `HỎNG ${hong}` : 'TẤT CẢ ĐẠT');
 };

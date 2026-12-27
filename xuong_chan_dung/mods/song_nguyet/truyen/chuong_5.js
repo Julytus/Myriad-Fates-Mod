@@ -17,6 +17,11 @@ export default {
       ] },
       { ta: 'Nghe quản sự nói, các đệ tử sắp khỏi cả rồi.' },
       { noi: ['kt', 'Hắn thì biết gì. Còn phải chữa lâu.'] },
+      // Lời hẹn dẫn sang HD: bà xuống thành trước (Julytus chốt 27/12/2026)
+      { noi: ['kt', 'Tháng sau, {thanh} có hội đèn.'] },
+      { ta: 'Người muốn đi à?' },
+      { noi: ['kt', 'Ta thiếu người xách đồ.'] },
+      { noi: ['kt', 'Ta xuống trước. Ngươi liệu mà tới.'] },
     ],
   },
   HD: {
@@ -26,6 +31,8 @@ export default {
       { noi: ['kt', 'Đi sát vào. Lạc thì ta không đi tìm đâu.', 'kt_hd'], zh: '跟紧些。走丢了，我可不去找你。' },
       { ta: 'Người chưa đi hội đèn bao giờ sao?' },
       { noi: ['kt', 'Hai mươi năm rồi không đi. Ta tới đâu, người ta dẹp hàng tới đó.'] },
+      { ta: 'Sao họ phải dẹp hàng?' },
+      { noi: ['kt', 'Chắc tại ta đẹp quá, khách quên trả tiền.'] }, // bà lảng đi, không nói vì hàn khí (Julytus chốt 27/12/2026)
       { hoi: [
         { ma: 0, chu: '(Mua cho bà một xiên hồ lô)', than: 1, roi: [
           { noi: ['kt', 'Ta có phải trẻ con đâu.'] },
@@ -44,7 +51,7 @@ export default {
     ],
   },
   KT6: {
-    ten: 'Ván cờ bỏ dở', ai: 'kt', sau: 'HD', nghi: 30 / 365,
+    ten: 'Ván cờ bỏ dở', ai: 'kt', sau: 'HD', nghi: 30 / 365, qua: 'dan',
     buoc: [
       { noi: ['kt', 'Lại đây, đánh với ta một ván.', 'kt_6f'], zh: '过来，陪我下一盘。' },
       { ta: 'Đệ tử cuối cùng khỏi từ nửa tháng trước rồi. Sao người còn chưa về?' },
@@ -58,6 +65,8 @@ export default {
         ] },
         { ma: 1, chu: 'Còn một nước nữa thôi, người đánh nốt đi.', roi: [{ noi: ['kt', 'Ngươi đúng là không hiểu gì cả.', 'kt_6e'], zh: '你啊，真是什么都不懂。' }] },
       ] },
+      { noi: ['kt', 'Này, ăn đi. Ta để lâu quá, sắp hỏng rồi.'] },
+      { ta: '({qua}… Còn mới nguyên, đâu có sắp hỏng.)', tham: 1 },
     ],
   },
   DG: {
@@ -134,7 +143,7 @@ export default {
     buoc: [
       { tranh: 'td5a', ke: 'Cửa vẫn khóa. Sương trắng tràn ra từ khe cửa, dày hơn lần trước.', nut: 'Lại gần' },
       { ta: 'Tình trạng của sư tỷ sao rồi?', an: 1 },
-      { noi: ['td', 'Ta cần một đoạn thời gian nữa. Ngươi đừng tiến vào.', 'td_dc'], an: 1, zh: '我还需要一段时间。你别进来。', cach: '年轻女子，声音清冷虚弱，隔着门，强忍着痛' },
+      { noi: ['td', 'Đừng vào! Ta cần thêm thời gian… Ngươi đừng vào!', 'td_dc'], an: 1, zh: '别进来！我还需要时间……你别进来！', cach: '年轻女子，隔着门用尽力气大喊，声嘶力竭，痛苦喘息，声音发颤' },
       { an: 1, hoi: [
         { ma: 0, chu: '(Vẫn tiến vào, đưa đan cho cô)', than: 1, roi: [
           { tranh: 'dc_b', ke: 'Bạn đẩy cửa. Bão tuyết ập vào mặt, bạn lần từng bước.', nut: 'Đi tiếp' },

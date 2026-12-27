@@ -11,7 +11,7 @@ const CHI_MO_DAU = true;
 /** Chạy một sự kiện của cốt truyện. Ghi lại khi đã chọn; đóng giữa chừng thì lần tới vào tông sẽ gặp lại từ đầu. */
 export async function moTruyen(sk) {
   const T = TRUYEN[sk], ai = T?.ai; if (hop || !nguoi(ai)) return;
-  const phang = (ds) => ds.flatMap((b) => [b, ...(b.hoi ?? []).flatMap((n) => phang(n.roi))]), het = phang(T.buoc), TIEP = [['Tiếp', 'tiep']], hanhDong = (c) => c.startsWith('('), vaiCua = (ds) => ds.find((b) => b.noi)?.noi[0], hop1 = (b) => (!b.neu || duLieu().xong?.[b.neu[0]] === b.neu[1]) && (!b.duoi || kiep().nhanVat.canhGioi < b.duoi) && (!b.tu || kiep().nhanVat.canhGioi >= b.tu) && (!b.da_hen || !!duLieu().hen);
+  const phang = (ds) => ds.flatMap((b) => [b, ...(b.hoi ?? []).flatMap((n) => phang(n.roi))]), het = phang(T.buoc), TIEP = [['Tiếp', 'tiep']], hanhDong = (c) => c.startsWith('('), vaiCua = (ds) => ds.find((b) => b.noi)?.noi[0], hop1 = (b) => (!b.neu || duLieu().xong?.[b.neu[0]] === b.neu[1]) && (!b.duoi || kiep().nhanVat.canhGioi < b.duoi) && (!b.tu || kiep().nhanVat.canhGioi >= b.tu) && (!b.da_hen || !!duLieu().hen) && (!b.bi_thuong || kiep().nhanVat.thuongThe > 0) && (!b.da_cho || (duLieu().ngau?.dan?.[0] === b.da_cho && kiep().nam - duLieu().ngau.dan[1] <= 1));
   datCanh(sk); const h = dungHop(ai, NGUOI[ai].ten, NGUOI[ai].chuc, tenTong(kiep(), ai === 'kt' ? nguoi(ai).que : tongTruyen())); h.goc.dataset.ai = ai; h.goc.dataset.canh = sk; for (const k of ['vang', 'an']) if (T[k]) h.goc.classList.add(k); if (T.buoc[0].noi) h.doiVai(T.buoc[0].noi[0]);
   h.giuCho(het.flatMap((b) => [b.ta, b.noi?.[1], ...(b.tranh ? [] : b.hoi ?? []).map((n) => n.chu)]).filter(Boolean).map(dien), [TIEP, ...het.filter((b) => b.hoi && !b.tranh).map((b) => b.hoi.map((n) => [dien(n.chu)]))]);
   if (mod.options.tieng !== false) { moKhoa(); const co = het.filter((b) => b.noi?.[2] && hop1(b)); if (ac) for (const b of CHI_MO_DAU ? co.filter((b, i) => co.findIndex((c) => c.noi[0] === b.noi[0]) === i) : co) napTieng(b.noi[2]).catch(() => {}); }
@@ -30,7 +30,7 @@ export async function moTruyen(sk) {
         continue;
       }
       if (b.hoi) {
-        const i = await h.hoi(b.hoi.map((n) => [dien(n.chu)])); if (h.xong()) return; im(); if (b.phu) goi('phu', { sk, nho: b.nho, ma: b.hoi[i].ma }); else goi('xong', { sk, chon: b.hoi[i].ma, noi: sk === '2.1' ? noiHen('thanh') : undefined });
+        const i = await h.hoi(b.hoi.map((n) => [dien(n.chu)])); if (h.xong()) return; im(); if (b.phu) goi('phu', { sk, nho: b.nho, ma: b.hoi[i].ma }); else if (T.ngau) goi('ngau_xong', { sk, chon: b.hoi[i].ma }); else goi('xong', { sk, chon: b.hoi[i].ma, noi: sk === '2.1' ? noiHen('thanh') : undefined });
         if (!hanhDong(b.hoi[i].chu)) { await h.noi('ta', dien(b.hoi[i].chu)); await h.nghi(900); }
         await chay(b.hoi[i].roi); continue;
       }

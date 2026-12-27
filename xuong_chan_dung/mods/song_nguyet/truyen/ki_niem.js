@@ -62,7 +62,7 @@ export default {
     ],
   },
   TH: { // ở tông của bà
-    ten: 'Trốn họp', ai: 'kt', sau: 'BK', nghi: 1 / 12,
+    ten: 'Trốn họp', ai: 'kt', sau: 'BK', nghi: 1 / 12, qua: 'tu_vi',
     buoc: [
       { noi: ['kt', 'Suỵt. Cúi đầu xuống. Họ đang tìm ta.', 'kt_th'], zh: '嘘。低头。他们正在找我。' },
       { tranh: 'th_a', ke: 'Trên mái điện, bà ngồi bó gối. Bên dưới, mấy vị trưởng lão chạy tới chạy lui.', nut: 'Ngồi xuống cạnh bà' },
@@ -72,6 +72,8 @@ export default {
         { ma: 0, chu: '(Chia cho bà nửa cái bánh)', than: 1, roi: [{ noi: ['kt', 'Tòng phạm mà còn mang theo lương thực. Được lắm.'] }] },
         { ma: 1, chu: 'Hay là người về họp đi.', roi: [{ noi: ['kt', 'Ngươi đứng về phe nào thế?'] }] },
       ] },
+      { noi: ['kt', 'Nghe họ ba canh giờ, không bằng nghe ta một câu. Vận khí đi.'] },
+      { ta: '({duoc})', tham: 1 },
       { noi: ['kt', 'Hai mươi năm rồi ta mới lại trốn việc. Vui thật.'] },
     ],
   },
@@ -121,7 +123,7 @@ export default {
     ],
   },
   NC: { // ván cờ của KT6
-    ten: 'Nước cờ cuối', ai: 'kt', sau: 'MN', nghi: 1 / 12,
+    ten: 'Nước cờ cuối', ai: 'kt', sau: 'MN', nghi: 1 / 12, qua: 'dot_pha',
     buoc: [
       { tranh: 'nc_a', ke: 'Ván cờ bỏ dở năm ngoái, từng quân vẫn ở chỗ cũ.', nut: 'Nhìn bàn cờ' },
       { ta: 'Người mang cả bàn cờ về đây à?' },
@@ -132,6 +134,8 @@ export default {
         { ma: 0, chu: 'Ta tới thì cần gì cớ.', than: 1, roi: [{ noi: ['kt', '…Vậy ngày mai cũng tới đi.'] }] },
         { ma: 1, chu: 'Vậy để ta nhận thua.', roi: [{ noi: ['kt', 'Không cho. Ngồi đó nghĩ tiếp.'] }] },
       ] },
+      { noi: ['kt', 'Cầm lấy. Sắp thua cờ thì phải có gì an ủi chứ.'] },
+      { ta: '({qua}… Thứ này đâu phải tiện tay mà có.)', tham: 1 },
     ],
   },
   HN: { // nối câu bỏ lửng cuối HD; bà nói đèn chỉ thả cho người đã khuất: hé về những cái tên
@@ -147,6 +151,13 @@ export default {
         { ma: 0, chu: 'Vậy chiếc này để cầu cho người sống lâu.', than: 1, roi: [{ noi: ['kt', '…Lần đầu có người cầu cho ta điều đó.'] }] },
         { ma: 1, chu: 'Để ta vớt lên.', roi: [{ noi: ['kt', 'Thôi, để nó trôi. Chữ ngươi xấu, chẳng ai đọc ra đâu.'] }] },
       ] },
+    ],
+  },
+  BU: { // đưa bù quà cho kiếp đã qua các cảnh có quà từ trước 0.4.1 (Julytus chốt 27/12/2026). Không có sau: keTiep tự gọi khi còn thiếu (thieuQua)
+    ten: 'Túi quà quên đưa', ai: 'kt',
+    buoc: [
+      { noi: ['kt', 'Lần nào cũng quên. Cầm hết đi.'] },
+      { hoi: [{ ma: 0, chu: '(Nhận lấy)', roi: [{ ta: '({bu})', tham: 1 }] }] },
     ],
   },
   DU: { // cảnh kỉ niệm cuối: miếng ngọc yếu đi, dẫn vào Lời khẩn cầu. Vẫn cách nhau hai bước

@@ -1,5 +1,6 @@
 // Tay cầm dùng chung: game (tt), mod, kiếp đang chơi, người của mod. main.js gọi ganGame ở pha boot; các tệp khác chỉ đọc tt và mod.
 import { NGUOI } from '../truyen/nhan_vat.js';
+import { TRUYEN } from '../truyen/index.js';
 
 export const ID = 'song_nguyet';
 export let tt, mod;
@@ -18,6 +19,8 @@ export function coMat(ai) {
   const r = kiep(), n = nguoi(ai, r); if (!n || !r.oNoi) return false;
   try { return tt.src['core/character/npc_place'].npcLocation(tt.game.readCtx(), n) === r.oNoi; } catch (e) { console.warn('[song_nguyet] không hỏi được chỗ của NPC', e); return false; }
 }
+/** Các cảnh có quà đã qua mà chưa nhận: kiếp chơi từ trước bản có quà. */
+export const thieuQua = (d) => Object.keys(TRUYEN).filter((k) => TRUYEN[k].qua && d?.xong?.[k] !== undefined && !(k in (d.qua ?? {})));
 /** Gọi hành động của mod mà không làm mất dòng thông báo game đang hiện. */
 export const goi = (ten, a = {}) => tt.game.modAction(ID, ten, { ...a, thongBao: kiep()?.thongBao });
 export const giuThongBao = (ctx, a) => { if (a.thongBao !== undefined) ctx.run.thongBao = a.thongBao; return 'khong_tick'; };

@@ -106,6 +106,7 @@ Tóc đen dài xõa, búi nhỏ có mũ bạc, áo trắng cổ kín, tay dài. 
 - Thứ tự: KT3, KT5 Áo hồng, `HD` Hội đèn, KT6 Ván cờ, `DG` Đấu giá, KT4 Chén trà rơi, `CT` Chén trà còn ấm. Mỗi cảnh cách nhau một tháng. Sau `CT` bà về tông bên (xóa `trip` trong `ma/hanh_dong.js`).
 - KT4 cần 3 điểm thân, chỉ tính các cảnh trước nó. Chưa đủ thì bỏ qua hẳn, `CT` mở hai tháng sau `DG`.
 - Ở `CT` bà tặng một công pháp có sẵn của game, hợp linh căn và cảnh giới người chơi (`ma/tang.js`). Không được khóa Tỉ thí.
+- Cuối `KT5` bà hẹn đi hội đèn ("Ta xuống trước. Ngươi liệu mà tới."), nên tới `HD` bà đã ở thành. `KT1` mở ngay sau 3.2, không chờ (Julytus chốt 27/12/2026, chưa phát hành).
 - `HD` mở ở tòa thành của chương 2, nơi cả thành chết hai mươi năm trước: tên bà viết trên đèn là tên những người ấy, chưa nói ra, để dành cho cảnh Cuốn sổ tên.
 - `DG`: bà mua viên Ôn Dương Đan cho người chơi mang về cho sư tỷ, trong khi bà cũng cần nó. Viên đan **người chơi còn giữ**, để dành cho một sự kiện sau (Tuyết Dao phát bệnh nguy cấp); chỉ có trong truyện, không thành vật phẩm. Đã xong `DG` là đang có đan.
 - `CT`: "Câu hỏi hôm nay, ta để dành. Lần sau gặp, ngươi phải trả lời thật." Lần gặp lại phải dùng câu này. Bà đã thôi ý định gặp Tuyết Dao.
@@ -115,8 +116,8 @@ Tóc đen dài xõa, búi nhỏ có mũ bạc, áo trắng cổ kín, tay dài. 
 ## Chương 5, nửa sau (từ 26/12/2026)
 
 - **Julytus chốt:** chuyện của Tuyết Dao chỉ mở lại khi người chơi từ **Trúc Cơ Đại viên mãn** trở lên (`canh_gioi: 2, tieu: 3`), cách `CT` hai tháng. Mốc này thay cho mọi chỗ "chờ Trúc Cơ" ở trên. Cảnh đầu là `DC` Đêm cửa mở, hai ngả (lời đã duyệt): nút 0 vẫn tiến vào, đưa Ôn Dương Đan (hết đan, +1 thân); nút 1 chịu đợi, **còn giữ đan** (`xong.DC === 1`), cô không nói gì, sáu tháng sau tự ra (`DC2` Cửa tự mở). Cả hai ngả đều thấy miếng ngọc trên cổ cô. Mộ trưởng lão không có mặt.
-- `DC`, `DC2` đã nối vào `truyen/`, chưa phát hành, đã có giọng (`td_dc`, `td_dc2`, 26/12/2026). Tranh lấy từ QCBH (`tranh_c5.py`), cửa và trong phòng dùng lại `td5a`, `td5d`. Không cho hai người nắm tay: để dành cho TD9. Chơi thử: `choi_thu/dem_cua_mo.bat`. Thử: `bash kich_ban/chay.sh dc`. Tranh miếng ngọc `dc_c` làm bằng Gemini theo `prompt_dc.md` (áo kín cổ), giữ ánh xanh của ngọc.
-- Trước `DC`, chưa đủ cảnh giới thì câu đuổi đầu tiên là "Chưa tới Trúc Cơ Đại viên mãn thì đừng bước qua cửa này." (`duoi_cg`, không giọng). Julytus dặn chưa phát hành (26/12/2026).
+- `DC`, `DC2` đã nối vào `truyen/`, đã phát hành ở 0.4.0 (27/12/2026), đã có giọng (`td_dc`, `td_dc2`, 26/12/2026). Tranh lấy từ QCBH (`tranh_c5.py`), cửa và trong phòng dùng lại `td5a`, `td5d`. Không cho hai người nắm tay: để dành cho TD9. Chơi thử: `choi_thu/dem_cua_mo.bat`. Thử: `bash kich_ban/chay.sh dc`. Tranh miếng ngọc `dc_c` làm bằng Gemini theo `prompt_dc.md` (áo kín cổ), giữ ánh xanh của ngọc.
+- Trước `DC`, chưa đủ cảnh giới thì câu đuổi đầu tiên là "Chưa tới Trúc Cơ Đại viên mãn thì đừng bước qua cửa này." (`duoi_cg`, không giọng). Đã phát hành ở 0.4.0 (27/12/2026).
 - `TD6` Hai bước (lời đã duyệt): một tháng sau `DC` (ngả đưa đan) hoặc `DC2` (ngả đợi), lời đầu khác theo ngả. Người chơi biết miếng ngọc mà chưa nói ra. Giọng `td_6a`, `td_6b`. Tiếp theo: Mộ trưởng lão tìm tới (Lời khẩn cầu).
 - Tới thăm sau `DC`: đã đưa đan thì gặp cảnh nhỏ `ngu`; chịu đợi thì `cho` (đáp qua cửa) tới `DC2`, sau đó là câu của game. Từ `TD6` thì luôn là câu của game.
 - **Đề xuất, Julytus chưa chốt:** bỏ 5.2, 5.3; tiếp theo là Lời khẩn cầu (5.4), Ấm trà đóng băng (TD7), Cuốn sổ tên (KT7, bà quay lại hỏi câu để dành). Hứa giữ kín cho Mộ trưởng lão thì truyện vẫn đi tiếp, tính là lừa Tuyết Dao. Hai bát thuốc (TL1) dời sang chương 7.
@@ -143,7 +144,7 @@ Nằm giữa `TD6` và Lời khẩn cầu, mã ở `truyen/ki_niem.js`. Số th�
 ## Bí mật của miếng ngọc (mã ở `truyen/bi_mat.js`)
 - `LK` Lời khẩn cầu, một tháng sau `DU`: người chơi tự đi hỏi Mộ trưởng lão miếng ngọc có phải của Khuynh Thành không. Ông nhận đã trộm, xin giữ kín. Không có nút chọn, không còn đoạn hòm giày (tranh `lk_b` bỏ).
 - `AT` Ấm trà đóng băng, một tháng sau `LK`: nói thật (nút 0) hay giấu sư tỷ (nút 1, `lua: 'td'`, về sau phải trả giá). Cả hai ngả cô vẫn đeo ngọc.
-- Julytus chốt lời cả ba cảnh `MN`, `LK`, `AT` và duyệt bốn tranh `mn_a`, `at_a`, `at_b`, `at_c` ngày 26/12/2026. Đã dựng ở máy, chưa phát hành. Giọng `td_mn`, `mo_lk`, `td_at` đã gắn.
+- Julytus chốt lời cả ba cảnh `MN`, `LK`, `AT` và duyệt bốn tranh `mn_a`, `at_a`, `at_b`, `at_c` ngày 26/12/2026. Đã phát hành ở 0.4.0 (27/12/2026): mã nút của các cảnh từ `DC` tới `AT` không đổi, không dùng lại, không bỏ. Giọng `td_mn`, `mo_lk`, `td_at` đã gắn.
 - Tiếp theo: Cuốn sổ tên, cách ít nhất một tháng. Dòng để trống như kịch bản gốc ("Bé gái, chừng năm tuổi, nhà cuối phố. Không tìm thấy xác."); người chơi khớp với câu "Đêm ấy ta nhặt được Tuyết Dao". Lời phải gửi duyệt.
 
 ## Khóa tình duyên (Julytus chốt 26/12/2026)
@@ -152,3 +153,18 @@ Nằm giữa `TD6` và Lời khẩn cầu, mã ở `truyen/ki_niem.js`. Số th�
 - **Hai nhân vật beta (Hàn Nguyệt Sương, Thư Nguyệt Dao) đã bỏ hẳn.** Kiếp cũ còn hai người ấy thì `ma/bo_cu.js` xóa khỏi kiếp, rồi gặp Tuyết Dao như kiếp mới. Mã, lời và 44 tệp tiếng cũ cất ở `cot_truyen/bo/beta/`. Khi phát hành phải ghi rõ.
 - Kiếp cũ đã là bằng hữu, có tình ý hoặc đã cưới: đưa về Quen biết. Khi phát hành phải ghi rõ trong `moi.json` và README.
 - Mở khóa: ghi `mo_duyen: '<mã cảnh>'` cho từng người ở `truyen/nhan_vat.js`. **Chưa chọn cảnh nào**, bàn với Julytus trước. Thử: `bash kich_ban/chay.sh duyen`.
+
+## Sau 0.4.0, chưa phát hành (27/12/2026)
+
+- Quà tu luyện của Khuynh Thành: `qua` ở KT2, TH (tu vi 18%), KT6 (đan tu vi), NC (đan đột phá); `BU` đưa bù cho kiếp đã qua. Thử: `bash kich_ban/chay.sh qua`.
+- `DC`: câu đầu của Tuyết Dao đổi thành "Đừng vào! Ta cần thêm thời gian… Ngươi đừng vào!", giọng hét (Julytus chọn bản E). Tạo bằng IndexTTS-2, mức cảm xúc giận 0,45, buồn 0,1, sợ 0,6, nâng to 1,8 lần: cách này ra tiếng hét tốt hơn lời dặn đọc. Giọng cũ: `giong_mau/tieng_bo/td_dc_040.mp3`.
+- Bốn kỉ niệm mới: lời ở `nhap_4_ki_niem.md` (đã duyệt), tranh theo `prompt_4_ki_niem.md` (chờ duyệt). Kế hoạch chung: `ke_hoach_tiep.md`.
+
+## Ghé thăm bất ngờ (Julytus chốt 27/12/2026, chưa phát hành)
+
+- Lời ở `truyen/tham_hoi.js`, lúc tới ở `ma/ngau.js`. Không ghi vào `xong`, không cộng điểm thân.
+- Hỏi thăm: thương nhẹ 20%, thương nặng 50%, hai lần hỏi thăm hoặc trả thù cách nhau ít nhất một năm (Julytus chốt 27/12/2026); cho đan trị thương theo cảnh giới. Trả thù: 50% khi có mối thù mới (`run.grudges` của game, chỉ có ở kiếp Thế giới sống); để đi thì một tháng sau về, kèm linh thạch. Ghen: 40%, mỗi năm một lần. Ba loại chỉ mở khi vào tông, thành, trấn, kinh đô.
+- Tuyết Dao tới từ `TD2` tới trước `2.1`, rồi từ `TD6`; Khuynh Thành từ `KT3` tới trước `CT`, rồi từ `CD` (giữa hai cảnh ấy bà và người chơi chưa gặp lại nhau, túi quà `BU` cũng chờ tới sau `CD`). Ghen: cô từ `TD6`, bà từ `CD`, và lần gặp gần nhất phải là với người kia. **Viết cảnh mới mà Tuyết Dao giận hay xa cách thì phải sửa `DI_DUOC`.**
+- Kẻ thù là NPC thật, mod không đổi gì ở người ấy, nên lời không kể là chết hay tàn phế.
+- `hoi_kt0` (núi lọ đan) đã bỏ theo lời Julytus 27/12/2026, tranh gốc còn ở `nguon/gemini/gt_kt_hoi2*`, giọng ở `giong_mau/tieng_bo/`.
+- 12 tranh `gt_*` vẽ riêng (Julytus duyệt 27/12/2026, không dùng ảnh cũ), prompt ở `prompt_ghe_tham.md`, dựng bằng `tranh_kn.py`; 5 cảnh `hoi_td2`, `hoi_kt2`, `thu_td1`, `thu_kt1`, `ve_td1` không có tranh. Chơi thử: `choi_thu/ghe_tham.bat` (nút ◀ ▶ đi qua đủ 17 cảnh). Thử: `bash kich_ban/chay.sh ngau`; các bài khác được `chay.sh` tắt phần này bằng `song_nguyet:tat_ngau`.

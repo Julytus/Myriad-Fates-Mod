@@ -21,7 +21,7 @@ try {
   const { TRUYEN } = await import(pathToFileURL(path.join(tam, 'truyen/index.js'))), { NGUOI } = await import(pathToFileURL(path.join(tam, 'truyen/nhan_vat.js')));
   const phang = (ds) => ds.flatMap((b) => [b, ...(b.hoi ?? []).flatMap((n) => phang(n.roi))]), tranh = new Set(), tieng = new Set(), thieu = [], nut = {};
   for (const [k, T] of Object.entries(TRUYEN)) {
-    if (T.sau && !TRUYEN[T.sau]) hong.push(`${k}: sau trỏ tới sự kiện không có: ${T.sau}`); if (T.sau && !T.nghi && !T.noi_o) hong.push(`${k}: thiếu nghi (giãn cách)`); if (!NGUOI[T.ai]) hong.push(`${k}: ai không có trong nhan_vat.js: ${T.ai}`);
+    if (T.sau && !TRUYEN[T.sau]) hong.push(`${k}: sau trỏ tới sự kiện không có: ${T.sau}`); if (T.sau && !T.nghi && !T.noi_o && !T.lien) hong.push(`${k}: thiếu nghi (giãn cách)`); if (!NGUOI[T.ai]) hong.push(`${k}: ai không có trong nhan_vat.js: ${T.ai}`);
     for (const b of phang(T.buoc)) if (b.hoi) { // mã nút: đủ, không trùng; lượt chọn phụ phải có tên để ghi
       const ma = b.hoi.map((n) => n.ma); if (ma.some((x) => !Number.isInteger(x)) || new Set(ma).size !== ma.length) hong.push(`${k}: nút thiếu ma hoặc trùng ma: ${b.hoi.map((n) => n.chu).join(' / ')}`);
       const phu = b.phu || (b.tranh && !b.ghi); if (!T.lap && phu && !b.nho) hong.push(`${k}: lượt chọn phụ thiếu nho`); if (!T.lap) (nut[phu ? `${k}.${b.nho}` : k] ??= {}), b.hoi.forEach((n) => { nut[phu ? `${k}.${b.nho}` : k][n.ma] = n.chu; });

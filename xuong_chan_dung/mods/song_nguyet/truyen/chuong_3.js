@@ -19,7 +19,7 @@ export default {
     buoc: [
       { tranh: '3_2', ke: 'Đại trưởng lão Cơ Khuynh Thành ở lại biệt viện phía tây. Trời chưa vào đông mà quanh bà đã có tuyết. Không ai dám tới gần.', nut: 'Có người gọi bạn' },
       { noi: ['qs', 'Biệt viện phía tây đang thiếu người mang trà cho Cơ đại trưởng lão. Ai cũng sợ, không chịu đi.'] },
-      { noi: ['qs', 'Bà ấy chỉ đích danh ngươi, người đã cõng đại sư tỷ ra hôm đó. Từ mai, việc này giao cho ngươi.'] },
+      { noi: ['qs', 'Bà ấy chỉ đích danh ngươi, người đã cõng đại sư tỷ ra hôm đó. Từ hôm nay, việc này giao cho ngươi.'] },
       { hoi: [
         { ma: 0, chu: 'Vâng.', roi: [] },
         { ma: 1, chu: 'Sao lại là ta?', roi: [{ noi: ['qs', 'Ta cũng muốn biết. Bà ấy không nói.'] }] },
@@ -27,7 +27,7 @@ export default {
     ],
   },
   KT1: {
-    ten: 'Chén trà đầu tiên', ai: 'kt', sau: '3.2', nghi: 1 / 365,
+    ten: 'Chén trà đầu tiên', ai: 'kt', sau: '3.2', lien: 1, // nối ngay sau khi quản sự giao việc (Julytus chốt 27/12/2026)
     buoc: [
       { neu: ['2.2', 0], noi: ['kt', 'Là người biết nói cảm ơn hôm trước. Vào đi.', 'kt_1a'], zh: '是那天会道谢的人啊。进来吧。' },
       { neu: ['2.2', 1], noi: ['kt', 'Là người không biết nói cảm ơn hôm trước. Thôi, vào đi.', 'kt_1b'], zh: '是那天不会道谢的人啊。罢了，进来吧。' },

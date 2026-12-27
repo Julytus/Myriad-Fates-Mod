@@ -11,6 +11,7 @@
 | `truyen/index.js` | Gộp các chương. **Đầu tệp ghi cách viết một bước** (noi, ta, tranh, hoi, nghi, neu...) |
 | `truyen/chuong_<n>.js` | Cốt truyện, mỗi chương một tệp |
 | `truyen/tham_tuyet_dao.js` | Cửa khóa, bị đuổi khi tới thăm lúc cô không có chuyện |
+| `truyen/tham_hoi.js` | Ghé thăm bất ngờ: hỏi thăm, trả thù, đòi nợ về, ghen (17 cảnh) |
 | `truyen/nhan_vat.js` | Nhân vật: tên, hình, áo theo cảnh, bậc, màu |
 | `ma/` | Mã theo việc, xem bảng dưới |
 | `tranh/`, `tieng/`, `hinh/` | Thẻ tranh (webp 1120x700), giọng (mp3), hình cả người đóng gói |
@@ -23,6 +24,7 @@
 | `noi_hen.js` | Vùng hoang lịch luyện, tòa thành chương 2 |
 | `chay_truyen.js` | Chạy một cảnh từng bước |
 | `bo_cu.js` | Xóa hai nhân vật của bản beta 0.2 khỏi kiếp cũ |
+| `ngau.js` | Ghé thăm bất ngờ: tỉ lệ, khoảng cách, ai tới, ghi quà |
 | `luc_hien.js` | Chọn lúc tự mở khung |
 | `hop.js`, `hop.css` | Khung đối thoại |
 | `duyen.js` | Khóa Kết giao, Tỏ lòng, Ngỏ ý với ba người tới khi truyện cho phép; mở bằng `mo_duyen` trong `nhan_vat.js` |
@@ -36,7 +38,7 @@ Các tệp chỉ được nhập một chiều: `main` → `luc_hien` → `chay_
 
 ## Dữ liệu trong kiếp của người chơi
 
-`run.modData.song_nguyet`: `xong` (cảnh → mã nút đã chọn), `luc` (năm xem xong), `phu` (lượt chọn phụ), `tong` (tông của truyện), `td` `mo` `kt` (id người), `noi` `thanh` (nơi hẹn), `tang`, `hen`.
+`run.modData.song_nguyet`: `xong` (cảnh → mã nút đã chọn), `luc` (năm xem xong), `phu` (lượt chọn phụ), `tong` (tông của truyện), `td` `mo` `kt` (id người), `noi` `thanh` (nơi hẹn), `tang`, `hen`, `ngau` (ghé thăm bất ngờ, giải thích ở đầu `ma/ngau.js`).
 
 - **Mã nút `ma` đã phát hành thì không đổi, không dùng lại, không bỏ.** `kiem_ma.mjs` so với `kich_ban/nut_da_phat.json`. Đổi chữ, đổi thứ tự thì được.
 - Chèn cảnh vào giữa mạch: người đã qua cảnh đứng sau thì tự bỏ qua (`daQua`).

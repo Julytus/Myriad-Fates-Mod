@@ -1,5 +1,6 @@
 // Khung đối thoại: hai người, hộp chữ, nút, thẻ tranh. Kiểu ở hop.css. Chỉ dựng và điều khiển khung; nội dung do chay_truyen.js, chay_beta.js đưa vào.
 import { NGUOI } from '../truyen/nhan_vat.js';
+import { TRUYEN } from '../truyen/index.js';
 import { aiCua, doi, duLieu, el, kiep, mod, tenTong, tongTruyen, tt } from './chung.js';
 import { im } from './giong.js';
 import { anhGoc, anhTa, congThuc, ctTa } from './hinh.js';
@@ -9,13 +10,20 @@ import { noiHen } from './noi_hen.js';
 export let hop; // khung đang mở
 let canhNay; // cảnh đang mở, để người ấy mặc đúng áo của cảnh
 export const datCanh = (sk) => { canhNay = sk; };
+/** {qua}: tên món vừa nhận ở cảnh đang mở · {duoc}: câu nghĩ sau khi được chỉ cách vận khí · {bu}: câu nghĩ khi nhận túi đưa bù. */
+function loiQua(d) {
+  const id = d.qua?.[canhNay], ten = (id && tenVat(id)) || 'Băng Phách Đan', bu = (d.bu ?? []).map((k) => d.qua?.[k]).filter(Boolean), mon = [...new Set(bu.map(tenVat).filter(Boolean))].join(', ') || (d.bu ? '' : 'Băng Phách Đan, Dưỡng Anh Đan');
+  const n = d.ngau ?? {}, ngau = TRUYEN[canhNay]?.ngau, ke = ngau && (n.ve?.canh === canhNay ? n.ve : n.cho?.canh === canhNay ? n.cho : undefined)?.npc;
+  if (ngau) return { qua: (n.qua && tenVat(n.qua)) || 'đan trị thương', ke_thu: kiep().npc[ke]?.ten ?? n.ten ?? 'kẻ đó', doi_lai: n.doi_lai ?? 100 };
+  return { linh_thach: d.linh_thach ?? 100, qua: ten, duoc: id && id !== 'tu_vi' ? `Bà ấy nhét vào tay mình một viên ${ten}.` : 'Linh khí chạy thông hẳn. Tu vi tăng lên rồi.', bu: [mon && `Trong túi có ${mon}.`, (!d.bu || bu.includes('tu_vi')) && 'Linh khí tràn vào người, tu vi tăng lên rồi.'].filter(Boolean).join(' ') || 'Mình phải cất kỹ mới được.' };
+}
 export function dien(cau) {
   const r = kiep(), d = duLieu(r), ta = r.nhanVat;
-  const bien = { han: ta.gioiTinh === 'nu' ? 'muội ấy' : 'hắn', noi: d.truyen && cau.includes('{noi}') && tenTong(r, noiHen('ll')), thanh: d.truyen && cau.includes('{thanh}') && tenTong(r, noiHen('thanh')), ta: ta.ten, tong: tenTong(r, tongTruyen(r)) ?? 'bản tông', que: tenTong(r, d.que) ?? 'tông ta', tong_kt: tenTong(r, r.npc?.[d.kt]?.que) ?? 'tông bên', cong_phap: (d.tang && tenVat(d.tang)) || 'Vô Danh Tâm Pháp' };
+  const bien = { han: ta.gioiTinh === 'nu' ? 'muội ấy' : 'hắn', noi: d.truyen && cau.includes('{noi}') && tenTong(r, noiHen('ll')), thanh: d.truyen && cau.includes('{thanh}') && tenTong(r, noiHen('thanh')), ta: ta.ten, tong: tenTong(r, tongTruyen(r)) ?? 'bản tông', que: tenTong(r, d.que) ?? 'tông ta', tong_kt: tenTong(r, r.npc?.[d.kt]?.que) ?? 'tông bên', cong_phap: (d.tang && tenVat(d.tang)) || 'Vô Danh Tâm Pháp', ...loiQua(d) };
   return cau.replace(/\{(\w+)\}/g, (_, k) => bien[k] ?? '');
 }
 /** Đồng môn góp chuyện: người trẻ nhất đang ở tông của người chơi, không phải người của cốt truyện hay đối thủ. */
-const KHACH = { dm: { chuc: 'Đồng môn', tim: () => dongMon() }, qs: { chuc: 'Quản sự', tim: () => dongMon(true) }, hau: { chuc: 'Người hầu', tim: () => undefined /* chỉ nghe tiếng: đệ tử nào đứng ra cũng ăn mặc quá sang */ } }; // người phụ, không có giọng
+const KHACH = { dm: { chuc: 'Đồng môn', tim: () => dongMon() }, qs: { chuc: 'Quản sự', tim: () => dongMon(true) }, hau: { chuc: 'Người hầu', tim: () => undefined /* chỉ nghe tiếng: đệ tử nào đứng ra cũng ăn mặc quá sang */ }, tre: { chuc: 'Đứa trẻ', tim: () => undefined } }; // người phụ, không có giọng
 /** gia: người lớn tuổi nhất, làm quản sự. */
 function dongMon(gia) {
   const r = kiep(), tong = tongTruyen(r), L = tt.src['core/character/npc_place'].npcLocation, c = tt.game.readCtx();

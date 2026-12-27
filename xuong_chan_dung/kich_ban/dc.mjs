@@ -31,7 +31,7 @@ export default async ({ chay, chup, sleep, gui }) => {
   kiem('trước đó cô không tự mở cảnh', !(await chay(() => !!document.querySelector('.sn-hop'))));
   await bam('Đêm cửa mở');
   const NGOC = 'ta:(Miếng ngọc này… là thứ đại trưởng lão đang tìm.)', r = await di(i, a?.('dc') ?? 'doi');
-  la('DC', r, 'tranh:Cửa vẫn khóa. Sương trắng tràn ra từ khe cửa, dày hơn lần trước.|ta:Tình trạng của sư tỷ sao rồi?|td:Ta cần một đoạn thời gian nữa. Ngươi đừng tiến vào.|' + (i ? 'td:…' : 'tranh:Bạn đẩy cửa. Bão tuyết ập vào mặt, bạn lần từng bước.|tranh:Cô co người trong góc, môi tái nhợt.|td:Ta đã bảo đừng vào…|ta:Tỷ uống đi. Uống xong rồi hẵng mắng.|td:…Ôn Dương Đan? Ngươi lấy đâu ra?|ta:Có người mua cho tỷ.|tranh:Gió lặng dần. Trên cổ cô có một miếng ngọc, lúc sáng lúc tắt.|' + NGOC + '|td:…Sao ngươi không bao giờ chịu nghe lời ta?'));
+  la('DC', r, 'tranh:Cửa vẫn khóa. Sương trắng tràn ra từ khe cửa, dày hơn lần trước.|ta:Tình trạng của sư tỷ sao rồi?|td:Đừng vào! Ta cần thêm thời gian… Ngươi đừng vào!|' + (i ? 'td:…' : 'tranh:Bạn đẩy cửa. Bão tuyết ập vào mặt, bạn lần từng bước.|tranh:Cô co người trong góc, môi tái nhợt.|td:Ta đã bảo đừng vào…|ta:Tỷ uống đi. Uống xong rồi hẵng mắng.|td:…Ôn Dương Đan? Ngươi lấy đâu ra?|ta:Có người mua cho tỷ.|tranh:Gió lặng dần. Trên cổ cô có một miếng ngọc, lúc sáng lúc tắt.|' + NGOC + '|td:…Sao ngươi không bao giờ chịu nghe lời ta?'));
   const AN = i ? [1, 1, 1] : [1, 1, 0, 0, 0, 0, 0, 0]; kiem('ngoài cửa chỉ nghe tiếng, vào phòng mới thấy cô', JSON.stringify(r.filter((x) => 'an' in x).map((x) => +x.an)) === JSON.stringify(AN), r.map((x) => [x.k, x.an]));
   kiem('ghi đúng nút', (await xong()).DC === i, await xong()); await qua(1); d = await dong();
   if (i) {

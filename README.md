@@ -2,7 +2,7 @@
 
 **Tiếng Việt** | [English](README.en.md)
 
-Mod cốt truyện có lồng tiếng cho *Vạn Kiếp Tu Tiên* (Myriad Fates). Tác giả: **Julytus**. Bản **0.4.0**: 39 sự kiện, mạch truyện sẽ còn viết tiếp.
+Mod cốt truyện có lồng tiếng cho *Vạn Kiếp Tu Tiên* (Myriad Fates). Tác giả: **Julytus**. Bản **0.5.0**: 43 sự kiện và những lần ghé thăm bất ngờ, mạch truyện sẽ còn viết tiếp.
 
 Hai người phụ nữ cùng mang hàn thể. Hai mươi năm trước, cả một tòa thành chết trong một đêm, và chuyện ấy dính tới cả hai.
 
@@ -30,13 +30,15 @@ Chạy độc lập được. Có thêm [Quỷ Cốc Dị Dung](https://github.c
 
 ## Chơi thế nào
 
-- **Gia nhập một tông môn** là Tuyết Dao tới gặp bạn. Đang ở sẵn trong tông rồi mới cài mod cũng được: về tông là gặp. Tông do bạn tự lập thì không có truyện này.
+- **Gia nhập một tông môn** là Tuyết Dao tới gặp bạn. Đang ở sẵn trong tông rồi mới cài mod cũng được: về tông là gặp. Khởi đầu trọn vẹn nhất là gia nhập tông từ Luyện Khí cảnh. Tông do bạn tự lập thì không có truyện này.
 - **Kiếp đã chơi bản 0.2.0:** hai nhân vật cũ, Hàn Nguyệt Sương và Thư Nguyệt Dao, bị gỡ hẳn khỏi kiếp và không lấy lại được. Sau đó bạn gặp Mộ Tuyết Dao như ở kiếp mới.
 - **Lên Trúc Cơ** thì truyện mở tiếp. Các sự kiện cách nhau từ vài ngày tới vài tháng trong game, cứ tu luyện bình thường.
 - **Lên Trúc Cơ Đại viên mãn** thì mở nửa sau: Tuyết Dao bước ra khỏi cánh cửa đóng kín.
 - **Ai đang có chuyện thì có dấu "!"** trên bản đồ và một dòng trong cột Trước mắt. Tới đó rồi bấm vào dòng ấy.
 - **Có những câu phải chọn.** Có lựa chọn mở thêm cảnh, có lựa chọn khiến Khuynh Thành thân với bạn hơn hoặc không.
 - **Lúc chia tay**, Khuynh Thành tặng bạn một công pháp có sẵn trong game, hợp linh căn và cảnh giới của bạn.
+- **Khuynh Thành giúp bạn tu luyện:** ở năm cảnh, cô tặng tu vi, đan dược, đan đột phá hoặc linh thạch, hợp với cảnh giới của bạn. Đã qua những cảnh ấy ở bản cũ thì cô đưa bù.
+- **Ghé thăm bất ngờ:** khi bạn vào tông, thành, trấn hay kinh đô, một trong hai người có thể tới hỏi thăm vì bạn đang bị thương, đòi đi tìm kẻ vừa gây thù với bạn, hoặc ghen. Chuyện kẻ thù chỉ có ở kiếp Thế giới sống.
 - Chạm chỗ nào cũng đi tiếp, phím 1–9 chọn câu, Esc để thoát. Thoát giữa chừng thì lần sau xem lại cảnh đó từ đầu.
 
 **Rời tông thì sao?** Đã gặp Tuyết Dao rồi thì truyện vẫn tiếp tục ở tông của cô, kể cả khi bạn bị đuổi hay theo tông khác: cứ đi theo dấu "!". Chưa gặp mà đã đổi tông thì cô là người của tông mới. Nhân vật trong truyện không mất vì tai nạn hay tuổi già, nhưng nếu chính bạn giết họ, hoặc tông của Tuyết Dao bị diệt, thì truyện dừng ở đó.
@@ -60,13 +62,13 @@ Lồng tiếng, âm lượng giọng (mặc định 45%, nhân với âm lượn
 - Thêm ba NPC thật vào kiếp: Mộ Tuyết Dao, Cơ Khuynh Thành và Mộ trưởng lão. Gỡ mod thì họ vẫn còn trong kiếp đó.
 - Ba người này tự lên cảnh giới theo năm tháng, và luôn cao hơn bạn cho tới khi chạm mức cao nhất của game.
 - **Ba người này tạm chưa kết giao, tỏ lòng, ngỏ ý hay thành đạo lữ được**, và cũng không tự cưới NPC khác; truyện sẽ mở sau. Kiếp nào đã lỡ kết giao hay cưới một trong ba người thì quan hệ ấy về lại Quen biết, hảo cảm giữ nguyên. NPC khác không bị ảnh hưởng.
-- Phần thưởng duy nhất là công pháp kể trên, mỗi kiếp một lần. Không đổi chỉ số hay cân bằng.
-- **Không khóa Tỉ thí.** Đã thử mở phòng Tỉ thí sau khi nhận công pháp.
+- Phần thưởng là món có sẵn của game: công pháp và năm món quà của Khuynh Thành, mỗi thứ một lần trong kiếp; đan trị thương hoặc linh thạch trong vài lần ghé thăm. Không đổi luật hay cân bằng của game.
+- **Không khóa Tỉ thí.** Đã thử mở phòng Tỉ thí sau khi nhận quà.
 - Khi mở game, mod đọc số bản mới từ GitHub, không được thì từ jsDelivr. Mod không gửi dữ liệu nào của bạn.
 
 ## Đã thử
 
-Thử trên bản game ngày 26/12/2026, chạy độc lập và chạy cùng Quỷ Cốc Dị Dung 1.1.14, ở khổ máy tính và khổ điện thoại. Chưa thử trên iPhone thật.
+Thử trên bản game ngày 27/12/2026, chạy độc lập và chạy cùng Quỷ Cốc Dị Dung 1.1.14, ở khổ máy tính và khổ điện thoại. Chưa thử trên iPhone thật.
 
 ## Nguồn hình và tiếng
 
@@ -74,6 +76,7 @@ Hình nhân vật và phần lớn tranh là của game *Quỷ Cốc Bát Hoang*
 
 ## Lịch sử
 
+- **0.5.0:** bốn cảnh kỉ niệm mới (Câu cá, Thả diều, Người kể chuyện, Hợp tấu); Khuynh Thành tặng quà giúp tu luyện, có đưa bù; hai người ghé thăm bất ngờ khi bạn bị thương, có kẻ thù mới, hoặc vì ghen; sửa lời và giọng ở đêm Tuyết Dao mở cửa, thêm lời ở Áo hồng và Hội đèn.
 - **0.4.0:** 16 sự kiện mới, từ đêm Tuyết Dao mở cửa tới lúc bạn biết miếng ngọc là của ai; tạm khóa kết giao và đạo lữ với ba nhân vật của truyện, ai đã kết thì về lại Quen biết; gỡ hẳn hai nhân vật của bản 0.2 khỏi kiếp cũ.
 - **0.3.2:** Mộ Tuyết Dao xuất hiện ở Trúc Cơ Hậu kỳ; ba nhân vật tự lên cảnh giới theo năm tháng và theo bạn; tuổi thọ của họ hiện đúng như người cùng cảnh giới; tranh mới cho cảnh bát canh đóng băng.
 - **0.3.1:** hộp thoại, thẻ tranh và nút theo Kiểu viền bạn chọn trong Quỷ Cốc Dị Dung; tên mod trong game là Song Nguyệt.

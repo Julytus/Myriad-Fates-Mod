@@ -2,11 +2,16 @@
 // Bấm ◀: mở lại sự kiện đứng trước. Bấm ▶: sang sự kiện tiếp theo. Các sự kiện từ chỗ tới trở đi coi như chưa xem; các sự kiện trước giữ nút đã chọn, chưa chọn thì coi như nút đầu.
 (() => {
   const cho = (ms) => new Promise((k) => setTimeout(k, ms)), S = () => window.songNguyet, g = () => window.tuTien.game, xong = () => (window.tuTien?.phase === 'ready' ? window.tuTien.state()?.run?.modData?.song_nguyet?.xong : undefined); // hỏi trước pha ready là game hiện bảng lỗi
-  const ds = () => Object.keys(S().truyen).filter((k) => !S().truyen[k].lap); let nay = '1.1', ban = false;
+  const ds = () => Object.keys(S().truyen).filter((k) => (localStorage.snNgau ? S().truyen[k].ngau : !S().truyen[k].lap)); // snNgau: chơi thử các cảnh ghé thăm
+  let nay = '1.1', ban = false;
   async function toi(sk) {
     if (ban || !xong()) return; ban = true;
     try {
       document.querySelector('.sn-hop .sn-dong')?.click(); for (let i = 0; i < 40 && document.querySelector('.sn-hop'); i++) await cho(50);
+      if (S().truyen[sk].ngau) { // coi như đang bị thương nặng, kẻ thù là một NPC bất kỳ
+        localStorage.snNgau = 1; g().act((c) => { const r = c.run, d = r.modData.song_nguyet, npc = Object.keys(r.npc).find((k) => r.npc[k].song && !['td', 'mo', 'kt'].some((x) => d[x] === k)); r.nhanVat.thuongThe = 2; d.ngau = { thuong: 2, oan: 1e9, dem: Object.keys(d.xong).length, luc: {}, xem: {}, dan: ['td', r.nam], [S().truyen[sk].ngau === 've' ? 've' : 'cho']: { canh: sk, tu: 0, han: 1e9, npc } }; return 'khong_tick'; });
+        nay = sk; S().moTruyen(sk); ve(); return;
+      }
       const D = ds(), v = D.indexOf(sk), cu = { ...xong() };
       for (const k of D.slice(0, v)) if (cu[k] === undefined) g().modAction('song_nguyet', 'xong', { sk: k, chon: 0 });
       g().act((c) => { const d = c.run.modData.song_nguyet; for (const k of D.slice(v)) { delete d.xong[k]; delete d.luc?.[k]; } c.run.viTri = c.run.oNoi = c.run.flags.mon_phai; return 'khong_tick'; });
@@ -19,5 +24,5 @@
   for (const s of ['mousedown', 'pointerdown', 'pointerup', 'click', 'wheel', 'contextmenu', 'keydown']) thanh.addEventListener(s, (e) => e.stopPropagation());
   function ve() { const D = ds(), i = D.indexOf(nay); ten.textContent = `${i + 1}/${D.length} · ${S().truyen[nay].ten}`; lui.style.opacity = i > 0 ? 1 : .3; tiep.style.opacity = i < D.length - 1 ? 1 : .3; }
   setInterval(() => { if (!window.songNguyet || !xong()) { thanh.remove(); return; } if (!thanh.isConnected) document.body.append(thanh); dangMo(); ve(); }, 400);
-  window.snThu = { ds, nay: () => nay, ban: () => ban, xong: () => ({ ...xong() }) };
+  window.snThu = { ds, toi, nay: () => nay, ban: () => ban, xong: () => ({ ...xong() }) };
 })();

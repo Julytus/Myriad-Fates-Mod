@@ -1,8 +1,8 @@
 // Hành động ghi vào kiếp: tạo người, ghi cảnh đã qua. Chỉ ba hàm hanh... được sửa dữ liệu của kiếp, và chỉ trong modData.song_nguyet.
 import { NGUOI } from '../truyen/nhan_vat.js';
 import { TRUYEN } from '../truyen/index.js';
-import { duLieu, giuThongBao, tongCon, tongTruyen, tt } from './chung.js';
-import { boVaoTui, chonCongPhap } from './tang.js';
+import { duLieu, giuThongBao, thieuQua, tongCon, tongTruyen, tt } from './chung.js';
+import { boVaoTui, chonCongPhap, traoQua } from './tang.js';
 
 /** Tông khác cùng phe, còn đứng, gần tông slot, không phải tông người chơi đang theo. Không còn tông cùng phe thì lấy tông phe khác: thiếu Khuynh Thành là truyện kẹt. */
 function tongKhac(ctx, F, slot, h) {
@@ -44,6 +44,8 @@ export function hanhXong(ctx, a, h) {
       delete ctx.run.npc[d.kt]?.trip;
       if (!d.tang) try { const id = chonCongPhap(ctx, h); if (id) { boVaoTui(ctx, id); d.tang = id; } } catch (e) { console.warn('[song_nguyet] không tặng được công pháp', e); }
     }
+    const cho = a.sk === 'BU' ? thieuQua(d) : TRUYEN[a.sk].qua && !(a.sk in (d.qua ?? {})) ? [a.sk] : []; // quà vào túi ngay khi ghi nút, mỗi cảnh một lần; BU đưa bù các cảnh đã qua từ trước khi có quà
+    for (const k of cho) (d.qua ??= {})[k] = traoQua(ctx, TRUYEN[k].qua); if (a.sk === 'BU' && cho.length) d.bu = cho; if (d.qua?.CA) d.linh_thach = d.qua.CA;
     h.setData(d); }
   return giuThongBao(ctx, a);
 }
