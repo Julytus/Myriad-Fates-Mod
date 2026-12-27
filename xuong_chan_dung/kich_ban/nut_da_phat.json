@@ -145,6 +145,9 @@
   "0": "Vậy chiếc này để cầu cho người sống lâu.",
   "1": "Để ta vớt lên."
  },
+ "BU": {
+  "0": "(Nhận lấy)"
+ },
  "DU": {
   "0": "Ta ước năm sau lại được ngồi đây.",
   "1": "Ta không tin mấy thứ này."
@@ -157,5 +160,21 @@
  "AT": {
   "0": "Miếng ngọc của tỷ là của Khuynh Thành. Sư phụ đã trộm nó để cứu người.",
   "1": "Không có gì đâu."
+ },
+ "CA": {
+  "0": "Vậy là ta thua. Để ta nướng.",
+  "1": "Thế này là ăn gian."
+ },
+ "DV": {
+  "0": "(Cầm cuộn dây, đưa cho cô)",
+  "1": "Vậy ta thả, tỷ xem."
+ },
+ "QR": {
+  "0": "(Gắp thức ăn vào bát bà)",
+  "1": "Để ta bảo ông ta đổi chuyện khác."
+ },
+ "DA": {
+  "0": "(Thổi nốt phần của cô)",
+  "1": "Để ta thay dây cho tỷ."
  }
 }
