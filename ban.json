@@ -1,15 +1,15 @@
 {
- "ban": "1.2.3",
- "vi": "Secret",
- "en": "Secret",
+ "ban": "1.2.4",
+ "vi": "Sửa asset thỏ và rắn",
+ "en": "fix asset",
  "goi": {
   "chan_dung.zip": [
-   3562737,
-   "b6615391ee8e486ddc5571915b3472600984d561020faa123eab12444284de1f"
+   3563686,
+   "94e919a30e36550593a163f6ef17df80772dea7b2489f9446baa22a12904fa15"
   ],
   "chan_dung-dien_thoai.zip": [
-   3560714,
-   "e0a7c538685efe02fd63f7de5f5cda5c5ba8c03f902754b84615c1ce0b72bce9"
+   3561662,
+   "924a80e9066f8cb66ac26a647af072c7c6903434eea6c966a64e52411c434b12"
   ]
  }
 }
