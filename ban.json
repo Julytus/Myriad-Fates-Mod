@@ -1,15 +1,15 @@
 {
- "ban": "1.2.1",
- "vi": "Hình linh thú trong trận nét hơn, không còn quầng trắng. Trang Thay linh thú hết giật khi túi đầy. Thêm hình người cho Thanh Điểu (chim đưa thư biết đập cánh) và Lục Mệnh Linh Miêu.",
- "en": "Spirit beasts look sharper in battle, with no white halo. The beast swap page no longer stutters with a full bag. New human-form art for the Azure Bird (with a flapping messenger bird) and the Six-Life Spirit Cat.",
+ "ban": "1.2.2",
+ "vi": "Sửa màn trận trên điện thoại và cửa sổ hẹp: người to rõ, không còn cụt chân. Thêm hình người cho 17 linh thú: Cửu Mệnh, Tam Mệnh, Mặc Ngọc, Huyền Dực Bức, Xích Diễm Cẩu, Thanh Giác Ngưu, Bạch Trạch, Đan Đỉnh Hạc, Ngân Nguyệt Lang, Thanh Lân Giao, Tử Điện Hầu, Nguyệt Ảnh Lang, Cửu Cao Tiên Hạc, Thực Thiết Thú, Thôn Kim Thử Tôn, Thanh Ngưu, Tam Bảo Điêu.",
+ "en": "Fixed battles on phones and narrow windows: figures are larger and no longer cut off at the legs. New human-form art for 17 beasts, including three spirit cats, two wolves, two cranes, the Bai Ze, the Flood Dragon, the Lightning Monkey, the Iron-Eating Beast and the Rat Lord.",
  "goi": {
   "chan_dung.zip": [
-   3531387,
-   "57dc6d25a1928f7ce860e98ea3cd68f5c9b06207e221e79544b48c62832ef4ce"
+   3562737,
+   "abd32f3650de6fcf81fc47dc0e2c3be54b497f112f7cd2fa77334b00904eec76"
   ],
   "chan_dung-dien_thoai.zip": [
-   3529367,
-   "ae6e314baebe8958591bc08204ad4efff4f539ed8ce63747aab99389cb8df9e4"
+   3560713,
+   "742c1188f75e0d6b22053c020b7e3f006c49f5411894d6f4121a650b8ca079b5"
   ]
  }
 }

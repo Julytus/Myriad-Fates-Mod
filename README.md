@@ -8,7 +8,7 @@ Mod hình ảnh cho *Vạn Kiếp Tu Tiên* (Myriad Fates), thử trên bản 0.
 - **Tạo hình nhân vật** cho bạn tự chọn mặt, tóc, áo của nhân vật mình.
 - **Hình trọn** là kho 164 hình vẽ nguyên người, chọn được trong màn Tạo hình.
 - **Địa điểm** đổi bảng hiện ra khi vào thành trấn, tông môn, núi rừng, bí cảnh thành tranh có nhà cửa để bấm vào.
-- **Linh thú** vẽ lại 24 linh thú đã hóa hình người, biết cử động.
+- **Linh thú** vẽ lại 41 linh thú đã hóa hình người, biết cử động.
 
 Mod chỉ thay đổi hình ảnh và giao diện. Chỉ số, sức chiến đấu, tu luyện và kết quả sự kiện giữ nguyên như game gốc.
 
@@ -18,8 +18,8 @@ Mod chỉ thay đổi hình ảnh và giao diện. Chỉ số, sức chiến đ�
 
 | Tệp | Dùng cho | Bản |
 |---|---|---|
-| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Máy tính, đủ năm phần | 1.2.1 |
-| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Điện thoại, đủ năm phần | 1.2.1 |
+| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Máy tính, đủ năm phần | 1.2.2 |
+| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Điện thoại, đủ năm phần | 1.2.2 |
 
 Link GitHub báo lỗi (HTTP 503...) thì dùng link dự phòng: [máy tính](https://julytus.github.io/Myriad-Fates-Mod/chan_dung.zip), [điện thoại](https://julytus.github.io/Myriad-Fates-Mod/chan_dung-dien_thoai.zip). Từ bản 1.1.9 mod tự chuyển sang link này khi cập nhật và khi tải hình.
 
@@ -29,8 +29,8 @@ Tệp cài chỉ khoảng 3 MB. Lần đầu bật, mod tải thêm hình rồi 
 |---|---|---|---|
 | Khuôn mặt, tóc, áo | 114,5 MB | 82,9 MB | Không |
 | Hình trọn | 31,9 MB | 18,3 MB | Có |
-| Linh thú | 5,8 MB | 5,8 MB | Có |
-| **Tổng** | **152 MB** | **107 MB** | |
+| Linh thú | 10,8 MB | 10,8 MB | Có |
+| **Tổng** | **157 MB** | **112 MB** | |
 
 **Đang dùng các mod cũ?** Xem mục [Chuyển từ bốn mod cũ](#chuyển-từ-bốn-mod-cũ).
 
@@ -163,7 +163,7 @@ Trên điện thoại và cửa sổ nhỏ hơn 1280×700, bảng gốc được
 
 ## Linh thú
 
-24 linh thú khi đã hóa hình người có tranh mới, biết thở, chớp mắt, tóc áo bay theo gió: 4 hồ ly, 5 Kim Ô, 5 Bạch Văn Hổ, Cẩm Lý, Thanh Lân Xà, Ngân Giác Lộc, Thanh Ngọc Linh Xà, Ngọc Thỏ, Lăng Vân Hạc, Bạch Hạc Linh, Dạ Ảnh Kiêu, Thanh Điểu và Lục Mệnh Linh Miêu. Linh thú chưa hóa hình giữ tranh gốc của game.
+41 linh thú khi đã hóa hình người có tranh mới, biết thở, chớp mắt, tóc áo bay theo gió: 4 hồ ly, 5 Kim Ô, 5 Bạch Văn Hổ, Cẩm Lý, Thanh Lân Xà, Ngân Giác Lộc, Thanh Ngọc Linh Xà, Ngọc Thỏ, Lăng Vân Hạc, Bạch Hạc Linh, Dạ Ảnh Kiêu, Thanh Điểu, 4 linh miêu (Lục Mệnh, Tam Mệnh, Cửu Mệnh, Mặc Ngọc), Huyền Dực Bức, Xích Diễm Cẩu, Thanh Giác Ngưu, Bạch Trạch, Đan Đỉnh Hạc, Ngân Nguyệt Lang, Thanh Lân Giao, Tử Điện Hầu, Nguyệt Ảnh Lang, Cửu Cao Tiên Hạc, Thực Thiết Thú, Thôn Kim Thử Tôn, Thanh Ngưu và Tam Bảo Điêu. Linh thú chưa hóa hình giữ tranh gốc của game.
 
 Tắt mục **Linh thú hóa hình** trong tùy chọn thì mod xóa phần hình này khỏi máy và dùng lại tranh gốc.
 
@@ -267,7 +267,7 @@ Dùng chung được với mod đổi màu giao diện như Thiên Hạ Họa C�
 
 Gỡ mod thì mọi hình trở về tranh gốc của game, save vẫn chơi được.
 
-Hình đã tải nằm riêng trong máy (152 MB trên máy tính, 107 MB trên điện thoại), nên dọn trước khi gỡ (từ bản 1.1.16):
+Hình đã tải nằm riêng trong máy (157 MB trên máy tính, 112 MB trên điện thoại), nên dọn trước khi gỡ (từ bản 1.1.16):
 
 1. Trong tùy chọn của mod, bật **Xóa kho hình** rồi tải lại game.
 2. Khi game báo đã xóa kho hình, gỡ mod trong màn Mods.
@@ -285,6 +285,7 @@ Hình đã tải nằm riêng trong máy (152 MB trên máy tính, 107 MB trên 
 
 **Quỷ Cốc Dị Dung (bản gộp)**
 
+- **1.2.2:** sửa màn trận trên điện thoại và cửa sổ hẹp, người to rõ và không còn cụt chân; thêm hình người cho 17 linh thú: Tam Mệnh, Cửu Mệnh, Mặc Ngọc, Huyền Dực Bức, Xích Diễm Cẩu, Thanh Giác Ngưu, Bạch Trạch, Đan Đỉnh Hạc, Ngân Nguyệt Lang, Thanh Lân Giao, Tử Điện Hầu, Nguyệt Ảnh Lang, Cửu Cao Tiên Hạc, Thực Thiết Thú, Thôn Kim Thử Tôn, Thanh Ngưu, Tam Bảo Điêu.
 - **1.2.1:** hình linh thú trong trận nét hơn, trang Thay linh thú hết giật khi túi đầy; thêm hình người cho Thanh Điểu và Lục Mệnh Linh Miêu.
 - **1.2.0:** gộp thêm mod Linh thú, bật tắt được; màn Ngự linh dạng cuộn giấy, bấm vào thú người để xem hình lớn. Trong trận, mọi nhân vật cân cùng tỉ lệ và quay mặt vào nhau, địch không mặc trùng kiểu áo với bạn. Tùy chọn viết lại ngắn gọn, ghi rõ dung lượng từng phần.
 - **1.1.18:** 42 bộ trang phục, hoa tai và mạng che mặt biết cử động.

@@ -8,7 +8,7 @@ A visual mod for *Myriad Fates* (Vạn Kiếp Tu Tiên), tested on version 0.3.5
 - **Character Appearance** lets you choose your own character's face, hair and outfit.
 - **Full Art** is a pack of 164 finished characters to pick from in the Appearance screen.
 - **Places** turns the panel for towns, sects, wild places and secret realms into a painted view with buildings to click.
-- **Spirit Beasts** redraws 24 spirit beasts that have taken human form, with animation.
+- **Spirit Beasts** redraws 41 spirit beasts that have taken human form, with animation.
 
 The mod changes only the art and the interface. Stats, combat strength, cultivation and event outcomes stay the same as in the base game.
 
@@ -18,8 +18,8 @@ The mod changes only the art and the interface. Stats, combat strength, cultivat
 
 | File | For | Version |
 |---|---|---|
-| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Desktop, all five parts | 1.2.1 |
-| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Phone, all five parts | 1.2.1 |
+| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Desktop, all five parts | 1.2.2 |
+| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Phone, all five parts | 1.2.2 |
 
 If the GitHub links fail (HTTP 503 and the like), use the backup links: [desktop](https://julytus.github.io/Myriad-Fates-Mod/chan_dung.zip), [phone](https://julytus.github.io/Myriad-Fates-Mod/chan_dung-dien_thoai.zip). From version 1.1.9 the mod switches to them by itself for updates and for its art files.
 
@@ -29,8 +29,8 @@ The install file is only about 3 MB. On first use the mod downloads its art and 
 |---|---|---|---|
 | Faces, hair and outfits | 114.5 MB | 82.9 MB | No |
 | Full art | 31.9 MB | 18.3 MB | Yes |
-| Spirit beasts | 5.8 MB | 5.8 MB | Yes |
-| **Total** | **152 MB** | **107 MB** | |
+| Spirit beasts | 10.8 MB | 10.8 MB | Yes |
+| **Total** | **157 MB** | **112 MB** | |
 
 **Already using the older mods?** See [Moving from the four older mods](#moving-from-the-four-older-mods).
 
@@ -165,7 +165,7 @@ Phones and windows smaller than 1280×700 keep the original panel, with picture 
 
 ## Spirit Beasts
 
-24 spirit beasts have new art once they take human form. They breathe and blink, and their hair and robes move in the wind: 4 foxes, 5 Golden Crows, 5 White-Striped Tigers, the Koi, the Blue-Scaled Snake, the Silver-Antlered Deer, the Green Jade Spirit Snake, the Jade Rabbit, the Cloud-Soaring Crane, the White Crane Spirit, the Night Shadow Owl, the Azure Bird and the Six-Life Spirit Cat. Beasts that have not taken human form keep the game's own art.
+41 spirit beasts have new art once they take human form. They breathe and blink, and their hair and robes move in the wind: 4 foxes, 5 Golden Crows, 5 White-Striped Tigers, the Koi, the Blue-Scaled Snake, the Silver-Antlered Deer, the Green Jade Spirit Snake, the Jade Rabbit, the Cloud-Soaring Crane, the White Crane Spirit, the Night Shadow Owl, the Azure Bird, 4 spirit cats, the Dark-Winged Bat, the Red Flame Hound, the Green-Horned Ox, the Bai Ze, the Red-Crowned Crane, the Silver Moon Wolf, the Blue-Scaled Flood Dragon, the Violet Lightning Monkey, the Moon Shadow Wolf, the Nine-Marsh Crane, the Iron-Eating Beast, the Gold-Swallowing Rat Lord, the Azure Ox and the Three-Treasure Marten. Beasts that have not taken human form keep the game's own art.
 
 Turn off **Spirit beasts** in the options and the mod deletes these pictures and goes back to the original art.
 
@@ -269,7 +269,7 @@ This mod works alongside mods that recolor the interface, such as Thiên Hạ H�
 
 All art goes back to the game's original, and your saves still work.
 
-The downloaded pictures are stored separately (152 MB on desktop, 107 MB on phones), so clean up first (from 1.1.16):
+The downloaded pictures are stored separately (157 MB on desktop, 112 MB on phones), so clean up first (from 1.1.16):
 
 1. In the mod's options, turn on **Delete pictures**, then reload the game.
 2. When the game says the pictures have been deleted, remove the mod on the Mods screen.
@@ -287,6 +287,7 @@ The downloaded pictures are stored separately (152 MB on desktop, 107 MB on phon
 
 **Guigu Visuals (merged mod)**
 
+- **1.2.2:** fixed battles on phones and narrow windows, where figures were small and cut off at the legs. New human-form art for 17 spirit beasts.
 - **1.2.1:** spirit beasts look sharper in battle, and the beast swap page no longer stutters with a full bag. New human-form art for the Azure Bird and the Six-Life Spirit Cat.
 - **1.2.0:** Spirit Beasts is now included, with an on/off option; the spirit beast screen is a scroll, and clicking a human-form beast shows it full screen. In battle all figures share one scale and face each other, and enemies no longer wear your outfit. Options are shorter and list the size of each part.
 - **1.1.18:** 42 outfits, earrings and veils are now animated.
