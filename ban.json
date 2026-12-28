@@ -1,15 +1,15 @@
 {
- "ban": "1.1.18",
- "vi": "Trang phục cử động như Quỷ Cốc: quạt gập rồi xòe ra cùng rồng bay, trăng khuyết rồi tròn, ngựa mực chạy quanh người, khói trà và rắn rồng có dòng chảy, vải nước gợn sóng. Cả thảy 42 bộ áo, thêm hoa tai và mạng che mặt đung đưa.",
- "en": "Outfits now move like in Guigu: fans fold and open with a flying dragon, moons wax and wane, ink horses gallop around you, tea smoke, snakes and dragons flow, water silk ripples. 42 outfits in all, plus swaying earrings and veils.",
+ "ban": "1.2.0",
+ "vi": "Gộp thêm mod Linh thú: thú hóa hình người có tranh mới, biết cử động, bật tắt được. Màn Ngự linh dạng cuộn giấy, bấm vào thú để xem hình lớn. Màn trận cân lại tỉ lệ, hai bên quay mặt vào nhau. Hình cử động mượt hơn.",
+ "en": "Spirit Beasts is now included: animated art for beasts in human form, with an on/off option. New scroll layout for the beast screen, with a full-size view. Battle figures share one scale and face each other. Smoother animation.",
  "goi": {
   "chan_dung.zip": [
-   3475288,
-   "f71a86b4780a4d28314b463e71390abaf6b9a7ad21075ad0f938f8c4f42d261a"
+   3527622,
+   "382301120b12540af88fbb883ad16f0a2aba1f38ef336ffffdef1e2eacaeac21"
   ],
   "chan_dung-dien_thoai.zip": [
-   3473267,
-   "7112c1eed4a2af93f6c1202a496d2ea91ec8fc751bbcf09060a827f549f30505"
+   3525605,
+   "5ebd11754657b932c63b512e26cbc5998de0323984b7a47703892224ea17b484"
   ]
  }
 }

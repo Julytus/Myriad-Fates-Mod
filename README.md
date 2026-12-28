@@ -2,12 +2,13 @@
 
 **Tiếng Việt** | [English](README.en.md)
 
-Mod hình ảnh cho *Vạn Kiếp Tu Tiên* (Myriad Fates), thử trên bản 0.3.5 cập nhật sáng 25/12/2026. Tác giả: **Julytus**. Một mod gồm đủ bốn phần, trước đây là bốn mod riêng:
+Mod hình ảnh cho *Vạn Kiếp Tu Tiên* (Myriad Fates), thử trên bản 0.3.5 cập nhật sáng 26/12/2026. Tác giả: **Julytus**. Một mod gồm đủ năm phần:
 
 - **Chân dung ghép** đổi hình của mọi người trong thế giới sang phong cách *Quỷ Cốc Bát Hoang*: mỗi người một khuôn mặt riêng, biết cử động.
 - **Tạo hình nhân vật** cho bạn tự chọn mặt, tóc, áo của nhân vật mình.
 - **Hình trọn** là kho 164 hình vẽ nguyên người, chọn được trong màn Tạo hình.
 - **Địa điểm** đổi bảng hiện ra khi vào thành trấn, tông môn, núi rừng, bí cảnh thành tranh có nhà cửa để bấm vào.
+- **Linh thú** vẽ lại 22 linh thú đã hóa hình người, biết cử động.
 
 Mod chỉ thay đổi hình ảnh và giao diện. Chỉ số, sức chiến đấu, tu luyện và kết quả sự kiện giữ nguyên như game gốc.
 
@@ -17,12 +18,19 @@ Mod chỉ thay đổi hình ảnh và giao diện. Chỉ số, sức chiến đ�
 
 | Tệp | Dùng cho | Bản |
 |---|---|---|
-| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Máy tính, đủ bốn phần | 1.1.18 |
-| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Điện thoại, đủ bốn phần | 1.1.18 |
+| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Máy tính, đủ năm phần | 1.2.0 |
+| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Điện thoại, đủ năm phần | 1.2.0 |
 
 Link GitHub báo lỗi (HTTP 503...) thì dùng link dự phòng: [máy tính](https://julytus.github.io/Myriad-Fates-Mod/chan_dung.zip), [điện thoại](https://julytus.github.io/Myriad-Fates-Mod/chan_dung-dien_thoai.zip). Từ bản 1.1.9 mod tự chuyển sang link này khi cập nhật và khi tải hình.
 
-Tệp cài chỉ khoảng 3 MB. Lần đầu bật, mod tải thêm hình (146 MB trên máy tính, 101 MB trên điện thoại) rồi cất trong máy, các lần sau không cần mạng. Trong lúc tải vẫn chơi được, game tạm dùng ảnh gốc. Save dùng chung được giữa hai bản.
+Tệp cài chỉ khoảng 3 MB. Lần đầu bật, mod tải thêm hình rồi cất trong máy, các lần sau không cần mạng. Trong lúc tải vẫn chơi được, game tạm dùng ảnh gốc. Save dùng chung được giữa hai bản.
+
+| Hình tải thêm | Máy tính | Điện thoại | Tắt được |
+|---|---|---|---|
+| Khuôn mặt, tóc, áo | 114,5 MB | 82,9 MB | Không |
+| Hình trọn | 31,9 MB | 18,3 MB | Có |
+| Linh thú | 5,1 MB | 5,1 MB | Có |
+| **Tổng** | **152 MB** | **106 MB** | |
 
 **Đang dùng các mod cũ?** Xem mục [Chuyển từ bốn mod cũ](#chuyển-từ-bốn-mod-cũ).
 
@@ -153,11 +161,21 @@ Trên điện thoại và cửa sổ nhỏ hơn 1280×700, bảng gốc được
 
 ![Địa điểm trên điện thoại](anh/dia_diem_dien_thoai.jpg)
 
-## Bảng mực vàng
+## Linh thú
 
-Các bảng của game (sự kiện, cửa tiệm, đấu giá, bảng treo thưởng, nhân mạch, trận, hộp hỏi lại...) có viền mực chỉ vàng, tựa đề trên nét mực và nút mực chữ vàng, có trên cả điện thoại. Thanh menu, thẻ gợi ý, ô Vào trấn, các tab và nút phụ cũng cùng một kiểu. Nền giấy và chữ bên trong giữ như game gốc. Không thích thì tắt **Bảng kiểu mực vàng** trong tùy chọn của mod.
+22 linh thú khi đã hóa hình người có tranh mới, biết thở, chớp mắt, tóc áo bay theo gió: 4 hồ ly, 5 Kim Ô, 5 Bạch Văn Hổ, Cẩm Lý, Thanh Lân Xà, Ngân Giác Lộc, Thanh Ngọc Linh Xà, Ngọc Thỏ, Lăng Vân Hạc, Bạch Hạc Linh và Dạ Ảnh Kiêu. Linh thú chưa hóa hình giữ tranh gốc của game.
 
-**Đổi kiểu viền (từ bản 1.1.12):** ở mục **Kiểu viền** trong tùy chọn của mod, chọn mực vàng hoặc một trong sáu khung lấy từ Quỷ Cốc Bát Hoang: gấm mây vàng, khung đồng, gấm rêu, ngân tuyến, khung gỗ, mực loang. Viền bảng, nút chính, thanh menu, màn Mods và ruột cuộn giấy Nhân vật (Nhân mạch, Kinh lịch, túi đồ) đổi cùng nhau; đổi xong thì tải lại game.
+Tắt mục **Linh thú hóa hình** trong tùy chọn thì mod xóa phần hình này khỏi máy và dùng lại tranh gốc.
+
+Màn **Ngự linh** cũng là cuộn giấy như màn Nhân vật. Con đã hóa hình người đứng hình lớn bên trái, bấm vào hình để xem cả màn; con chưa hóa hình giữ hình nhỏ.
+
+![Màn Ngự linh](anh/ngu_linh.jpg)
+
+## Khung bảng Quỷ Cốc
+
+Các bảng của game (sự kiện, cửa tiệm, đấu giá, bảng treo thưởng, nhân mạch, trận, hộp hỏi lại...) có viền mực chỉ vàng, tựa đề trên nét mực và nút mực chữ vàng, có trên cả điện thoại. Thanh menu, thẻ gợi ý, ô Vào trấn, các tab và nút phụ cũng cùng một kiểu. Nền giấy và chữ bên trong giữ như game gốc. Không thích thì tắt **Khung bảng Quỷ Cốc** trong tùy chọn của mod.
+
+**Đổi kiểu khung (từ bản 1.1.12):** ở mục **Kiểu khung** trong tùy chọn của mod, chọn mực vàng hoặc một trong sáu khung lấy từ Quỷ Cốc Bát Hoang: gấm mây vàng, khung đồng, gấm rêu, ngân tuyến, khung gỗ, mực loang. Viền bảng, nút chính, thanh menu, màn Mods và ruột cuộn giấy Nhân vật (Nhân mạch, Kinh lịch, túi đồ) đổi cùng nhau; đổi xong thì tải lại game.
 
 ![Sáu kiểu viền](anh/kieu_vien.jpg)
 
@@ -170,7 +188,7 @@ Các bảng của game (sự kiện, cửa tiệm, đấu giá, bảng treo thư
 
 Trên điện thoại, hai nút nhận việc nằm riêng một hàng dưới phần thưởng, các nút to hơn để dễ bấm bằng ngón tay:
 
-![Bảng mực vàng trên điện thoại](anh/dien_thoai_muc_vang.jpg)
+![Khung bảng trên điện thoại](anh/dien_thoai_muc_vang.jpg)
 
 ## Trên điện thoại
 
@@ -241,7 +259,7 @@ Trên iPhone cần iOS 16.4 trở lên và đừng mở game trong cửa sổ �
 
 Nếu mạng rớt giữa chừng, bấm **Thử lại** trên thanh báo, mod tải tiếp phần còn thiếu.
 
-Muốn tắt riêng Hình trọn, Địa điểm, chuột phải để lùi, bảng kiểu mực vàng, khung phẩm chất, khuôn mặt trên bản đồ, tự cập nhật hoặc nhắc cập nhật thì vào tùy chọn của mod trong màn Mods.
+Muốn tắt riêng Hình trọn, Linh thú, Địa điểm, chuột phải để lùi, khung bảng Quỷ Cốc, khung phẩm chất, khuôn mặt trên bản đồ, tự cập nhật hoặc nhắc cập nhật thì vào tùy chọn của mod trong màn Mods.
 
 Dùng chung được với mod đổi màu giao diện như Thiên Hạ Họa Cảnh: các màn riêng của mod này giữ kiểu của mình, bảng gốc của game thì theo mod kia.
 
@@ -249,7 +267,7 @@ Dùng chung được với mod đổi màu giao diện như Thiên Hạ Họa C�
 
 Gỡ mod thì mọi hình trở về tranh gốc của game, save vẫn chơi được.
 
-Hình đã tải nằm riêng trong máy (146 MB trên máy tính, 101 MB trên điện thoại), nên dọn trước khi gỡ (từ bản 1.1.16):
+Hình đã tải nằm riêng trong máy (152 MB trên máy tính, 106 MB trên điện thoại), nên dọn trước khi gỡ (từ bản 1.1.16):
 
 1. Trong tùy chọn của mod, bật **Xóa kho hình** rồi tải lại game.
 2. Khi game báo đã xóa kho hình, gỡ mod trong màn Mods.
@@ -265,40 +283,26 @@ Hình đã tải nằm riêng trong máy (146 MB trên máy tính, 101 MB trên 
 
 ## Lịch sử
 
-- **Quỷ Cốc Dị Dung 1.1.18:** 42 bộ trang phục cử động như Quỷ Cốc Bát Hoang: quạt gập rồi xòe ra cùng rồng bay, trăng khuyết rồi tròn, ngựa mực chạy quanh người, khói trà và rắn rồng có dòng chảy, vải nước gợn sóng; hoa tai và mạng che mặt đung đưa. Khuôn mặt và trang phục đang mang giữ nguyên. Kho hình tải thêm khoảng 9 MB.
-- **Quỷ Cốc Dị Dung 1.1.17:** sửa lỗi nhân vật bị đổi mặt, đổi trang phục trong trận: địch bỏ chạy rồi bị đuổi kịp vẫn giữ nguyên hình, còn người quen khi tỉ thí hay thi đại bỉ mang đúng khuôn mặt ở thẻ của họ. Kho hình không đổi.
-- **Quỷ Cốc Dị Dung 1.1.16:** tắt Hình trọn thì phần hình đó được xóa khỏi máy; thêm mục Xóa kho hình để dọn trước khi gỡ mod; từ nay thêm hình thì chỉ phải tải phần mới. Kho hình không đổi.
-- **Quỷ Cốc Dị Dung 1.1.15:** dung nhan già đi theo thọ nguyên, tắt được trong tùy chọn; hình bạn tự chọn giữ nguyên. Chưa có tác dụng với tóc của yêu tộc. Kho hình không đổi.
-- **Quỷ Cốc Dị Dung 1.1.14:** mục Công pháp bỏ hình nhân vật để mạch to hết chỗ và hiện trọn ở mọi cỡ màn máy tính; trang bị xem ở mục Vật phẩm; khuôn mặt ghép ở luồng nền nên mở Nhân mạch đỡ khựng. Kho hình không đổi.
-- **Quỷ Cốc Dị Dung 1.1.13:** kiểu viền áp dụng cho cả màn Mods và ruột cuộn giấy Nhân vật; sửa lỗi thẻ người bị mất viền phải. Kho hình không đổi.
-- **Quỷ Cốc Dị Dung 1.1.12:** thêm sáu kiểu viền cho bảng và nút, chọn ở mục Kiểu viền trong tùy chọn; mặc định vẫn là mực vàng. Kho hình không đổi.
-- **Quỷ Cốc Dị Dung 1.1.11:** mod tự tải và cài bản mới khi mở game, tắt được trong tùy chọn. Kho hình không đổi.
-- **Quỷ Cốc Dị Dung 1.1.10:** link dự phòng chính là GitHub Pages (có bản mới sau chừng 10 phút), rồi mới tới jsDelivr; gói tải ở link dự phòng phải đúng mã kiểm mới được nhận, nên không bao giờ cài nhầm bản cũ. Kho hình không đổi.
-- **Quỷ Cốc Dị Dung 1.1.9:** GitHub lỗi thì mod tự lấy ở link dự phòng: kho hình lần đầu, lời báo bản mới, và cả nút Kiểm bản mới của game. Kho hình không đổi.
-- **Quỷ Cốc Dị Dung 1.1.8:** Thiên Kiêu Bảng, Gia phả và Sơ đồ hiện khuôn mặt nhân vật của bạn thay cho chữ Ta. Kho hình không đổi.
-- **Quỷ Cốc Dị Dung 1.1.7:** nút Nhân mạch ở ngoài và phím N mở cùng trang cuộn giấy, không còn ra bảng khác; mục Quan hệ đổi tên thành Nhân mạch. Kho hình không đổi.
-- **Quỷ Cốc Dị Dung 1.1.6:** Quan hệ mở ngay trong cuộn giấy, dạng cây theo Quỷ Cốc, không còn nhảy ra bảng khác; màn Nhân vật có đa giác chỉ số; sửa cho bản game sáng 25/12/2026: nút Nhận và chỉ đường hiện lại, nút Tạo hình không còn đè nút Gọn. Kho hình không đổi nên không phải tải lại.
-- **Quỷ Cốc Dị Dung 1.1.5:** dấu chỗ bạn đứng trên bản đồ là khuôn mặt nhân vật, tắt được trong tùy chọn; mặt trong khung tròn của 8 hình trọn (Bạch y tiên tử, Long nữ, Tinh Vệ…) không còn bị nhỏ. Kho hình không đổi nên không phải tải lại.
-- **Quỷ Cốc Dị Dung 1.1.4:** sửa lỗi màn Nhân vật đen kín, chỉ còn nút Tạo hình, khi chơi ở cửa sổ nhỏ hoặc điện thoại cùng mod đổi giao diện khác như Thiên Hạ Họa Cảnh; cuộn giấy, góc nhân vật và tranh địa điểm giữ đúng kiểu khi có mod đó; viền phẩm chất đổi thành khung mây vàng cho thiên kiêu, khung ngọc cho thiên tài. Kho hình không đổi nên không phải tải lại.
-- **Quỷ Cốc Dị Dung 1.1.3:** viền vàng cho thiên kiêu, viền tím cho thiên tài đã dò căn cốt; mod tự nhắc khi có bản mới. Cả hai tắt được trong tùy chọn. Khuôn mặt và kho hình không đổi nên không phải tải lại.
-- **Quỷ Cốc Dị Dung 1.1.2:** Ưng, Quy, Thử, Chu tộc và Ngư nhân mang đúng hình tộc mình ngay từ lúc còn là khách lạ, không còn đổi mặt khi thành người quen; chọn lại hình cho hợp dáng từng tộc: nữ của Lang, Hùng, Viên, Thử, Chu tộc, nam của Quy, Thiềm tộc, cả nam lẫn nữ của Xà, Hạt tộc; ba đối thủ võ tăng không còn tóc; hủy hộp hỏi rồi bấm Nhận thường thì không chỉ đường nữa. Người thuộc các tộc được chọn lại hình mà bạn đã quen sẽ đổi mặt một lần. Kho hình không đổi nên không phải tải lại.
-- **Quỷ Cốc Dị Dung 1.1.1:** menu, thẻ gợi ý, ô Vào trấn, tab và nút phụ cũng theo kiểu mực vàng; trên điện thoại, nút nhận việc nằm riêng một hàng và to hơn, bảng Nhân vật có viền mực vàng, dòng báo tải hình không còn che tên. Hình không đổi nên không phải tải lại.
-- **Quỷ Cốc Dị Dung 1.1.0:** các bảng của game khoác áo mực vàng; nút Nhận và chỉ đường trên bảng treo thưởng; bấm chuột phải để lùi lại; bảng treo thưởng và nhiệm vụ tông môn ghi sẵn số việc; tên người hiện đủ; nơi bị khóa gọn hơn. Hình không đổi nên không phải tải lại.
-- **Quỷ Cốc Dị Dung 1.0.1:** sửa lỗi tranh địa điểm che mất bản đồ khi đi trong bí cảnh.
-- **Quỷ Cốc Dị Dung 1.0.0:** gộp Chân dung ghép, Tạo hình, Hình trọn và Địa điểm thành một mod. Tệp cài còn khoảng 3 MB, hình tải riêng một lần nên cập nhật nhanh hơn nhiều. Chân dung, màn Nhân vật và hình trong trận chuyển sang hàm chính thức của game, ít bị hỏng hơn khi game cập nhật; khuôn mặt giữ nguyên.
-- **Địa điểm 0.3.2** (có sẵn trong bản gộp): bấm Chỉ đường khi đang ở trong một nơi thì ra thẳng bản đồ; bấm chuột phải vào chỗ trống trên tranh để rời đi.
-- **Hình trọn 0.1.2:** thêm một hình nam: Vương Lâm.
-- **Chân dung ghép 0.9.0, Địa điểm 0.3.0:** góc nhân vật trên bản đồ và tranh địa điểm chuyển sang cách thay màn hình chính thức của game, nên ít bị hỏng hơn khi game cập nhật; hình vẫn như cũ. Bản game cũ hơn vẫn dùng được.
-- **Chân dung ghép 0.8.3, Địa điểm 0.2.2:** sửa cho bản game cập nhật tối 23/12/2026: khung nhân vật ở góc bản đồ và tranh địa điểm hiện lại.
-- **Hình trọn 0.1.1:** 6 hình nam thêm ở bản 0.1.0 nay cử động nhẹ như các hình khác.
-- **Chân dung ghép 0.8.2:** sửa dải thanh ở góc nhân vật bị đè chữ khi kẹt bình cảnh có đạo chướng (như "Danh chướng"); dải tự nới theo nội dung, ô Vào trấn tự tránh ra.
-- **Hình trọn 0.1.0, Tạo hình 0.5.0, Chân dung ghép 0.8.1:** hình vẽ trọn tách khỏi Tạo hình thành mod riêng; thêm 6 hình nam, bỏ 7 hình nữ không hợp game.
-- **Địa điểm 0.2.1:** thêm tông môn, nơi hoang dã, bí cảnh, sào huyệt; nhà và chữ to theo màn hình; phủ đệ có chú giải; sửa lỗi sập giao diện khi mở save đang dừng ở một nơi.
-- **Địa điểm 0.1.0:** bản đầu tiên, có thành, trấn, thôn và kinh đô.
-- **Chân dung ghép 0.8.0:** mục Kinh lịch trở lại màn Nhân vật, xem ngay trong cuộn giấy (chỉ trên máy tính); hết cảnh báo ở góc nhân vật lúc chưa vào ván.
-- **Chân dung ghép 0.7.1:** trên máy tính, góc nhân vật chuyển xuống góc dưới bên trái; sửa lỗi vòng chân dung bị lệch khi bấm; bỏ nút Kinh lịch ở màn Nhân vật.
-- **Chân dung ghép 0.7.0:** góc nhân vật trên bản đồ theo kiểu Quỷ Cốc Bát Hoang, có bản gọn cho điện thoại. Tạo hình không đổi.
-- **Chân dung ghép 0.6.0, Tạo hình 0.4.0:** chạy được trên app Android và trình duyệt điện thoại, có gói nhẹ riêng; màn Tạo hình có bố cục cho màn hình nhỏ; chữ tự theo tiếng của game, có tiếng Anh; dòng nhan sắc ở Nhân mạch không còn bị nút ghim đè.
-- **Chân dung ghép 0.5.0, Tạo hình 0.3.0:** sửa lỗi sập giao diện khi thoát giữa trận rồi vào lại; người trong trận cùng cỡ; gỡ mod Tạo hình vẫn giữ hình đã lưu.
-- **0.4.1 và 0.2.2:** hình vẽ trọn to bằng người ghép; thêm chữ ký Julytus.
-- **0.4.0 và 0.2.1:** bản đầu tiên trên kho này.
+**Quỷ Cốc Dị Dung (bản gộp)**
+
+- **1.2.0:** gộp thêm mod Linh thú, bật tắt được; màn Ngự linh dạng cuộn giấy, bấm vào thú người để xem hình lớn. Trong trận, mọi nhân vật cân cùng tỉ lệ và quay mặt vào nhau, địch không mặc trùng kiểu áo với bạn. Tùy chọn viết lại ngắn gọn, ghi rõ dung lượng từng phần.
+- **1.1.18:** 42 bộ trang phục, hoa tai và mạng che mặt biết cử động.
+- **1.1.17:** sửa lỗi nhân vật đổi mặt, đổi áo trong trận.
+- **1.1.16:** tắt Hình trọn thì xóa hình khỏi máy; thêm mục Xóa kho hình.
+- **1.1.15:** người lớn tuổi bạc tóc dần.
+- **1.1.14:** mục Công pháp rộng hơn; mở Nhân mạch đỡ khựng.
+- **1.1.12, 1.1.13:** sáu kiểu viền cho bảng và nút.
+- **1.1.9 đến 1.1.11:** tự cập nhật; GitHub lỗi thì tự dùng link dự phòng.
+- **1.1.6 đến 1.1.8:** Nhân mạch nằm trong cuộn giấy, có hình khuôn mặt của bạn.
+- **1.1.5:** khuôn mặt của bạn làm dấu trên bản đồ.
+- **1.1.3, 1.1.4:** khung thiên kiêu, thiên tài; nhắc bản mới; sửa màn Nhân vật bị đen khi dùng cùng mod giao diện khác.
+- **1.1.2:** người yêu tộc mang đúng hình tộc mình.
+- **1.1.0, 1.1.1:** bảng kiểu mực vàng, nút Nhận và chỉ đường, chuột phải để lùi, ghi sẵn số việc.
+- **1.0.0, 1.0.1:** gộp bốn mod thành một, tệp cài còn khoảng 3 MB.
+
+**Trước khi gộp (tháng 12/2026)**
+
+- **Chân dung ghép 0.4 đến 0.9:** khuôn mặt riêng cho mọi người, màn Nhân vật dạng cuộn giấy, góc nhân vật trên bản đồ, chạy được trên điện thoại.
+- **Tạo hình 0.2 đến 0.5:** tự chọn mặt, tóc, áo.
+- **Hình trọn 0.1:** kho hình vẽ nguyên người.
+- **Địa điểm 0.1 đến 0.3:** tranh toàn cảnh cho thành trấn, tông môn, bí cảnh.

@@ -2,12 +2,13 @@
 
 [Tiếng Việt](README.md) | **English**
 
-A visual mod for *Myriad Fates* (Vạn Kiếp Tu Tiên), tested on version 0.3.5 with the game update of the morning of 25 December 2026. Author: **Julytus**. One mod with four parts that used to be four separate mods:
+A visual mod for *Myriad Fates* (Vạn Kiếp Tu Tiên), tested on version 0.3.5 with the game update of the morning of 26 December 2026. Author: **Julytus**. One mod with five parts:
 
 - **Layered Portraits** redraws everyone in the world in the style of *Tale of Immortal*: each person gets their own animated face.
 - **Character Appearance** lets you choose your own character's face, hair and outfit.
 - **Full Art** is a pack of 164 finished characters to pick from in the Appearance screen.
 - **Places** turns the panel for towns, sects, wild places and secret realms into a painted view with buildings to click.
+- **Spirit Beasts** redraws 22 spirit beasts that have taken human form, with animation.
 
 The mod changes only the art and the interface. Stats, combat strength, cultivation and event outcomes stay the same as in the base game.
 
@@ -17,12 +18,19 @@ The mod changes only the art and the interface. Stats, combat strength, cultivat
 
 | File | For | Version |
 |---|---|---|
-| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Desktop, all four parts | 1.1.18 |
-| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Phone, all four parts | 1.1.18 |
+| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Desktop, all five parts | 1.2.0 |
+| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Phone, all five parts | 1.2.0 |
 
 If the GitHub links fail (HTTP 503 and the like), use the backup links: [desktop](https://julytus.github.io/Myriad-Fates-Mod/chan_dung.zip), [phone](https://julytus.github.io/Myriad-Fates-Mod/chan_dung-dien_thoai.zip). From version 1.1.9 the mod switches to them by itself for updates and for its art files.
 
-The install file is only about 3 MB. On first use the mod downloads its art (146 MB on desktop, 101 MB on phones) and keeps it on your device, so later starts work offline. You can play while it downloads; the game shows its original art until then. Saves work with either version.
+The install file is only about 3 MB. On first use the mod downloads its art and keeps it on your device, so later starts work offline. You can play while it downloads; the game shows its original art until then. Saves work with either version.
+
+| Downloaded art | Desktop | Phone | Can be turned off |
+|---|---|---|---|
+| Faces, hair and outfits | 114.5 MB | 82.9 MB | No |
+| Full art | 31.9 MB | 18.3 MB | Yes |
+| Spirit beasts | 5.1 MB | 5.1 MB | Yes |
+| **Total** | **152 MB** | **106 MB** | |
 
 **Already using the older mods?** See [Moving from the four older mods](#moving-from-the-four-older-mods).
 
@@ -155,11 +163,21 @@ Phones and windows smaller than 1280×700 keep the original panel, with picture 
 
 ![Places on a phone](anh/dia_diem_dien_thoai.jpg)
 
-## Ink and gold panels
+## Spirit Beasts
 
-The game's panels (events, shops, auctions, the Bounty Board, relations, combat, confirmations and so on) get an ink frame with gold trim, titles on a brush stroke, and dark buttons with gold text, on phones too. The menu bar, hint cards, the Enter town box, tabs and secondary buttons share the same look. The paper background and the text inside stay as in the base game. To go back, turn off **Ink and gold panels** in the mod's options.
+22 spirit beasts have new art once they take human form. They breathe and blink, and their hair and robes move in the wind: 4 foxes, 5 Golden Crows, 5 White-Striped Tigers, the Koi, the Blue-Scaled Snake, the Silver-Antlered Deer, the Green Jade Spirit Snake, the Jade Rabbit, the Cloud-Soaring Crane, the White Crane Spirit and the Night Shadow Owl. Beasts that have not taken human form keep the game's own art.
 
-**Changing the frame (from 1.1.12):** under **Panel and button frame** in the mod's options, pick ink and gold or one of six frames from *Tale of Immortal*: golden clouds, bronze, moss brocade, silver lines, wood, brushed ink. Panel frames, main buttons, the menu bar, the Mods screen and the inside of the Character scroll (Connections, Journal, bag) change together; reload the game afterwards.
+Turn off **Spirit beasts** in the options and the mod deletes these pictures and goes back to the original art.
+
+The **spirit beast screen** is now a paper scroll like the Character screen. Beasts in human form get a large figure on the left; click it to view it full screen. Other beasts keep the small picture.
+
+![The spirit beast screen](anh/ngu_linh.jpg)
+
+## Guigu-style panels
+
+The game's panels (events, shops, auctions, the Bounty Board, relations, combat, confirmations and so on) get an ink frame with gold trim, titles on a brush stroke, and dark buttons with gold text, on phones too. The menu bar, hint cards, the Enter town box, tabs and secondary buttons share the same look. The paper background and the text inside stay as in the base game. To go back, turn off **Guigu-style panels** in the mod's options.
+
+**Changing the frame (from 1.1.12):** under **Frame style** in the mod's options, pick ink and gold or one of six frames from *Tale of Immortal*: golden clouds, bronze, moss brocade, silver lines, wood, brushed ink. Panel frames, main buttons, the menu bar, the Mods screen and the inside of the Character scroll (Connections, Journal, bag) change together; reload the game afterwards.
 
 ![Six frame styles](anh/kieu_vien.jpg)
 
@@ -172,7 +190,7 @@ The game's panels (events, shops, auctions, the Bounty Board, relations, combat,
 
 On phones, the two accept buttons sit on their own row under the reward, and buttons are larger so they are easier to tap:
 
-![Ink and gold panels on a phone](anh/dien_thoai_muc_vang.jpg)
+![Guigu-style panels on a phone](anh/dien_thoai_muc_vang.jpg)
 
 ## On phones
 
@@ -243,7 +261,7 @@ iPhones need iOS 16.4 or later. Do not use a private browsing window, because Sa
 
 If the connection drops, press **Try again** on the download bar and the mod fetches only what is missing.
 
-To turn off Full Art, Places, right-click to go back, the ink and gold panels, the talent frames, the portrait on the map, automatic updates or the update reminder, open the mod's options in the Mods screen.
+To turn off Full Art, Spirit Beasts, Places, right-click to go back, the Guigu-style panels, the talent frames, the portrait on the map, automatic updates or the update reminder, open the mod's options in the Mods screen.
 
 This mod works alongside mods that recolor the interface, such as Thiên Hạ Họa Cảnh: its own screens keep their look, and the game's original panels follow the other mod.
 
@@ -251,7 +269,7 @@ This mod works alongside mods that recolor the interface, such as Thiên Hạ H�
 
 All art goes back to the game's original, and your saves still work.
 
-The downloaded pictures are stored separately (146 MB on desktop, 101 MB on phones), so clean up first (from 1.1.16):
+The downloaded pictures are stored separately (152 MB on desktop, 106 MB on phones), so clean up first (from 1.1.16):
 
 1. In the mod's options, turn on **Delete pictures**, then reload the game.
 2. When the game says the pictures have been deleted, remove the mod on the Mods screen.
@@ -267,40 +285,26 @@ The downloaded pictures are stored separately (146 MB on desktop, 101 MB on phon
 
 ## Changelog
 
-- **Guigu Visuals 1.1.18:** 42 outfits now move like in *Tale of Immortal*: fans fold and open with a flying dragon, moons wax and wane, ink horses gallop around the wearer, tea smoke, snakes and dragons flow, water silk ripples; earrings and veils sway. Faces and current outfits are unchanged. About 9 MB of new art to download.
-- **Guigu Visuals 1.1.17:** fixed characters changing face and outfit in combat: an enemy who flees and is caught again keeps the same look, and people you know now wear the same face as on their card when sparring or fighting in the sect tournament. Art files are unchanged.
-- **Guigu Visuals 1.1.16:** turning off Full art deletes its pictures from your device; new Delete pictures option to clean up before removing the mod; new pictures now only download what changed. Art files are unchanged.
-- **Guigu Visuals 1.1.15:** faces grow old with lifespan, can be turned off in the options; looks you picked yourself stay as they are. Beastfolk hair does not change yet. Art files are unchanged.
-- **Guigu Visuals 1.1.14:** Techniques no longer shows the character, so the meridian grid fills the space and fits whole on every desktop screen size; equipment stays under Items; faces are composed in a background thread, so Connections opens with less stutter. Art files are unchanged.
-- **Guigu Visuals 1.1.13:** the chosen frame also covers the Mods screen and the inside of the Character scroll; fixed people cards missing their right border. Art files are unchanged.
-- **Guigu Visuals 1.1.12:** six new frames for panels and buttons, chosen under Panel and button frame in the options; ink and gold is still the default. Art files are unchanged.
-- **Guigu Visuals 1.1.11:** the mod now downloads and installs new versions by itself when the game starts; this can be turned off in the options. Art files are unchanged.
-- **Guigu Visuals 1.1.10:** GitHub Pages is now the first backup link (new versions show up there in about 10 minutes), then jsDelivr. A package from a backup link is accepted only if its checksum matches, so an old version can never be installed by mistake. Art files are unchanged.
-- **Guigu Visuals 1.1.9:** when GitHub is failing, the mod uses a backup link by itself: for the first art download, the new version notice, and the game's Check for update button. Art files are unchanged.
-- **Guigu Visuals 1.1.8:** the Prodigy Ranking, Family Tree and Web show your character's face instead of the word "Me". Art files are unchanged.
-- **Guigu Visuals 1.1.7:** the Connections button and the N key open the same scroll page instead of a different panel; the Relations tab is now called Connections. Art files are unchanged.
-- **Guigu Visuals 1.1.6:** Relations now opens inside the scroll as a tree in the *Tale of Immortal* style instead of jumping to another panel; the Character screen has a stat chart; fixed for the game update of the morning of 25 December 2026: the Accept and guide me button is back, and the Appearance button no longer covers the Compact button. Art files are unchanged, so nothing is downloaded again.
-- **Guigu Visuals 1.1.5:** the marker showing where you stand on the map is now your character's face, and can be turned off in the options; round portraits of 8 full-art characters (White-Robed Fairy, Dragon Maiden, Jingwei…) are no longer too small. Art files are unchanged, so nothing is downloaded again.
-- **Guigu Visuals 1.1.4:** fixed the Character screen turning solid black, with only the Appearance button left, in small windows or on phones when another interface mod such as Thiên Hạ Họa Cảnh is installed; the scroll, the character corner and the painted places now keep their look alongside such mods; talent rings are now a gold cloud frame for prodigies and a jade frame for geniuses. The art files are unchanged, so nothing is downloaded again.
-- **Guigu Visuals 1.1.3:** gold rings for prodigies and purple rings for geniuses whose roots you have probed; the mod now tells you when a new version is out. Both can be turned off in the options. Faces and art files are unchanged, so nothing is downloaded again.
-- **Guigu Visuals 1.1.2:** people of the Hawk, Tortoise, Rat and Spider Tribes and Merfolk now show their own tribe's look while they are still strangers, and no longer change faces when you get to know them; new looks for Wolf, Bear, Ape, Rat and Spider women, Tortoise and Toad men, and the Serpent and Scorpion Tribes, so each tribe looks the part; three warrior monk opponents no longer have hair; canceling the confirmation and then pressing the plain Accept button no longer starts directions. People you already know from the tribes with new looks will change faces once. The art files are unchanged, so nothing is downloaded again.
-- **Guigu Visuals 1.1.1:** the menu, hint cards, the Enter town box, tabs and secondary buttons now use the ink and gold look; on phones, the accept buttons are larger and have their own row, the Character screen gets the ink and gold frame, and the art download notice no longer covers names. The art is unchanged, so nothing is downloaded again.
-- **Guigu Visuals 1.1.0:** the game's panels get an ink and gold look; an Accept and guide me button on the Bounty Board; right-click to go back; job counts on the Bounty Board and sect duties; people's names are shown in full; locked places are tidier. The art is unchanged, so nothing is downloaded again.
-- **Guigu Visuals 1.0.1:** fixed the painted place view covering the map while exploring a secret realm.
-- **Guigu Visuals 1.0.0:** Layered Portraits, Character Appearance, Full Art and Places are now one mod. The install file is about 3 MB and the art downloads separately once, so updates are much faster. Portraits, the Character screen and combat figures now use the game's official mod functions, so game updates are less likely to break them. Faces are unchanged.
-- **Places 0.3.2** (included in the merged mod): pressing Directions while inside a place takes you straight to the map, and right-clicking an empty spot of the painting leaves the place.
-- **Full Art 0.1.2:** one new male character, Wang Lin.
-- **Layered Portraits 0.9.0, Places 0.3.0:** the character corner on the map and the painted place views now use the game's official screen replacement, so game updates are less likely to break them; the look is unchanged. Older game builds still work.
-- **Layered Portraits 0.8.3, Places 0.2.2:** fixed for the game update of the evening of 23 December 2026: the character corner on the map and the painted place views show again.
-- **Full Art 0.1.1:** the 6 male characters added in 0.1.0 now move gently like the others.
-- **Layered Portraits 0.8.2:** fixed overlapping text in the character corner's bars when a bottleneck comes with an obstacle (such as "Obstacle of Fame"); the strip now widens to fit, and the Enter town box moves out of its way.
-- **Full Art 0.1.0, Character Appearance 0.5.0, Layered Portraits 0.8.1:** full art moved out of Character Appearance into its own mod; added 6 male characters and removed 7 female ones that did not suit the game.
-- **Places 0.2.1:** added sects, wild places, secret realms and lairs; buildings and text scale with the window; hints for manors; fixed a crash when loading a save that was standing at a place.
-- **Places 0.1.0:** first version, covering cities, towns, villages and capitals.
-- **Layered Portraits 0.8.0:** the Journal is back on the Character screen and now opens inside the scroll (desktop only); removed a warning from the character corner when no run is loaded.
-- **Layered Portraits 0.7.1:** on desktop, the character corner moved to the bottom left; fixed the portrait ring shifting when clicked; removed the Journal button from the Character screen.
-- **Layered Portraits 0.7.0:** new character corner on the map in the style of *Tale of Immortal*, with a compact phone version. Character Appearance is unchanged.
-- **Layered Portraits 0.6.0, Character Appearance 0.4.0:** both mods run in the Android app and phone browsers, with lighter phone files; the Appearance screen has a small-screen layout; text follows the game's language, with English added; the pin button no longer covers the beauty line on the relations screen.
-- **Layered Portraits 0.5.0, Character Appearance 0.3.0:** fixed an interface crash when quitting mid-combat and coming back; fighters are now the same size; removing Character Appearance keeps your saved look.
-- **0.4.1 and 0.2.2:** full art is now the same size as built characters; added the Julytus signature.
-- **0.4.0 and 0.2.1:** first version in this repository.
+**Guigu Visuals (merged mod)**
+
+- **1.2.0:** Spirit Beasts is now included, with an on/off option; the spirit beast screen is a scroll, and clicking a human-form beast shows it full screen. In battle all figures share one scale and face each other, and enemies no longer wear your outfit. Options are shorter and list the size of each part.
+- **1.1.18:** 42 outfits, earrings and veils are now animated.
+- **1.1.17:** fixed characters changing face and outfit in combat.
+- **1.1.16:** turning off Full art deletes its pictures; new Delete pictures option.
+- **1.1.15:** older people gradually turn grey.
+- **1.1.14:** more room for Techniques; Connections opens more smoothly.
+- **1.1.12, 1.1.13:** six frame styles for panels and buttons.
+- **1.1.9 to 1.1.11:** automatic updates; backup links when GitHub fails.
+- **1.1.6 to 1.1.8:** Connections opens inside the scroll and shows your own face.
+- **1.1.5:** your face marks where you stand on the map.
+- **1.1.3, 1.1.4:** talent frames; new version notice; fixed the black Character screen when used with other interface mods.
+- **1.1.2:** beast-tribe people show their own tribe's look.
+- **1.1.0, 1.1.1:** ink and gold panels, Accept and guide me button, right-click to go back, job counts.
+- **1.0.0, 1.0.1:** four mods merged into one, with an install file of about 3 MB.
+
+**Before the merge (December 2026)**
+
+- **Layered Portraits 0.4 to 0.9:** a face for everyone, the Character scroll, the character corner on the map, phone support.
+- **Character Appearance 0.2 to 0.5:** choose your own face, hair and outfit.
+- **Full Art 0.1:** the pack of finished characters.
+- **Places 0.1 to 0.3:** painted views for towns, sects and secret realms.
