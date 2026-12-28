@@ -18,8 +18,8 @@ The mod changes only the art and the interface. Stats, combat strength, cultivat
 
 | File | For | Version |
 |---|---|---|
-| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Desktop, all five parts | 1.2.3 |
-| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Phone, all five parts | 1.2.3 |
+| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Desktop, all five parts | 1.2.5 |
+| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Phone, all five parts | 1.2.5 |
 
 If the GitHub links fail (HTTP 503 and the like), use the backup links: [desktop](https://julytus.github.io/Myriad-Fates-Mod/chan_dung.zip), [phone](https://julytus.github.io/Myriad-Fates-Mod/chan_dung-dien_thoai.zip). From version 1.1.9 the mod switches to them by itself for updates and for its art files.
 
@@ -29,8 +29,8 @@ The install file is only about 3 MB. On first use the mod downloads its art and 
 |---|---|---|---|
 | Faces, hair and outfits | 114.5 MB | 82.9 MB | No |
 | Full art | 31.9 MB | 18.3 MB | Yes |
-| Spirit beasts | 10.8 MB | 10.8 MB | Yes |
-| **Total** | **157 MB** | **112 MB** | |
+| Spirit beasts | 12.0 MB | 12.0 MB | Yes |
+| **Total** | **158 MB** | **113 MB** | |
 
 **Already using the older mods?** See [Moving from the four older mods](#moving-from-the-four-older-mods).
 
@@ -269,7 +269,7 @@ This mod works alongside mods that recolor the interface, such as Thiên Hạ H�
 
 All art goes back to the game's original, and your saves still work.
 
-The downloaded pictures are stored separately (157 MB on desktop, 112 MB on phones), so clean up first (from 1.1.16):
+The downloaded pictures are stored separately (158 MB on desktop, 113 MB on phones), so clean up first (from 1.1.16):
 
 1. In the mod's options, turn on **Delete pictures**, then reload the game.
 2. When the game says the pictures have been deleted, remove the mod on the Mods screen.
@@ -287,6 +287,7 @@ The downloaded pictures are stored separately (157 MB on desktop, 112 MB on phon
 
 **Guigu Visuals (merged mod)**
 
+- **1.2.5:** bigger spirit beast picker, and aptitude tags no longer cover its details panel; fixed the Jade Rabbit's closed eyes and the Blue-Scaled Snake's legs.
 - **1.2.2:** fixed battles on phones and narrow windows, where figures were small and cut off at the legs. New human-form art for 17 spirit beasts.
 - **1.2.1:** spirit beasts look sharper in battle, and the beast swap page no longer stutters with a full bag. New human-form art for the Azure Bird and the Six-Life Spirit Cat.
 - **1.2.0:** Spirit Beasts is now included, with an on/off option; the spirit beast screen is a scroll, and clicking a human-form beast shows it full screen. In battle all figures share one scale and face each other, and enemies no longer wear your outfit. Options are shorter and list the size of each part.

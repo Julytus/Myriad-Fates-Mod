@@ -1,15 +1,15 @@
 {
- "ban": "1.2.4",
- "vi": "Sửa asset thỏ và rắn",
- "en": "fix asset",
+ "ban": "1.2.5",
+ "vi": "Phóng to bảng chọn linh thú (Khế vị, Thay), nhãn tư chất không còn đè lên khung chi tiết; sửa mí mắt Ngọc Thố và chân Thanh Lân Xà",
+ "en": "Bigger spirit beast picker, and aptitude tags no longer cover its details panel; fixed the Jade Rabbit's closed eyes and the Blue-Scaled Snake's legs",
  "goi": {
   "chan_dung.zip": [
-   3563686,
-   "94e919a30e36550593a163f6ef17df80772dea7b2489f9446baa22a12904fa15"
+   3564230,
+   "e271b275923092491bd636dc11c5d2ee34d21318787b4729b9811d1373c328d6"
   ],
   "chan_dung-dien_thoai.zip": [
-   3561662,
-   "924a80e9066f8cb66ac26a647af072c7c6903434eea6c966a64e52411c434b12"
+   3562211,
+   "c6b5ce50133cceebd43278d8b6fbc9ac7d2c620a04665824f7643cb0b7e6f2a9"
   ]
  }
 }

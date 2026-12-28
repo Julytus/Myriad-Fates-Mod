@@ -18,8 +18,8 @@ Mod chỉ thay đổi hình ảnh và giao diện. Chỉ số, sức chiến đ�
 
 | Tệp | Dùng cho | Bản |
 |---|---|---|
-| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Máy tính, đủ năm phần | 1.2.3 |
-| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Điện thoại, đủ năm phần | 1.2.3 |
+| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Máy tính, đủ năm phần | 1.2.5 |
+| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Điện thoại, đủ năm phần | 1.2.5 |
 
 Link GitHub báo lỗi (HTTP 503...) thì dùng link dự phòng: [máy tính](https://julytus.github.io/Myriad-Fates-Mod/chan_dung.zip), [điện thoại](https://julytus.github.io/Myriad-Fates-Mod/chan_dung-dien_thoai.zip). Từ bản 1.1.9 mod tự chuyển sang link này khi cập nhật và khi tải hình.
 
@@ -29,8 +29,8 @@ Tệp cài chỉ khoảng 3 MB. Lần đầu bật, mod tải thêm hình rồi 
 |---|---|---|---|
 | Khuôn mặt, tóc, áo | 114,5 MB | 82,9 MB | Không |
 | Hình trọn | 31,9 MB | 18,3 MB | Có |
-| Linh thú | 10,8 MB | 10,8 MB | Có |
-| **Tổng** | **157 MB** | **112 MB** | |
+| Linh thú | 12,0 MB | 12,0 MB | Có |
+| **Tổng** | **158 MB** | **113 MB** | |
 
 **Đang dùng các mod cũ?** Xem mục [Chuyển từ bốn mod cũ](#chuyển-từ-bốn-mod-cũ).
 
@@ -267,7 +267,7 @@ Dùng chung được với mod đổi màu giao diện như Thiên Hạ Họa C�
 
 Gỡ mod thì mọi hình trở về tranh gốc của game, save vẫn chơi được.
 
-Hình đã tải nằm riêng trong máy (157 MB trên máy tính, 112 MB trên điện thoại), nên dọn trước khi gỡ (từ bản 1.1.16):
+Hình đã tải nằm riêng trong máy (158 MB trên máy tính, 113 MB trên điện thoại), nên dọn trước khi gỡ (từ bản 1.1.16):
 
 1. Trong tùy chọn của mod, bật **Xóa kho hình** rồi tải lại game.
 2. Khi game báo đã xóa kho hình, gỡ mod trong màn Mods.
@@ -285,6 +285,7 @@ Hình đã tải nằm riêng trong máy (157 MB trên máy tính, 112 MB trên 
 
 **Quỷ Cốc Dị Dung (bản gộp)**
 
+- **1.2.5:** phóng to bảng chọn linh thú (Khế vị, Thay), nhãn tư chất không còn đè lên khung chi tiết; sửa mí mắt Ngọc Thỏ và chân Thanh Lân Xà.
 - **1.2.2:** sửa màn trận trên điện thoại và cửa sổ hẹp, người to rõ và không còn cụt chân; thêm hình người cho 17 linh thú: Tam Mệnh, Cửu Mệnh, Mặc Ngọc, Huyền Dực Bức, Xích Diễm Cẩu, Thanh Giác Ngưu, Bạch Trạch, Đan Đỉnh Hạc, Ngân Nguyệt Lang, Thanh Lân Giao, Tử Điện Hầu, Nguyệt Ảnh Lang, Cửu Cao Tiên Hạc, Thực Thiết Thú, Thôn Kim Thử Tôn, Thanh Ngưu, Tam Bảo Điêu.
 - **1.2.1:** hình linh thú trong trận nét hơn, trang Thay linh thú hết giật khi túi đầy; thêm hình người cho Thanh Điểu và Lục Mệnh Linh Miêu.
 - **1.2.0:** gộp thêm mod Linh thú, bật tắt được; màn Ngự linh dạng cuộn giấy, bấm vào thú người để xem hình lớn. Trong trận, mọi nhân vật cân cùng tỉ lệ và quay mặt vào nhau, địch không mặc trùng kiểu áo với bạn. Tùy chọn viết lại ngắn gọn, ghi rõ dung lượng từng phần.
