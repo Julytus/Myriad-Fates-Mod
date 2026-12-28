@@ -1,15 +1,15 @@
 {
- "ban": "1.2.0",
- "vi": "Gộp thêm mod Linh thú: thú hóa hình người có tranh mới, biết cử động, bật tắt được. Màn Ngự linh dạng cuộn giấy, bấm vào thú để xem hình lớn. Màn trận cân lại tỉ lệ, hai bên quay mặt vào nhau. Hình cử động mượt hơn.",
- "en": "Spirit Beasts is now included: animated art for beasts in human form, with an on/off option. New scroll layout for the beast screen, with a full-size view. Battle figures share one scale and face each other. Smoother animation.",
+ "ban": "1.2.1",
+ "vi": "Hình linh thú trong trận nét hơn, không còn quầng trắng. Trang Thay linh thú hết giật khi túi đầy. Thêm hình người cho Thanh Điểu (chim đưa thư biết đập cánh) và Lục Mệnh Linh Miêu.",
+ "en": "Spirit beasts look sharper in battle, with no white halo. The beast swap page no longer stutters with a full bag. New human-form art for the Azure Bird (with a flapping messenger bird) and the Six-Life Spirit Cat.",
  "goi": {
   "chan_dung.zip": [
-   3527622,
-   "382301120b12540af88fbb883ad16f0a2aba1f38ef336ffffdef1e2eacaeac21"
+   3531387,
+   "57dc6d25a1928f7ce860e98ea3cd68f5c9b06207e221e79544b48c62832ef4ce"
   ],
   "chan_dung-dien_thoai.zip": [
-   3525605,
-   "5ebd11754657b932c63b512e26cbc5998de0323984b7a47703892224ea17b484"
+   3529367,
+   "ae6e314baebe8958591bc08204ad4efff4f539ed8ce63747aab99389cb8df9e4"
   ]
  }
 }
