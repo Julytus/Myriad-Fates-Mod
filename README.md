@@ -17,12 +17,12 @@ Mod chỉ thay đổi hình ảnh và giao diện. Chỉ số, sức chiến đ�
 
 | Tệp | Dùng cho | Bản |
 |---|---|---|
-| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Máy tính, đủ bốn phần | 1.1.17 |
-| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Điện thoại, đủ bốn phần | 1.1.17 |
+| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Máy tính, đủ bốn phần | 1.1.18 |
+| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Điện thoại, đủ bốn phần | 1.1.18 |
 
 Link GitHub báo lỗi (HTTP 503...) thì dùng link dự phòng: [máy tính](https://julytus.github.io/Myriad-Fates-Mod/chan_dung.zip), [điện thoại](https://julytus.github.io/Myriad-Fates-Mod/chan_dung-dien_thoai.zip). Từ bản 1.1.9 mod tự chuyển sang link này khi cập nhật và khi tải hình.
 
-Tệp cài chỉ khoảng 3 MB. Lần đầu bật, mod tải thêm hình (137 MB trên máy tính, 92 MB trên điện thoại) rồi cất trong máy, các lần sau không cần mạng. Trong lúc tải vẫn chơi được, game tạm dùng ảnh gốc. Save dùng chung được giữa hai bản.
+Tệp cài chỉ khoảng 3 MB. Lần đầu bật, mod tải thêm hình (146 MB trên máy tính, 101 MB trên điện thoại) rồi cất trong máy, các lần sau không cần mạng. Trong lúc tải vẫn chơi được, game tạm dùng ảnh gốc. Save dùng chung được giữa hai bản.
 
 **Đang dùng các mod cũ?** Xem mục [Chuyển từ bốn mod cũ](#chuyển-từ-bốn-mod-cũ).
 
@@ -249,7 +249,7 @@ Dùng chung được với mod đổi màu giao diện như Thiên Hạ Họa C�
 
 Gỡ mod thì mọi hình trở về tranh gốc của game, save vẫn chơi được.
 
-Hình đã tải nằm riêng trong máy (137 MB trên máy tính, 92 MB trên điện thoại), nên dọn trước khi gỡ (từ bản 1.1.16):
+Hình đã tải nằm riêng trong máy (146 MB trên máy tính, 101 MB trên điện thoại), nên dọn trước khi gỡ (từ bản 1.1.16):
 
 1. Trong tùy chọn của mod, bật **Xóa kho hình** rồi tải lại game.
 2. Khi game báo đã xóa kho hình, gỡ mod trong màn Mods.
@@ -265,6 +265,7 @@ Hình đã tải nằm riêng trong máy (137 MB trên máy tính, 92 MB trên �
 
 ## Lịch sử
 
+- **Quỷ Cốc Dị Dung 1.1.18:** 42 bộ trang phục cử động như Quỷ Cốc Bát Hoang: quạt gập rồi xòe ra cùng rồng bay, trăng khuyết rồi tròn, ngựa mực chạy quanh người, khói trà và rắn rồng có dòng chảy, vải nước gợn sóng; hoa tai và mạng che mặt đung đưa. Khuôn mặt và trang phục đang mang giữ nguyên. Kho hình tải thêm khoảng 9 MB.
 - **Quỷ Cốc Dị Dung 1.1.17:** sửa lỗi nhân vật bị đổi mặt, đổi trang phục trong trận: địch bỏ chạy rồi bị đuổi kịp vẫn giữ nguyên hình, còn người quen khi tỉ thí hay thi đại bỉ mang đúng khuôn mặt ở thẻ của họ. Kho hình không đổi.
 - **Quỷ Cốc Dị Dung 1.1.16:** tắt Hình trọn thì phần hình đó được xóa khỏi máy; thêm mục Xóa kho hình để dọn trước khi gỡ mod; từ nay thêm hình thì chỉ phải tải phần mới. Kho hình không đổi.
 - **Quỷ Cốc Dị Dung 1.1.15:** dung nhan già đi theo thọ nguyên, tắt được trong tùy chọn; hình bạn tự chọn giữ nguyên. Chưa có tác dụng với tóc của yêu tộc. Kho hình không đổi.
