@@ -2,11 +2,11 @@
 
 [Tiếng Việt](README.md) | **English**
 
-A visual mod for *Myriad Fates* (Vạn Kiếp Tu Tiên), tested on version 0.3.5 with the game update of the morning of 26 December 2026. Author: **Julytus**. One mod with five parts:
+A visual mod for *Myriad Fates* (Vạn Kiếp Tu Tiên), tested on version 0.3.6 with the game update of 29 December 2026. Author: **Julytus**. One mod with five parts:
 
 - **Layered Portraits** redraws everyone in the world in the style of *Tale of Immortal*: each person gets their own animated face.
 - **Character Appearance** lets you choose your own character's face, hair and outfit.
-- **Full Art** is a pack of 164 finished characters to pick from in the Appearance screen.
+- **Full Art** is a pack of 165 finished characters to pick from in the Appearance screen.
 - **Places** turns the panel for towns, sects, wild places and secret realms into a painted view with buildings to click.
 - **Spirit Beasts** redraws 41 spirit beasts that have taken human form, with animation.
 
@@ -18,8 +18,8 @@ The mod changes only the art and the interface. Stats, combat strength, cultivat
 
 | File | For | Version |
 |---|---|---|
-| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Desktop, all five parts | 1.2.5 |
-| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Phone, all five parts | 1.2.5 |
+| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Desktop, all five parts | 1.2.6 |
+| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Phone, all five parts | 1.2.6 |
 
 If the GitHub links fail (HTTP 503 and the like), use the backup links: [desktop](https://julytus.github.io/Myriad-Fates-Mod/chan_dung.zip), [phone](https://julytus.github.io/Myriad-Fates-Mod/chan_dung-dien_thoai.zip). From version 1.1.9 the mod switches to them by itself for updates and for its art files.
 
@@ -27,10 +27,10 @@ The install file is only about 3 MB. On first use the mod downloads its art and 
 
 | Downloaded art | Desktop | Phone | Can be turned off |
 |---|---|---|---|
-| Faces, hair and outfits | 114.5 MB | 82.9 MB | No |
-| Full art | 31.9 MB | 18.3 MB | Yes |
-| Spirit beasts | 12.0 MB | 12.0 MB | Yes |
-| **Total** | **158 MB** | **113 MB** | |
+| Faces, hair and outfits | 131.8 MB | 94.4 MB | No |
+| Full art | 33.7 MB | 19.8 MB | Yes |
+| Spirit beasts | 11.9 MB | 11.9 MB | Yes |
+| **Total** | **177 MB** | **126 MB** | |
 
 **Already using the older mods?** See [Moving from the four older mods](#moving-from-the-four-older-mods).
 
@@ -123,9 +123,9 @@ Open it from **Character (K) → Appearance**. It changes only the character you
 
 ![Choosing a hairstyle](anh/chon_toc.jpg)
 
-### 164 full-art characters
+### 165 full-art characters
 
-Use a finished character instead of building one: 52 female, 58 male, 31 beastfolk and 23 beasts.
+Use a finished character instead of building one: 53 female, 58 male, 31 beastfolk and 23 beasts.
 
 ![Full art](anh/hinh_tron.jpg)
 
@@ -269,7 +269,7 @@ This mod works alongside mods that recolor the interface, such as Thiên Hạ H�
 
 All art goes back to the game's original, and your saves still work.
 
-The downloaded pictures are stored separately (158 MB on desktop, 113 MB on phones), so clean up first (from 1.1.16):
+The downloaded pictures are stored separately (177 MB on desktop, 126 MB on phones), so clean up first (from 1.1.16):
 
 1. In the mod's options, turn on **Delete pictures**, then reload the game.
 2. When the game says the pictures have been deleted, remove the mod on the Mods screen.
@@ -287,6 +287,7 @@ The downloaded pictures are stored separately (158 MB on desktop, 113 MB on phon
 
 **Guigu Visuals (merged mod)**
 
+- **1.2.6:** roomier skill panel in battle: up to 20 skills without scrolling on desktop, more in view on phones; 68 women's outfits redrawn with cleaner lines and their own motifs; new full-art character, Priestess of the Sun, who lifts her hand and sheds golden dust; opponents may now wear the same outfit as you.
 - **1.2.5:** bigger spirit beast picker, and aptitude tags no longer cover its details panel; fixed the Jade Rabbit's closed eyes and the Blue-Scaled Snake's legs.
 - **1.2.2:** fixed battles on phones and narrow windows, where figures were small and cut off at the legs. New human-form art for 17 spirit beasts.
 - **1.2.1:** spirit beasts look sharper in battle, and the beast swap page no longer stutters with a full bag. New human-form art for the Azure Bird and the Six-Life Spirit Cat.

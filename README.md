@@ -2,11 +2,11 @@
 
 **Tiếng Việt** | [English](README.en.md)
 
-Mod hình ảnh cho *Vạn Kiếp Tu Tiên* (Myriad Fates), thử trên bản 0.3.5 cập nhật sáng 26/12/2026. Tác giả: **Julytus**. Một mod gồm đủ năm phần:
+Mod hình ảnh cho *Vạn Kiếp Tu Tiên* (Myriad Fates), thử trên bản 0.3.6 cập nhật ngày 29/12/2026. Tác giả: **Julytus**. Một mod gồm đủ năm phần:
 
 - **Chân dung ghép** đổi hình của mọi người trong thế giới sang phong cách *Quỷ Cốc Bát Hoang*: mỗi người một khuôn mặt riêng, biết cử động.
 - **Tạo hình nhân vật** cho bạn tự chọn mặt, tóc, áo của nhân vật mình.
-- **Hình trọn** là kho 164 hình vẽ nguyên người, chọn được trong màn Tạo hình.
+- **Hình trọn** là kho 165 hình vẽ nguyên người, chọn được trong màn Tạo hình.
 - **Địa điểm** đổi bảng hiện ra khi vào thành trấn, tông môn, núi rừng, bí cảnh thành tranh có nhà cửa để bấm vào.
 - **Linh thú** vẽ lại 41 linh thú đã hóa hình người, biết cử động.
 
@@ -18,8 +18,8 @@ Mod chỉ thay đổi hình ảnh và giao diện. Chỉ số, sức chiến đ�
 
 | Tệp | Dùng cho | Bản |
 |---|---|---|
-| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Máy tính, đủ năm phần | 1.2.5 |
-| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Điện thoại, đủ năm phần | 1.2.5 |
+| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Máy tính, đủ năm phần | 1.2.6 |
+| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Điện thoại, đủ năm phần | 1.2.6 |
 
 Link GitHub báo lỗi (HTTP 503...) thì dùng link dự phòng: [máy tính](https://julytus.github.io/Myriad-Fates-Mod/chan_dung.zip), [điện thoại](https://julytus.github.io/Myriad-Fates-Mod/chan_dung-dien_thoai.zip). Từ bản 1.1.9 mod tự chuyển sang link này khi cập nhật và khi tải hình.
 
@@ -27,10 +27,10 @@ Tệp cài chỉ khoảng 3 MB. Lần đầu bật, mod tải thêm hình rồi 
 
 | Hình tải thêm | Máy tính | Điện thoại | Tắt được |
 |---|---|---|---|
-| Khuôn mặt, tóc, áo | 114,5 MB | 82,9 MB | Không |
-| Hình trọn | 31,9 MB | 18,3 MB | Có |
-| Linh thú | 12,0 MB | 12,0 MB | Có |
-| **Tổng** | **158 MB** | **113 MB** | |
+| Khuôn mặt, tóc, áo | 131,8 MB | 94,4 MB | Không |
+| Hình trọn | 33,7 MB | 19,8 MB | Có |
+| Linh thú | 11,9 MB | 11,9 MB | Có |
+| **Tổng** | **177 MB** | **126 MB** | |
 
 **Đang dùng các mod cũ?** Xem mục [Chuyển từ bốn mod cũ](#chuyển-từ-bốn-mod-cũ).
 
@@ -121,9 +121,9 @@ Mở ở **Nhân vật (phím K) → Tạo hình**. Chỉ đổi hình của nh�
 
 ![Chọn tóc](anh/chon_toc.jpg)
 
-### 164 hình vẽ trọn
+### 165 hình vẽ trọn
 
-Dùng nguyên một hình có sẵn thay vì ghép: 52 nữ, 58 nam, 31 người thú, 23 thú.
+Dùng nguyên một hình có sẵn thay vì ghép: 53 nữ, 58 nam, 31 người thú, 23 thú.
 
 ![Hình vẽ trọn](anh/hinh_tron.jpg)
 
@@ -267,7 +267,7 @@ Dùng chung được với mod đổi màu giao diện như Thiên Hạ Họa C�
 
 Gỡ mod thì mọi hình trở về tranh gốc của game, save vẫn chơi được.
 
-Hình đã tải nằm riêng trong máy (158 MB trên máy tính, 113 MB trên điện thoại), nên dọn trước khi gỡ (từ bản 1.1.16):
+Hình đã tải nằm riêng trong máy (177 MB trên máy tính, 126 MB trên điện thoại), nên dọn trước khi gỡ (từ bản 1.1.16):
 
 1. Trong tùy chọn của mod, bật **Xóa kho hình** rồi tải lại game.
 2. Khi game báo đã xóa kho hình, gỡ mod trong màn Mods.
@@ -285,6 +285,7 @@ Hình đã tải nằm riêng trong máy (158 MB trên máy tính, 113 MB trên 
 
 **Quỷ Cốc Dị Dung (bản gộp)**
 
+- **1.2.6:** ô chiêu trong trận rộng hơn, máy tính thấy đủ 20 chiêu không phải cuộn, điện thoại thấy nhiều hơn; vẽ lại 68 trang phục nữ nét hơn, mỗi bộ có hoa văn riêng; thêm hình trọn Thiên Nhật Tế Ty biết nhấc tay, tỏa bụi vàng; đối thủ có thể mặc cùng kiểu áo với bạn.
 - **1.2.5:** phóng to bảng chọn linh thú (Khế vị, Thay), nhãn tư chất không còn đè lên khung chi tiết; sửa mí mắt Ngọc Thỏ và chân Thanh Lân Xà.
 - **1.2.2:** sửa màn trận trên điện thoại và cửa sổ hẹp, người to rõ và không còn cụt chân; thêm hình người cho 17 linh thú: Tam Mệnh, Cửu Mệnh, Mặc Ngọc, Huyền Dực Bức, Xích Diễm Cẩu, Thanh Giác Ngưu, Bạch Trạch, Đan Đỉnh Hạc, Ngân Nguyệt Lang, Thanh Lân Giao, Tử Điện Hầu, Nguyệt Ảnh Lang, Cửu Cao Tiên Hạc, Thực Thiết Thú, Thôn Kim Thử Tôn, Thanh Ngưu, Tam Bảo Điêu.
 - **1.2.1:** hình linh thú trong trận nét hơn, trang Thay linh thú hết giật khi túi đầy; thêm hình người cho Thanh Điểu và Lục Mệnh Linh Miêu.

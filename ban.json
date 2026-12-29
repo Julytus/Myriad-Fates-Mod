@@ -1,15 +1,15 @@
 {
- "ban": "1.2.5",
- "vi": "Phóng to bảng chọn linh thú (Khế vị, Thay), nhãn tư chất không còn đè lên khung chi tiết; sửa mí mắt Ngọc Thố và chân Thanh Lân Xà",
- "en": "Bigger spirit beast picker, and aptitude tags no longer cover its details panel; fixed the Jade Rabbit's closed eyes and the Blue-Scaled Snake's legs",
+ "ban": "1.2.6",
+ "vi": "Ô chiêu trong trận rộng hơn, thấy đủ 20 chiêu không phải cuộn (máy tính); vẽ lại 68 trang phục nữ nét hơn, có hoa văn riêng cho từng bộ; thêm hình trọn Thiên Nhật Tế Ty biết nhấc tay, tỏa bụi vàng; đối thủ có thể mặc cùng kiểu áo với bạn",
+ "en": "Roomier skill panel in battle, up to 20 skills without scrolling on desktop; 68 women's outfits redrawn with cleaner lines and their own motifs; new full-art character, Priestess of the Sun, who lifts her hand and sheds golden dust; opponents may now wear the same outfit as you",
  "goi": {
   "chan_dung.zip": [
-   3564230,
-   "e271b275923092491bd636dc11c5d2ee34d21318787b4729b9811d1373c328d6"
+   3569640,
+   "f4dcb5aeff20b3d6ffbdc56f533d14d5657f33523cf5bc5d332e5824d7c9c9e7"
   ],
   "chan_dung-dien_thoai.zip": [
-   3562211,
-   "c6b5ce50133cceebd43278d8b6fbc9ac7d2c620a04665824f7643cb0b7e6f2a9"
+   3567027,
+   "5613545757502213a8705cc812e4117737199c72b81494c2d069215762ca8894"
   ]
  }
 }
