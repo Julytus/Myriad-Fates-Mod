@@ -1,15 +1,15 @@
 {
- "ban": "1.2.10",
- "vi": "Hình trọn mới: Hàn Lập, biết thở nhẹ và chớp mắt; Con rối tóc trắng mũ vàng mang tên Thiên Nhật Khôi Lỗi; Ba hình Cơ Khuynh Thành của mod Song Nguyệt hiện đúng tên",
- "en": "New full art: Han Li, with gentle breathing and blinking; The white-haired puppet is now named Sun Puppet; Song Nguyet's three Ji Qingcheng portraits show her name",
+ "ban": "1.2.11",
+ "vi": "Thiên kiêu kỳ ngộ: đi đường có thể gặp NPC thiên kiêu cảnh giới cao mang hình trọn, mỗi hình một người; Thêm mục bật tắt Màn trận Quỷ Cốc trong tùy chọn, tắt thì dùng màn trận gốc",
+ "en": "Rare prodigies: meet high-realm prodigy NPCs with full art while travelling, one person per picture; New Guigu-style battle option, turn it off to use the game's own battle screen",
  "goi": {
   "chan_dung.zip": [
-   3727276,
-   "85b504b399c442b49285a0674e31a62b03a472c43a25f1cd8680caa5a2ed2696"
+   3730925,
+   "caeca6a59b65d1aedb7973379ee1338c8da13e979e7b159de361420aa3874513"
   ],
   "chan_dung-dien_thoai.zip": [
-   3724705,
-   "6295867ba9a87b1f081d959bf8d108cc57aead4a6e19ec3f59e3f08df74fe1e6"
+   3728355,
+   "d928e99161eb88e7ab3c598a5d4cbf5a68678f0326e231e286857f01a40a9a00"
   ]
  }
 }
