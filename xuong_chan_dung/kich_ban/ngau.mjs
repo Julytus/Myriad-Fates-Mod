@@ -26,11 +26,12 @@ export default async ({ chay, chup, sleep, gui }) => {
   x = await rut(300, {}, { thuong: 2 }); kiem('thương nặng: khoảng 50%', gan(co(x, 'hoi'), 300, 0.5), x);
   x = await rut(300, {}, { thuong: 3, thu: 1 }); kiem('có kẻ thù: khoảng một nửa là đi trả thù', gan(co(x, 'thu'), 300, 0.5) && !co(x, 'ghen'), x);
   x = await rut(40, { thuong: 3 }, { thuong: 3 }); kiem('vết thương cũ: không xét lại', x.khong === 40, x);
-  const nam = await chay(() => window.D.r().nam); x = await rut(60, { luc: { hoi: nam - 0.95 } }, { thuong: 3, thu: 1 }); kiem('chưa đủ một năm: không tới', x.khong === 60, x);
-  x = await rut(60, { luc: { hoi: nam - 1.05 } }, { thuong: 3 }); kiem('đủ một năm: lại tới được', co(x, 'hoi') > 10, x);
+  const nam = await chay(() => window.D.r().nam); x = await rut(60, { luc: { hoi: nam - 4.95 } }, { thuong: 3, thu: 1 }); kiem('chưa đủ năm năm: không tới', x.khong === 60, x);
+  x = await rut(60, { luc: { hoi: nam - 5.05 } }, { thuong: 3 }); kiem('đủ năm năm: lại tới được', co(x, 'hoi') > 10, x);
+  x = await rut(60, { luc: { chung: nam - 4.9 }, ngau: { dan: ['td', nam - 0.2] } }, { thuong: 3, thu: 1, dem: 1 }); kiem('người kia vừa ghé: không ai tới nữa, dù bị thương, có thù hay ghen', x.khong === 60, x);
   x = await rut(200, { ngau: { dan: ['td', nam - 0.2] } }, { dem: 1 }); kiem('Tuyết Dao vừa cho đan: chỉ Khuynh Thành ghen, khoảng 40%', gan(co(x, 'ghen_kt'), 200, 0.4) && !co(x, 'ghen_td'), x);
   x = await rut(200, { ngau: { gap: [['kt', nam - 0.5], ['kt', nam - 0.3]] } }, { dem: 1 }); kiem('gặp Khuynh Thành hai lần liền: chỉ Tuyết Dao ghen', gan(co(x, 'ghen_td'), 200, 0.4) && !co(x, 'ghen_kt'), x);
-  x = await rut(60, { luc: { ghen: nam - 0.5 }, ngau: { dan: ['td', nam - 0.2] } }, { dem: 1 }); kiem('mỗi năm ghen nhiều nhất một lần', x.khong === 60, x);
+  x = await rut(60, { luc: { ghen: nam - 0.5 }, ngau: { dan: ['td', nam - 0.2] } }, { dem: 1 }); kiem('năm năm ghen nhiều nhất một lần', x.khong === 60, x);
   // tự mở khi vào thành, không mở giữa rừng hay khi vừa xem truyện
   const cho = (noi, them) => chay((noi, them) => { delete localStorage['song_nguyet:tat_ngau']; const D = window.D; D.act((c, r) => { const d = r.modData.song_nguyet; r.nhanVat.thuongThe = 2; r.oNoi = undefined; d.luc.AT = r.nam - (them?.vua ? 0 : 2); d.ngau = { thuong: 2, oan: 1e9, dem: Object.keys(d.xong).length, luc: {}, xem: {}, cho: { canh: 'hoi_td0', tu: r.nam, han: r.nam + 1 } }; }); D.act((c, r) => { r.viTri = r.oNoi = D[noi]; }); }, noi, them), mo = () => chay(() => document.querySelector('.sn-hop:not(.khuat)')?.dataset.canh ?? null);
   await chay(() => window.D.act((c, r) => { const d = r.modData.song_nguyet; for (const k of Object.keys(window.songNguyet.truyen)) if (window.songNguyet.truyen[k].qua) (d.qua ??= {})[k] ??= ''; }));

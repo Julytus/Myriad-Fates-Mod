@@ -1,11 +1,11 @@
 {
- "ban": "0.5.1",
- "vi": "Thêm bản tiếng Anh cho toàn bộ cốt truyện. Chơi tiếng Việt thì lời truyện giữ nguyên.",
- "en": "The whole story is now in English. Names in English: Mu Xueyao, Ji Qingcheng, Elder Mu.",
+ "ban": "0.5.2",
+ "vi": "Hết cảnh đi xa hay bế quan xong cứ mỗi thành lại gặp một lần: hai lần ghé cách nhau ít nhất năm năm. Ẩn nút đánh với ba nhân vật của truyện, họ không thù hay truy đuổi bạn nữa.",
+ "en": "No more visits in every city after long trips or seclusion: they are now at least five years apart. Story characters can't be fought and no longer turn hostile or chase you.",
  "goi": {
   "song_nguyet.zip": [
-   7828682,
-   "89e6bd1ac51fb091052282a5ba9622c95ea62f9f070dd1c6c17208bc0583069e"
+   7830891,
+   "6404788f8b2ada95d048c657105a645675162308f44d699c6ec7e6719a66a195"
   ]
  }
 }

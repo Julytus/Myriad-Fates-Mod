@@ -2,7 +2,7 @@
 
 [Tiếng Việt](README.md) | **English**
 
-A voiced story mod for *Myriad Fates* (Vạn Kiếp Tu Tiên) by **Julytus**. Version **0.5.1**: 43 scenes and surprise visits, with more to come. The dialogue follows the game's language: Vietnamese, or English for every other language. The voices are in Chinese.
+A voiced story mod for *Myriad Fates* (Vạn Kiếp Tu Tiên) by **Julytus**. Version **0.5.2**: 43 scenes and surprise visits, with more to come. The dialogue follows the game's language: Vietnamese, or English for every other language. The voices are in Chinese.
 
 Two women were born with a freezing body. Twenty years ago a whole city died in one night, and both of them are tied to it.
 
@@ -68,7 +68,7 @@ Voice, voice volume (45% by default, multiplied by the game's effects volume), a
 
 ## Tested
 
-Tested on the 27 Dec 2026 build, alone and with Guigu Visuals 1.1.14, at desktop and phone sizes. Not tested on a real iPhone.
+Tested on the 30 Dec 2026 build, alone and with Guigu Visuals 1.1.14, at desktop and phone sizes. Not tested on a real iPhone.
 
 ## Credits
 
@@ -76,6 +76,7 @@ Character art and most pictures come from *Tale of Immortal* (鬼谷八荒) and 
 
 ## History
 
+- **0.5.2:** Xueyao and Qingcheng no longer turn up in every city after a long journey or seclusion: visits are at least five years apart (one year when returning from settling a score); fight buttons are hidden for the three story characters, who no longer contest your finds, become your enemies or chase you, and lives already being chased are fixed.
 - **0.5.1:** the whole story and all mod text are now available in English and follow the game's language.
 - **0.5.0:** four new memory scenes (fishing, kite flying, the storyteller, a duet); gifts from Qingcheng that help you cultivate, including ones you missed; surprise visits when you are hurt, have a new enemy, or have made them jealous; new lines and voice for the night Xueyao opens her door, and extra lines in the pink dress and lantern festival scenes.
 - **0.4.0:** 16 new scenes, from the night Xueyao opens her door to the moment you learn whose jade she wears; befriending and marrying the three story characters is locked for now, and existing bonds return to acquaintance; the two 0.2 characters are removed from old lives.

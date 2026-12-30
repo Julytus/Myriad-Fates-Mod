@@ -6,7 +6,7 @@ import { traoQua } from './tang.js';
 import { dangCho, diemThan } from './tien_trinh.js';
 
 const THANG = 1 / 12, NGAY = 1 / 365;
-const TI_LE = { nhe: 0.2, nang: 0.5, thu: 0.5, ghen: 0.4 }, NGHI = { hoi: 1, ghen: 1, chung: THANG, truyen: 10 * NGAY }; // tỉ lệ mỗi lần xét; số năm phải cách nhau. truyen: cách cảnh của cốt truyện vừa xem
+const TI_LE = { nhe: 0.2, nang: 0.5, thu: 0.5, ghen: 0.4 }, NGHI = { hoi: 5, ghen: 5, chung: 5, ve: 1, truyen: 10 * NGAY }; // tỉ lệ mỗi lần xét; số năm phải cách nhau. chung: giữa hai lần ghé bất kỳ, của bất kỳ ai (Julytus 30/12/2026: đi xa hay bế quan lâu xong thì cứ mỗi thành lại gặp một lần, vì trước đây chỉ cách một tháng); ve: chuyến đòi nợ đã hẹn; truyen: cách cảnh của cốt truyện vừa xem
 const NOI = ['tong_mon', 'thanh', 'tran', 'kinh_do']; // chỉ tìm tới ở nơi có người, không giữa rừng
 /** Người ấy lúc này có đi tìm người chơi được không. Tuyết Dao: trong những ngày đóng cửa thì không. Ghen thì phải thân hơn: sau Hai bước, sau hội ngộ. Khuynh Thành: từ lúc chia tay (CT) tới Câu để dành (CD) thì không, vì ở đó bà mới gặp lại bạn ("Hóa ra còn sống"). */
 const DI_DUOC = { td: (x, ghen) => x.TD6 !== undefined || (!ghen && x.TD2 !== undefined && x['2.1'] === undefined), kt: (x, ghen) => x.CD !== undefined || (!ghen && x.KT3 !== undefined && x.CT === undefined) };
@@ -35,7 +35,7 @@ export function hanhNgau(ctx, a, h) {
   const moc = { thuong: t, oan: oanMoi(r), dem: soCanh(d) }; if (!d.ngau) { d.ngau = { ...moc, luc: {}, xem: {} }; h.setData(d); return giuThongBao(ctx, a); } // lần đầu: chỉ lấy mốc, chuyện cũ không tính
   const n = d.ngau, tang = t > n.thuong, thu = moc.oan > n.oan && r.grudges.find((g) => g.nam === moc.oan)?.npc, canhMoi = moc.dem !== n.dem; Object.assign(n, moc);
   if (n.cho && (r.nam > n.cho.han || (!t && TRUYEN[n.cho.canh]?.ngau === 'hoi'))) delete n.cho; // để lâu quá, hoặc đã lành thì thôi
-  const du = (loai) => n.luc[loai] === undefined || r.nam - n.luc[loai] >= NGHI[loai], dat = (loai, ds, tu, han, them) => {
+  const duNam = (loai) => n.luc[loai] === undefined || r.nam - n.luc[loai] >= NGHI[loai], du = (loai) => duNam(loai) && duNam('chung'), dat = (loai, ds, tu, han, them) => {
     const nang = ds.map((k) => a.than?.[k] ?? 1); let x = h.random() * nang.reduce((p, q) => p + q, 0), i = 0; while (i < ds.length - 1 && (x -= nang[i]) >= 0) i++;
     n.cho = { canh: banIt(n, loai, ds[i]), tu: r.nam + tu, han: r.nam + han, ...them };
   };
@@ -61,6 +61,6 @@ export function hanhNgauXong(ctx, a, h) {
 export function canhNgau(r = kiep()) {
   const d = duLieu(r), n = d?.ngau; if (!r?.oNoi || (!n?.cho && !n?.ve) || tat()) return undefined;
   if (!NOI.includes(tt.game.env.world.info(r.oNoi)?.diaDanh?.loai) || !tongCon(tt.game.readCtx()) || dangCho().length) return undefined;
-  const cuoi = Math.max(-1e9, ...Object.values(d.luc ?? {})); if (r.nam - cuoi < NGHI.truyen || r.nam - (n.luc.chung ?? -1e9) < NGHI.chung - 1e-6) return undefined;
-  return [n.ve, n.cho].find((x) => x && TRUYEN[x.canh] && r.nam >= x.tu - 1e-6 && !(r.nam > x.han) && aiDi(r, d, TRUYEN[x.canh].ngau === 'ghen').includes(TRUYEN[x.canh].ai) && (TRUYEN[x.canh].ngau !== 'hoi' || r.nhanVat.thuongThe > 0))?.canh;
+  const cuoi = Math.max(-1e9, ...Object.values(d.luc ?? {})); if (r.nam - cuoi < NGHI.truyen) return undefined;
+  return [n.ve, n.cho].find((x) => x && r.nam - (n.luc.chung ?? -1e9) >= (x === n.ve ? NGHI.ve : NGHI.chung) - 1e-6 && TRUYEN[x.canh] && r.nam >= x.tu - 1e-6 && !(r.nam > x.han) && aiDi(r, d, TRUYEN[x.canh].ngau === 'ghen').includes(TRUYEN[x.canh].ai) && (TRUYEN[x.canh].ngau !== 'hoi' || r.nhanVat.thuongThe > 0))?.canh;
 }

@@ -2,7 +2,7 @@
 
 **Tiếng Việt** | [English](README.en.md)
 
-Mod cốt truyện có lồng tiếng cho *Vạn Kiếp Tu Tiên* (Myriad Fates). Tác giả: **Julytus**. Bản **0.5.1**: 43 sự kiện và những lần ghé thăm bất ngờ, mạch truyện sẽ còn viết tiếp. Lời truyện theo tiếng của game: tiếng Việt, các tiếng khác thì hiện tiếng Anh. Giọng là tiếng Trung.
+Mod cốt truyện có lồng tiếng cho *Vạn Kiếp Tu Tiên* (Myriad Fates). Tác giả: **Julytus**. Bản **0.5.2**: 43 sự kiện và những lần ghé thăm bất ngờ, mạch truyện sẽ còn viết tiếp. Lời truyện theo tiếng của game: tiếng Việt, các tiếng khác thì hiện tiếng Anh. Giọng là tiếng Trung.
 
 Hai người phụ nữ cùng mang hàn thể. Hai mươi năm trước, cả một tòa thành chết trong một đêm, và chuyện ấy dính tới cả hai.
 
@@ -68,7 +68,7 @@ Lồng tiếng, âm lượng giọng (mặc định 45%, nhân với âm lượn
 
 ## Đã thử
 
-Thử trên bản game ngày 27/12/2026, chạy độc lập và chạy cùng Quỷ Cốc Dị Dung 1.1.14, ở khổ máy tính và khổ điện thoại. Chưa thử trên iPhone thật.
+Thử trên bản game ngày 30/12/2026, chạy độc lập và chạy cùng Quỷ Cốc Dị Dung 1.1.14, ở khổ máy tính và khổ điện thoại. Chưa thử trên iPhone thật.
 
 ## Nguồn hình và tiếng
 
@@ -76,6 +76,7 @@ Hình nhân vật và phần lớn tranh là của game *Quỷ Cốc Bát Hoang*
 
 ## Lịch sử
 
+- **0.5.2:** Tuyết Dao và Khuynh Thành không còn tìm tới ở mỗi thành sau khi bạn đi xa hay bế quan lâu, hai lần ghé cách nhau ít nhất năm năm (đòi nợ về thì một năm); ẩn các nút đánh với ba nhân vật của truyện, họ không tranh đoạt, thù hay truy đuổi bạn nữa, kiếp đang bị đuổi tự gỡ.
 - **0.5.1:** thêm bản tiếng Anh cho toàn bộ lời truyện và chữ của mod, tự đổi theo tiếng của game.
 - **0.5.0:** bốn cảnh kỉ niệm mới (Câu cá, Thả diều, Người kể chuyện, Hợp tấu); Khuynh Thành tặng quà giúp tu luyện, có đưa bù; hai người ghé thăm bất ngờ khi bạn bị thương, có kẻ thù mới, hoặc vì ghen; sửa lời và giọng ở đêm Tuyết Dao mở cửa, thêm lời ở Áo hồng và Hội đèn.
 - **0.4.0:** 16 sự kiện mới, từ đêm Tuyết Dao mở cửa tới lúc bạn biết miếng ngọc là của ai; tạm khóa kết giao và đạo lữ với ba nhân vật của truyện, ai đã kết thì về lại Quen biết; gỡ hẳn hai nhân vật của bản 0.2 khỏi kiếp cũ.
