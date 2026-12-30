@@ -1,15 +1,15 @@
 {
- "ban": "1.2.14",
- "vi": "Vẽ lại toàn bộ 315 màu áo nam và nữ, nét rõ hơn, nhiều hoa văn; Áo cầm quạt, áo phát sáng có hiệu ứng riêng; Gỡ hết hình áo cũ; Nhạc Sư, đệ tử ma môn khi giao chiến có mặt Quỷ Cốc",
- "en": "All 315 outfit colours redrawn with cleaner lines and richer patterns; Fan and glowing outfits have their own effects; Old outfit art removed; Musicians and demonic disciples now have Guigu faces",
+ "ban": "1.2.15",
+ "vi": "Sửa khung mặt nhỏ của 9 màu áo: áo rắn hết mảng màu che người, áo quạt hết mẩu rồng cắt cụt; Bản 1.2.14: vẽ lại 315 màu áo, Nhạc Sư và đệ tử ma môn có mặt Quỷ Cốc",
+ "en": "Fixed small portraits of 9 outfits: no more colour block on snake outfits or cut-off art on fan outfits; From 1.2.14: 315 outfit colours redrawn, Musicians have Guigu faces",
  "goi": {
   "chan_dung.zip": [
-   3731971,
-   "447d084be3dad6396a40d2edf66f384299594460b885678c3e9a9690bac17cce"
+   3731964,
+   "ec4c6124efbe5375e0d7c4810b4f9899b4d903dfa783df51c113cab5ae77f2b3"
   ],
   "chan_dung-dien_thoai.zip": [
-   3731346,
-   "bab7f945b91f1d597080a6151507f59dea1e3e0f9a8af5033939539f70dd6ed5"
+   3731341,
+   "12cef1c923d331400839834e93604f6e9b14e985d940c978b410cd17e6ab5c5c"
   ]
  }
 }

@@ -18,8 +18,8 @@ The mod changes only the art and the interface. Stats, combat strength, cultivat
 
 | File | For | Version |
 |---|---|---|
-| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Desktop, all five parts | 1.2.14 |
-| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Phone, all five parts | 1.2.14 |
+| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Desktop, all five parts | 1.2.15 |
+| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Phone, all five parts | 1.2.15 |
 
 If the GitHub links fail (HTTP 503 and the like), use the backup links: [desktop](https://julytus.github.io/Myriad-Fates-Mod/chan_dung.zip), [phone](https://julytus.github.io/Myriad-Fates-Mod/chan_dung-dien_thoai.zip). From version 1.1.9 the mod switches to them by itself for updates and for its art files.
 
@@ -292,6 +292,7 @@ The downloaded pictures are stored separately (151 MB on desktop, 109 MB on phon
 
 **Guigu Visuals (merged mod)**
 
+- **1.2.15:** fixed the small portraits (map corner and battle circles) of 9 outfit colours: male snake outfits no longer show an olive block, male and female fan outfits no longer show a cut-off dragon. This update only downloads about 6 MB of art.
 - **1.2.14:** all 315 outfit colours for men and women redrawn with cleaner lines and richer patterns; fan and glowing outfits have their own effects; old outfit art removed, and every character keeps the same outfit in its new drawing; Musicians and demonic disciples now have Guigu faces in battle. This update downloads the faces and outfits again: 130 MB on desktop, 89 MB on phones.
 - **1.2.13:** Phones: battle buttons no longer cover skill names; short screens: name plates no longer hide faces in duels; prodigies you meet may be friendly, proud or cold.
 - **1.2.12:** Rare prodigies: Song Nguyet's pictures and Sun Puppet no longer appear on NPCs; an NPC who shares your picture now keeps it.
