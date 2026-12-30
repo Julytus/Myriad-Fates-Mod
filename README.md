@@ -18,8 +18,8 @@ Mod chỉ thay đổi hình ảnh và giao diện. Chỉ số, sức chiến đ�
 
 | Tệp | Dùng cho | Bản |
 |---|---|---|
-| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Máy tính, đủ năm phần | 1.2.12 |
-| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Điện thoại, đủ năm phần | 1.2.12 |
+| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Máy tính, đủ năm phần | 1.2.13 |
+| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Điện thoại, đủ năm phần | 1.2.13 |
 
 Link GitHub báo lỗi (HTTP 503...) thì dùng link dự phòng: [máy tính](https://julytus.github.io/Myriad-Fates-Mod/chan_dung.zip), [điện thoại](https://julytus.github.io/Myriad-Fates-Mod/chan_dung-dien_thoai.zip). Từ bản 1.1.9 mod tự chuyển sang link này khi cập nhật và khi tải hình.
 
@@ -290,6 +290,7 @@ Hình đã tải nằm riêng trong máy (152 MB trên máy tính, 112 MB trên 
 
 **Quỷ Cốc Dị Dung (bản gộp)**
 
+- **1.2.13:** Điện thoại: hàng nút trong trận không còn đè lên tên chiêu; máy màn thấp: bảng tên không che mặt khi tỉ thí; thiên kiêu mới gặp có người thiện cảm, người kiêu ngạo, người lạnh nhạt.
 - **1.2.12:** Thiên kiêu kỳ ngộ: các hình của mod Song Nguyệt và Thiên Nhật Khôi Lỗi không còn xuất hiện ở NPC; NPC trùng hình với bạn vẫn giữ nguyên hình của họ.
 - **1.2.11:** thêm Thiên kiêu kỳ ngộ, đi đường có tỉ lệ thấp gặp NPC thiên kiêu cảnh giới cao mang hình trọn, mỗi hình một người; thêm mục bật tắt Màn trận Quỷ Cốc trong tùy chọn.
 - **1.2.10:** thêm hình trọn Hàn Lập, biết thở nhẹ và chớp mắt; con rối tóc trắng mũ vàng (trước là Thiên Nhật Tế Ty, rồi Mộ Khuynh Thành) nay mang tên Thiên Nhật Khôi Lỗi; ba hình của mod Song Nguyệt hiện đúng tên Cơ Khuynh Thành thay vì Hình đã lưu.

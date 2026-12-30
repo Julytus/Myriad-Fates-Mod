@@ -18,8 +18,8 @@ The mod changes only the art and the interface. Stats, combat strength, cultivat
 
 | File | For | Version |
 |---|---|---|
-| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Desktop, all five parts | 1.2.12 |
-| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Phone, all five parts | 1.2.12 |
+| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Desktop, all five parts | 1.2.13 |
+| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Phone, all five parts | 1.2.13 |
 
 If the GitHub links fail (HTTP 503 and the like), use the backup links: [desktop](https://julytus.github.io/Myriad-Fates-Mod/chan_dung.zip), [phone](https://julytus.github.io/Myriad-Fates-Mod/chan_dung-dien_thoai.zip). From version 1.1.9 the mod switches to them by itself for updates and for its art files.
 
@@ -292,6 +292,7 @@ The downloaded pictures are stored separately (152 MB on desktop, 112 MB on phon
 
 **Guigu Visuals (merged mod)**
 
+- **1.2.13:** Phones: battle buttons no longer cover skill names; short screens: name plates no longer hide faces in duels; prodigies you meet may be friendly, proud or cold.
 - **1.2.12:** Rare prodigies: Song Nguyet's pictures and Sun Puppet no longer appear on NPCs; an NPC who shares your picture now keeps it.
 - **1.2.11:** Rare prodigies: a low chance to meet high-realm prodigy NPCs with full art while travelling, one person per picture; new option to turn the Guigu-style battle screen on or off.
 - **1.2.10:** new full art: Han Li, with gentle breathing and blinking; the white-haired puppet with the golden crown (first Priestess of the Sun, then Mu Qingcheng) is now named Sun Puppet; the three portraits from the Song Nguyet mod show the name Ji Qingcheng instead of Saved art.
