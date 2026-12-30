@@ -2,7 +2,7 @@
 
 [Tiếng Việt](README.md) | **English**
 
-A visual mod for *Myriad Fates* (Vạn Kiếp Tu Tiên), tested on version 0.3.6 with the game update of 29 December 2026. Author: **Julytus**. One mod with five parts:
+A visual mod for *Myriad Fates* (Vạn Kiếp Tu Tiên), tested on version 0.3.6d with the game update of 30 December 2026. Author: **Julytus**. One mod with five parts:
 
 - **Layered Portraits** redraws everyone in the world in the style of *Tale of Immortal*: each person gets their own animated face.
 - **Character Appearance** lets you choose your own character's face, hair and outfit.
@@ -18,8 +18,8 @@ The mod changes only the art and the interface. Stats, combat strength, cultivat
 
 | File | For | Version |
 |---|---|---|
-| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Desktop, all five parts | 1.2.7 |
-| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Phone, all five parts | 1.2.7 |
+| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Desktop, all five parts | 1.2.8 |
+| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Phone, all five parts | 1.2.8 |
 
 If the GitHub links fail (HTTP 503 and the like), use the backup links: [desktop](https://julytus.github.io/Myriad-Fates-Mod/chan_dung.zip), [phone](https://julytus.github.io/Myriad-Fates-Mod/chan_dung-dien_thoai.zip). From version 1.1.9 the mod switches to them by itself for updates and for its art files.
 
@@ -290,6 +290,7 @@ The downloaded pictures are stored separately (152 MB on desktop, 112 MB on phon
 
 **Guigu Visuals (merged mod)**
 
+- **1.2.8:** fixed Auto that could not be turned off during a battle; fixed blurry Fight and End turn buttons on phones with frame styles other than Ink and gold; ready for game 0.3.6d, with a clearer training room.
 - **1.2.7:** new full-screen battle and pre-battle views with round skill icons; Priestess of the Sun is now called Mu Qingcheng and gains legs and a slit skirt; 142 rarely used full-art characters moved to the Extra full art option, which is off by default and removes them from your device, though the one you are using stays; redesigned update card, visible from the next update on.
 - **1.2.6:** roomier skill panel in battle: up to 20 skills without scrolling on desktop, more in view on phones; 68 women's outfits redrawn with cleaner lines and their own motifs; new full-art character, Priestess of the Sun, who lifts her hand and sheds golden dust; opponents may now wear the same outfit as you.
 - **1.2.5:** bigger spirit beast picker, and aptitude tags no longer cover its details panel; fixed the Jade Rabbit's closed eyes and the Blue-Scaled Snake's legs.

@@ -1,15 +1,15 @@
 {
- "ban": "1.2.7",
- "vi": "Màn trận mới phủ kín màn hình, chiêu thành ô tròn; Thiên Nhật Tế Ty đổi tên Mộ Khuynh Thành, thêm chân và váy xẻ tà; 142 hình trọn ít dùng đã ẩn, bật lại ở mục Hình trọn bổ sung trong tùy chọn",
- "en": "New full-screen battle view with round skill icons; Mu Qingcheng (was Priestess of the Sun) gains legs and a slit skirt; 142 rarely used full arts hidden, turn on Extra full art to restore",
+ "ban": "1.2.8",
+ "vi": "Sửa lỗi đang Auto thì không tắt được trong trận; Sửa chữ Giao chiến, Kết lượt bị mờ trên điện thoại khi đổi kiểu khung; Hợp với game 0.3.6d, phòng tập hình nộm rõ và sáng hơn",
+ "en": "Fixed Auto that could not be turned off during a battle; Fixed blurry Fight and End turn buttons on phones with some frame styles; Ready for game 0.3.6d, with a clearer training room",
  "goi": {
   "chan_dung.zip": [
-   3726091,
-   "b24d95b98982b9725d1035ff8a5f8d4de2376e022b52e242c5df424c368eb603"
+   3726550,
+   "64a62a74df7c98b9f0b7338e09c3770103bfc03c31100e0f606fe4fef13b1094"
   ],
   "chan_dung-dien_thoai.zip": [
-   3723507,
-   "c04d6004951d47d7701bdc807e9845742dfb6636d8e61047915559a05c18ad83"
+   3723966,
+   "46448e49b9fefc043d5d4a2720e0d1e912741171e91215445b54ddd1a50018ce"
   ]
  }
 }
