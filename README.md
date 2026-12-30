@@ -18,8 +18,8 @@ Mod chỉ thay đổi hình ảnh và giao diện. Chỉ số, sức chiến đ�
 
 | Tệp | Dùng cho | Bản |
 |---|---|---|
-| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Máy tính, đủ năm phần | 1.2.13 |
-| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Điện thoại, đủ năm phần | 1.2.13 |
+| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Máy tính, đủ năm phần | 1.2.14 |
+| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Điện thoại, đủ năm phần | 1.2.14 |
 
 Link GitHub báo lỗi (HTTP 503...) thì dùng link dự phòng: [máy tính](https://julytus.github.io/Myriad-Fates-Mod/chan_dung.zip), [điện thoại](https://julytus.github.io/Myriad-Fates-Mod/chan_dung-dien_thoai.zip). Từ bản 1.1.9 mod tự chuyển sang link này khi cập nhật và khi tải hình.
 
@@ -27,10 +27,10 @@ Tệp cài chỉ khoảng 3 MB. Lần đầu bật, mod tải thêm hình rồi 
 
 | Hình tải thêm | Máy tính | Điện thoại | Tắt được |
 |---|---|---|---|
-| Khuôn mặt, tóc, áo | 131,8 MB | 94,4 MB | Không |
-| Hình trọn | 8,7 MB | 5,4 MB | Có |
+| Khuôn mặt, tóc, áo | 130,3 MB | 91,4 MB | Không |
+| Hình trọn | 9,3 MB | 5,8 MB | Có |
 | Linh thú | 11,9 MB | 11,9 MB | Có |
-| **Tổng** | **152 MB** | **112 MB** | |
+| **Tổng** | **151 MB** | **109 MB** | |
 | Hình trọn bổ sung | thêm 25,3 MB | thêm 14,7 MB | Mặc định tắt |
 
 **Đang dùng các mod cũ?** Xem mục [Chuyển từ bốn mod cũ](#chuyển-từ-bốn-mod-cũ).
@@ -272,7 +272,7 @@ Dùng chung được với mod đổi màu giao diện như Thiên Hạ Họa C�
 
 Gỡ mod thì mọi hình trở về tranh gốc của game, save vẫn chơi được.
 
-Hình đã tải nằm riêng trong máy (152 MB trên máy tính, 112 MB trên điện thoại, chưa kể Hình trọn bổ sung), nên dọn trước khi gỡ (từ bản 1.1.16):
+Hình đã tải nằm riêng trong máy (151 MB trên máy tính, 109 MB trên điện thoại, chưa kể Hình trọn bổ sung), nên dọn trước khi gỡ (từ bản 1.1.16):
 
 1. Trong tùy chọn của mod, bật **Xóa kho hình** rồi tải lại game.
 2. Khi game báo đã xóa kho hình, gỡ mod trong màn Mods.
@@ -290,6 +290,7 @@ Hình đã tải nằm riêng trong máy (152 MB trên máy tính, 112 MB trên 
 
 **Quỷ Cốc Dị Dung (bản gộp)**
 
+- **1.2.14:** vẽ lại toàn bộ 315 màu áo nam và nữ, nét rõ hơn, nhiều hoa văn; áo cầm quạt, áo phát sáng có hiệu ứng riêng; gỡ hết hình áo cũ, ai đang mặc áo nào thì tự thấy hình mới của áo đó; Nhạc Sư, đệ tử ma môn khi giao chiến có mặt Quỷ Cốc. Lần cập nhật này tải lại phần mặt và áo: 130 MB trên máy tính, 89 MB trên điện thoại.
 - **1.2.13:** Điện thoại: hàng nút trong trận không còn đè lên tên chiêu; máy màn thấp: bảng tên không che mặt khi tỉ thí; thiên kiêu mới gặp có người thiện cảm, người kiêu ngạo, người lạnh nhạt.
 - **1.2.12:** Thiên kiêu kỳ ngộ: các hình của mod Song Nguyệt và Thiên Nhật Khôi Lỗi không còn xuất hiện ở NPC; NPC trùng hình với bạn vẫn giữ nguyên hình của họ.
 - **1.2.11:** thêm Thiên kiêu kỳ ngộ, đi đường có tỉ lệ thấp gặp NPC thiên kiêu cảnh giới cao mang hình trọn, mỗi hình một người; thêm mục bật tắt Màn trận Quỷ Cốc trong tùy chọn.

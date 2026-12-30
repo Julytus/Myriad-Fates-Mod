@@ -1,15 +1,15 @@
 {
- "ban": "1.2.13",
- "vi": "Điện thoại: hàng nút trong trận không còn đè lên tên chiêu; Máy màn thấp: bảng tên không che mặt khi tỉ thí; Thiên kiêu mới gặp có người thiện cảm, người kiêu ngạo, người lạnh nhạt",
- "en": "Phones: battle buttons no longer cover skill names; Short screens: name plates no longer hide faces in duels; Prodigies you meet may be friendly, proud or cold",
+ "ban": "1.2.14",
+ "vi": "Vẽ lại toàn bộ 315 màu áo nam và nữ, nét rõ hơn, nhiều hoa văn; Áo cầm quạt, áo phát sáng có hiệu ứng riêng; Gỡ hết hình áo cũ; Nhạc Sư, đệ tử ma môn khi giao chiến có mặt Quỷ Cốc",
+ "en": "All 315 outfit colours redrawn with cleaner lines and richer patterns; Fan and glowing outfits have their own effects; Old outfit art removed; Musicians and demonic disciples now have Guigu faces",
  "goi": {
   "chan_dung.zip": [
-   3732425,
-   "5b2ae7d730f5782607da1eb23d2a68e0d66d0865a61a02f1877242ca6eae079d"
+   3731971,
+   "447d084be3dad6396a40d2edf66f384299594460b885678c3e9a9690bac17cce"
   ],
   "chan_dung-dien_thoai.zip": [
-   3729855,
-   "b8c37fdfa57dd566584cf2f215c83c2a432c5353c74ba6b89acbaa627f52bf23"
+   3731346,
+   "bab7f945b91f1d597080a6151507f59dea1e3e0f9a8af5033939539f70dd6ed5"
   ]
  }
 }

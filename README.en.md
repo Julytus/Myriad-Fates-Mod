@@ -18,8 +18,8 @@ The mod changes only the art and the interface. Stats, combat strength, cultivat
 
 | File | For | Version |
 |---|---|---|
-| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Desktop, all five parts | 1.2.13 |
-| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Phone, all five parts | 1.2.13 |
+| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Desktop, all five parts | 1.2.14 |
+| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Phone, all five parts | 1.2.14 |
 
 If the GitHub links fail (HTTP 503 and the like), use the backup links: [desktop](https://julytus.github.io/Myriad-Fates-Mod/chan_dung.zip), [phone](https://julytus.github.io/Myriad-Fates-Mod/chan_dung-dien_thoai.zip). From version 1.1.9 the mod switches to them by itself for updates and for its art files.
 
@@ -27,10 +27,10 @@ The install file is only about 3 MB. On first use the mod downloads its art and 
 
 | Downloaded art | Desktop | Phone | Can be turned off |
 |---|---|---|---|
-| Faces, hair and outfits | 131.8 MB | 94.4 MB | No |
-| Full art | 8.7 MB | 5.4 MB | Yes |
+| Faces, hair and outfits | 130.3 MB | 91.4 MB | No |
+| Full art | 9.3 MB | 5.8 MB | Yes |
 | Spirit beasts | 11.9 MB | 11.9 MB | Yes |
-| **Total** | **152 MB** | **112 MB** | |
+| **Total** | **151 MB** | **109 MB** | |
 | Extra full art | 25.3 MB more | 14.7 MB more | Off by default |
 
 **Already using the older mods?** See [Moving from the four older mods](#moving-from-the-four-older-mods).
@@ -274,7 +274,7 @@ This mod works alongside mods that recolor the interface, such as Thiên Hạ H�
 
 All art goes back to the game's original, and your saves still work.
 
-The downloaded pictures are stored separately (152 MB on desktop, 112 MB on phones, not counting Extra full art), so clean up first (from 1.1.16):
+The downloaded pictures are stored separately (151 MB on desktop, 109 MB on phones, not counting Extra full art), so clean up first (from 1.1.16):
 
 1. In the mod's options, turn on **Delete pictures**, then reload the game.
 2. When the game says the pictures have been deleted, remove the mod on the Mods screen.
@@ -292,6 +292,7 @@ The downloaded pictures are stored separately (152 MB on desktop, 112 MB on phon
 
 **Guigu Visuals (merged mod)**
 
+- **1.2.14:** all 315 outfit colours for men and women redrawn with cleaner lines and richer patterns; fan and glowing outfits have their own effects; old outfit art removed, and every character keeps the same outfit in its new drawing; Musicians and demonic disciples now have Guigu faces in battle. This update downloads the faces and outfits again: 130 MB on desktop, 89 MB on phones.
 - **1.2.13:** Phones: battle buttons no longer cover skill names; short screens: name plates no longer hide faces in duels; prodigies you meet may be friendly, proud or cold.
 - **1.2.12:** Rare prodigies: Song Nguyet's pictures and Sun Puppet no longer appear on NPCs; an NPC who shares your picture now keeps it.
 - **1.2.11:** Rare prodigies: a low chance to meet high-realm prodigy NPCs with full art while travelling, one person per picture; new option to turn the Guigu-style battle screen on or off.
