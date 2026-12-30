@@ -1,15 +1,15 @@
 {
- "ban": "1.2.8",
- "vi": "Sửa lỗi đang Auto thì không tắt được trong trận; Sửa chữ Giao chiến, Kết lượt bị mờ trên điện thoại khi đổi kiểu khung; Hợp với game 0.3.6d, phòng tập hình nộm rõ và sáng hơn",
- "en": "Fixed Auto that could not be turned off during a battle; Fixed blurry Fight and End turn buttons on phones with some frame styles; Ready for game 0.3.6d, with a clearer training room",
+ "ban": "1.2.9",
+ "vi": "Bảng Auto trên điện thoại không còn tràn ra ngoài màn; Lưới kinh mạch lớn hiện đủ, không mất góc; Nhãn phạm vi của chiêu không còn bị hàng nút che",
+ "en": "The Auto panel on phones no longer runs off the screen; Large meridian grids show in full; Skill range tags are no longer hidden behind the buttons",
  "goi": {
   "chan_dung.zip": [
-   3726550,
-   "64a62a74df7c98b9f0b7338e09c3770103bfc03c31100e0f606fe4fef13b1094"
+   3727024,
+   "0fbbf1a3e17081f5a3d3ac427ca7b7915d06fd668616dc55421374b42e20844f"
   ],
   "chan_dung-dien_thoai.zip": [
-   3723966,
-   "46448e49b9fefc043d5d4a2720e0d1e912741171e91215445b54ddd1a50018ce"
+   3724440,
+   "dca17cb1bf5482e4fee3f782d8822fd646096565e075d2ba007e09bda9949c0c"
   ]
  }
 }

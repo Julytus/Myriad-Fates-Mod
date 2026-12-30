@@ -18,8 +18,8 @@ Mod chỉ thay đổi hình ảnh và giao diện. Chỉ số, sức chiến đ�
 
 | Tệp | Dùng cho | Bản |
 |---|---|---|
-| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Máy tính, đủ năm phần | 1.2.8 |
-| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Điện thoại, đủ năm phần | 1.2.8 |
+| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Máy tính, đủ năm phần | 1.2.9 |
+| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Điện thoại, đủ năm phần | 1.2.9 |
 
 Link GitHub báo lỗi (HTTP 503...) thì dùng link dự phòng: [máy tính](https://julytus.github.io/Myriad-Fates-Mod/chan_dung.zip), [điện thoại](https://julytus.github.io/Myriad-Fates-Mod/chan_dung-dien_thoai.zip). Từ bản 1.1.9 mod tự chuyển sang link này khi cập nhật và khi tải hình.
 
@@ -288,6 +288,7 @@ Hình đã tải nằm riêng trong máy (152 MB trên máy tính, 112 MB trên 
 
 **Quỷ Cốc Dị Dung (bản gộp)**
 
+- **1.2.9:** bảng Auto trên điện thoại không còn tràn ra ngoài màn, nút Auto luôn nằm cạnh Kết lượt; lưới kinh mạch lớn (11 hay 13 cột) hiện đủ, không mất góc; nhãn phạm vi của chiêu (Đồng đội, Mọi địch...) không còn bị hàng nút che.
 - **1.2.8:** sửa lỗi đang Auto thì không tắt được trong trận; sửa chữ Giao chiến, Kết lượt bị mờ trên điện thoại khi dùng kiểu khung khác Mực vàng; hợp với game 0.3.6d, phòng tập hình nộm rõ và sáng hơn.
 - **1.2.7:** màn trận và màn trước trận mới phủ kín màn hình, chiêu thành ô tròn; Thiên Nhật Tế Ty đổi tên thành Mộ Khuynh Thành, thêm chân và váy xẻ tà; 142 hình trọn ít dùng chuyển sang mục Hình trọn bổ sung, mặc định tắt và tự xóa khỏi máy, hình đang dùng vẫn giữ; thẻ báo bản mới được vẽ lại, thấy từ lần cập nhật sau.
 - **1.2.6:** ô chiêu trong trận rộng hơn, máy tính thấy đủ 20 chiêu không phải cuộn, điện thoại thấy nhiều hơn; vẽ lại 68 trang phục nữ nét hơn, mỗi bộ có hoa văn riêng; thêm hình trọn Thiên Nhật Tế Ty biết nhấc tay, tỏa bụi vàng; đối thủ có thể mặc cùng kiểu áo với bạn.
