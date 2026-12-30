@@ -6,7 +6,7 @@ Mod hình ảnh cho *Vạn Kiếp Tu Tiên* (Myriad Fates), thử trên bản 0.
 
 - **Chân dung ghép** đổi hình của mọi người trong thế giới sang phong cách *Quỷ Cốc Bát Hoang*: mỗi người một khuôn mặt riêng, biết cử động.
 - **Tạo hình nhân vật** cho bạn tự chọn mặt, tóc, áo của nhân vật mình.
-- **Hình trọn** là kho hình vẽ nguyên người, chọn được trong màn Tạo hình: 23 hình có sẵn, thêm 142 hình khi bật mục Hình trọn bổ sung.
+- **Hình trọn** là kho hình vẽ nguyên người, chọn được trong màn Tạo hình: 24 hình có sẵn, thêm 142 hình khi bật mục Hình trọn bổ sung.
 - **Địa điểm** đổi bảng hiện ra khi vào thành trấn, tông môn, núi rừng, bí cảnh thành tranh có nhà cửa để bấm vào.
 - **Linh thú** vẽ lại 41 linh thú đã hóa hình người, biết cử động.
 
@@ -18,8 +18,8 @@ Mod chỉ thay đổi hình ảnh và giao diện. Chỉ số, sức chiến đ�
 
 | Tệp | Dùng cho | Bản |
 |---|---|---|
-| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Máy tính, đủ năm phần | 1.2.9 |
-| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Điện thoại, đủ năm phần | 1.2.9 |
+| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Máy tính, đủ năm phần | 1.2.10 |
+| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Điện thoại, đủ năm phần | 1.2.10 |
 
 Link GitHub báo lỗi (HTTP 503...) thì dùng link dự phòng: [máy tính](https://julytus.github.io/Myriad-Fates-Mod/chan_dung.zip), [điện thoại](https://julytus.github.io/Myriad-Fates-Mod/chan_dung-dien_thoai.zip). Từ bản 1.1.9 mod tự chuyển sang link này khi cập nhật và khi tải hình.
 
@@ -122,11 +122,11 @@ Mở ở **Nhân vật (phím K) → Tạo hình**. Chỉ đổi hình của nh�
 
 ![Chọn tóc](anh/chon_toc.jpg)
 
-### 165 hình vẽ trọn
+### 166 hình vẽ trọn
 
-Dùng nguyên một hình có sẵn thay vì ghép. Mặc định có 23 hình: 16 nữ, 7 nam.
+Dùng nguyên một hình có sẵn thay vì ghép. Mặc định có 24 hình: 16 nữ, 8 nam.
 
-Muốn đủ 165 hình (53 nữ, 58 nam, 31 người thú, 23 thú) thì bật **Hình trọn bổ sung** trong tùy chọn của mod rồi tải lại game. Tắt đi thì mod xóa phần này khỏi máy, hình bạn đang dùng vẫn giữ (từ bản 1.2.7).
+Muốn đủ 166 hình (53 nữ, 59 nam, 31 người thú, 23 thú) thì bật **Hình trọn bổ sung** trong tùy chọn của mod rồi tải lại game. Tắt đi thì mod xóa phần này khỏi máy, hình bạn đang dùng vẫn giữ (từ bản 1.2.7).
 
 ![Hình vẽ trọn](anh/hinh_tron.jpg)
 
@@ -288,6 +288,7 @@ Hình đã tải nằm riêng trong máy (152 MB trên máy tính, 112 MB trên 
 
 **Quỷ Cốc Dị Dung (bản gộp)**
 
+- **1.2.10:** thêm hình trọn Hàn Lập, biết thở nhẹ và chớp mắt; con rối tóc trắng mũ vàng (trước là Thiên Nhật Tế Ty, rồi Mộ Khuynh Thành) nay mang tên Thiên Nhật Khôi Lỗi; ba hình của mod Song Nguyệt hiện đúng tên Cơ Khuynh Thành thay vì Hình đã lưu.
 - **1.2.9:** bảng Auto trên điện thoại không còn tràn ra ngoài màn, nút Auto luôn nằm cạnh Kết lượt; lưới kinh mạch lớn (11 hay 13 cột) hiện đủ, không mất góc; nhãn phạm vi của chiêu (Đồng đội, Mọi địch...) không còn bị hàng nút che.
 - **1.2.8:** sửa lỗi đang Auto thì không tắt được trong trận; sửa chữ Giao chiến, Kết lượt bị mờ trên điện thoại khi dùng kiểu khung khác Mực vàng; hợp với game 0.3.6d, phòng tập hình nộm rõ và sáng hơn.
 - **1.2.7:** màn trận và màn trước trận mới phủ kín màn hình, chiêu thành ô tròn; Thiên Nhật Tế Ty đổi tên thành Mộ Khuynh Thành, thêm chân và váy xẻ tà; 142 hình trọn ít dùng chuyển sang mục Hình trọn bổ sung, mặc định tắt và tự xóa khỏi máy, hình đang dùng vẫn giữ; thẻ báo bản mới được vẽ lại, thấy từ lần cập nhật sau.

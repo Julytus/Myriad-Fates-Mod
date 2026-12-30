@@ -1,15 +1,15 @@
 {
- "ban": "1.2.9",
- "vi": "Bảng Auto trên điện thoại không còn tràn ra ngoài màn; Lưới kinh mạch lớn hiện đủ, không mất góc; Nhãn phạm vi của chiêu không còn bị hàng nút che",
- "en": "The Auto panel on phones no longer runs off the screen; Large meridian grids show in full; Skill range tags are no longer hidden behind the buttons",
+ "ban": "1.2.10",
+ "vi": "Hình trọn mới: Hàn Lập, biết thở nhẹ và chớp mắt; Con rối tóc trắng mũ vàng mang tên Thiên Nhật Khôi Lỗi; Ba hình Cơ Khuynh Thành của mod Song Nguyệt hiện đúng tên",
+ "en": "New full art: Han Li, with gentle breathing and blinking; The white-haired puppet is now named Sun Puppet; Song Nguyet's three Ji Qingcheng portraits show her name",
  "goi": {
   "chan_dung.zip": [
-   3727024,
-   "0fbbf1a3e17081f5a3d3ac427ca7b7915d06fd668616dc55421374b42e20844f"
+   3727276,
+   "85b504b399c442b49285a0674e31a62b03a472c43a25f1cd8680caa5a2ed2696"
   ],
   "chan_dung-dien_thoai.zip": [
-   3724440,
-   "dca17cb1bf5482e4fee3f782d8822fd646096565e075d2ba007e09bda9949c0c"
+   3724705,
+   "6295867ba9a87b1f081d959bf8d108cc57aead4a6e19ec3f59e3f08df74fe1e6"
   ]
  }
 }

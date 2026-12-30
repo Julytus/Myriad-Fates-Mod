@@ -6,7 +6,7 @@ A visual mod for *Myriad Fates* (Vạn Kiếp Tu Tiên), tested on version 0.3.6
 
 - **Layered Portraits** redraws everyone in the world in the style of *Tale of Immortal*: each person gets their own animated face.
 - **Character Appearance** lets you choose your own character's face, hair and outfit.
-- **Full Art** is a pack of finished characters to pick from in the Appearance screen: 23 by default, plus 142 more when you turn on Extra full art.
+- **Full Art** is a pack of finished characters to pick from in the Appearance screen: 24 by default, plus 142 more when you turn on Extra full art.
 - **Places** turns the panel for towns, sects, wild places and secret realms into a painted view with buildings to click.
 - **Spirit Beasts** redraws 41 spirit beasts that have taken human form, with animation.
 
@@ -18,8 +18,8 @@ The mod changes only the art and the interface. Stats, combat strength, cultivat
 
 | File | For | Version |
 |---|---|---|
-| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Desktop, all five parts | 1.2.9 |
-| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Phone, all five parts | 1.2.9 |
+| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Desktop, all five parts | 1.2.10 |
+| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Phone, all five parts | 1.2.10 |
 
 If the GitHub links fail (HTTP 503 and the like), use the backup links: [desktop](https://julytus.github.io/Myriad-Fates-Mod/chan_dung.zip), [phone](https://julytus.github.io/Myriad-Fates-Mod/chan_dung-dien_thoai.zip). From version 1.1.9 the mod switches to them by itself for updates and for its art files.
 
@@ -124,11 +124,11 @@ Open it from **Character (K) → Appearance**. It changes only the character you
 
 ![Choosing a hairstyle](anh/chon_toc.jpg)
 
-### 165 full-art characters
+### 166 full-art characters
 
-Use a finished character instead of building one. You get 23 by default: 16 female and 7 male.
+Use a finished character instead of building one. You get 24 by default: 16 female and 8 male.
 
-For all 165 (53 female, 58 male, 31 beastfolk and 23 beasts), turn on **Extra full art** in the mod's options and reload the game. Turning it off deletes those pictures from your device, but the one you are using stays (from 1.2.7).
+For all 166 (53 female, 59 male, 31 beastfolk and 23 beasts), turn on **Extra full art** in the mod's options and reload the game. Turning it off deletes those pictures from your device, but the one you are using stays (from 1.2.7).
 
 ![Full art](anh/hinh_tron.jpg)
 
@@ -290,6 +290,7 @@ The downloaded pictures are stored separately (152 MB on desktop, 112 MB on phon
 
 **Guigu Visuals (merged mod)**
 
+- **1.2.10:** new full art: Han Li, with gentle breathing and blinking; the white-haired puppet with the golden crown (first Priestess of the Sun, then Mu Qingcheng) is now named Sun Puppet; the three portraits from the Song Nguyet mod show the name Ji Qingcheng instead of Saved art.
 - **1.2.9:** the Auto panel on phones no longer runs off the screen, and the Auto button always sits next to End turn; large meridian grids (11 or 13 columns) show in full; skill range tags (Allies, All enemies...) are no longer hidden behind the buttons.
 - **1.2.8:** fixed Auto that could not be turned off during a battle; fixed blurry Fight and End turn buttons on phones with frame styles other than Ink and gold; ready for game 0.3.6d, with a clearer training room.
 - **1.2.7:** new full-screen battle and pre-battle views with round skill icons; Priestess of the Sun is now called Mu Qingcheng and gains legs and a slit skirt; 142 rarely used full-art characters moved to the Extra full art option, which is off by default and removes them from your device, though the one you are using stays; redesigned update card, visible from the next update on.
