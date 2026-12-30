@@ -1,15 +1,15 @@
 {
- "ban": "1.2.6",
- "vi": "Ô chiêu trong trận rộng hơn, thấy đủ 20 chiêu không phải cuộn (máy tính); vẽ lại 68 trang phục nữ nét hơn, có hoa văn riêng cho từng bộ; thêm hình trọn Thiên Nhật Tế Ty biết nhấc tay, tỏa bụi vàng; đối thủ có thể mặc cùng kiểu áo với bạn",
- "en": "Roomier skill panel in battle, up to 20 skills without scrolling on desktop; 68 women's outfits redrawn with cleaner lines and their own motifs; new full-art character, Priestess of the Sun, who lifts her hand and sheds golden dust; opponents may now wear the same outfit as you",
+ "ban": "1.2.7",
+ "vi": "Màn trận mới phủ kín màn hình, chiêu thành ô tròn; Thiên Nhật Tế Ty đổi tên Mộ Khuynh Thành, thêm chân và váy xẻ tà; 142 hình trọn ít dùng đã ẩn, bật lại ở mục Hình trọn bổ sung trong tùy chọn",
+ "en": "New full-screen battle view with round skill icons; Mu Qingcheng (was Priestess of the Sun) gains legs and a slit skirt; 142 rarely used full arts hidden, turn on Extra full art to restore",
  "goi": {
   "chan_dung.zip": [
-   3569640,
-   "f4dcb5aeff20b3d6ffbdc56f533d14d5657f33523cf5bc5d332e5824d7c9c9e7"
+   3726091,
+   "b24d95b98982b9725d1035ff8a5f8d4de2376e022b52e242c5df424c368eb603"
   ],
   "chan_dung-dien_thoai.zip": [
-   3567027,
-   "5613545757502213a8705cc812e4117737199c72b81494c2d069215762ca8894"
+   3723507,
+   "c04d6004951d47d7701bdc807e9845742dfb6636d8e61047915559a05c18ad83"
   ]
  }
 }

@@ -6,7 +6,7 @@ A visual mod for *Myriad Fates* (Vạn Kiếp Tu Tiên), tested on version 0.3.6
 
 - **Layered Portraits** redraws everyone in the world in the style of *Tale of Immortal*: each person gets their own animated face.
 - **Character Appearance** lets you choose your own character's face, hair and outfit.
-- **Full Art** is a pack of 165 finished characters to pick from in the Appearance screen.
+- **Full Art** is a pack of finished characters to pick from in the Appearance screen: 23 by default, plus 142 more when you turn on Extra full art.
 - **Places** turns the panel for towns, sects, wild places and secret realms into a painted view with buildings to click.
 - **Spirit Beasts** redraws 41 spirit beasts that have taken human form, with animation.
 
@@ -18,8 +18,8 @@ The mod changes only the art and the interface. Stats, combat strength, cultivat
 
 | File | For | Version |
 |---|---|---|
-| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Desktop, all five parts | 1.2.6 |
-| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Phone, all five parts | 1.2.6 |
+| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Desktop, all five parts | 1.2.7 |
+| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Phone, all five parts | 1.2.7 |
 
 If the GitHub links fail (HTTP 503 and the like), use the backup links: [desktop](https://julytus.github.io/Myriad-Fates-Mod/chan_dung.zip), [phone](https://julytus.github.io/Myriad-Fates-Mod/chan_dung-dien_thoai.zip). From version 1.1.9 the mod switches to them by itself for updates and for its art files.
 
@@ -28,9 +28,10 @@ The install file is only about 3 MB. On first use the mod downloads its art and 
 | Downloaded art | Desktop | Phone | Can be turned off |
 |---|---|---|---|
 | Faces, hair and outfits | 131.8 MB | 94.4 MB | No |
-| Full art | 33.7 MB | 19.8 MB | Yes |
+| Full art | 8.7 MB | 5.4 MB | Yes |
 | Spirit beasts | 11.9 MB | 11.9 MB | Yes |
-| **Total** | **177 MB** | **126 MB** | |
+| **Total** | **152 MB** | **112 MB** | |
+| Extra full art | 25.3 MB more | 14.7 MB more | Off by default |
 
 **Already using the older mods?** See [Moving from the four older mods](#moving-from-the-four-older-mods).
 
@@ -125,7 +126,9 @@ Open it from **Character (K) → Appearance**. It changes only the character you
 
 ### 165 full-art characters
 
-Use a finished character instead of building one: 53 female, 58 male, 31 beastfolk and 23 beasts.
+Use a finished character instead of building one. You get 23 by default: 16 female and 7 male.
+
+For all 165 (53 female, 58 male, 31 beastfolk and 23 beasts), turn on **Extra full art** in the mod's options and reload the game. Turning it off deletes those pictures from your device, but the one you are using stays (from 1.2.7).
 
 ![Full art](anh/hinh_tron.jpg)
 
@@ -261,7 +264,7 @@ iPhones need iOS 16.4 or later. Do not use a private browsing window, because Sa
 
 If the connection drops, press **Try again** on the download bar and the mod fetches only what is missing.
 
-To turn off Full Art, Spirit Beasts, Places, right-click to go back, the Guigu-style panels, the talent frames, the portrait on the map, automatic updates or the update reminder, open the mod's options in the Mods screen.
+To turn off Full Art, Extra full art, Spirit Beasts, Places, right-click to go back, the Guigu-style panels, the talent frames, the portrait on the map, automatic updates or the update reminder, open the mod's options in the Mods screen.
 
 This mod works alongside mods that recolor the interface, such as Thiên Hạ Họa Cảnh: its own screens keep their look, and the game's original panels follow the other mod.
 
@@ -269,7 +272,7 @@ This mod works alongside mods that recolor the interface, such as Thiên Hạ H�
 
 All art goes back to the game's original, and your saves still work.
 
-The downloaded pictures are stored separately (177 MB on desktop, 126 MB on phones), so clean up first (from 1.1.16):
+The downloaded pictures are stored separately (152 MB on desktop, 112 MB on phones, not counting Extra full art), so clean up first (from 1.1.16):
 
 1. In the mod's options, turn on **Delete pictures**, then reload the game.
 2. When the game says the pictures have been deleted, remove the mod on the Mods screen.
@@ -287,6 +290,7 @@ The downloaded pictures are stored separately (177 MB on desktop, 126 MB on phon
 
 **Guigu Visuals (merged mod)**
 
+- **1.2.7:** new full-screen battle and pre-battle views with round skill icons; Priestess of the Sun is now called Mu Qingcheng and gains legs and a slit skirt; 142 rarely used full-art characters moved to the Extra full art option, which is off by default and removes them from your device, though the one you are using stays; redesigned update card, visible from the next update on.
 - **1.2.6:** roomier skill panel in battle: up to 20 skills without scrolling on desktop, more in view on phones; 68 women's outfits redrawn with cleaner lines and their own motifs; new full-art character, Priestess of the Sun, who lifts her hand and sheds golden dust; opponents may now wear the same outfit as you.
 - **1.2.5:** bigger spirit beast picker, and aptitude tags no longer cover its details panel; fixed the Jade Rabbit's closed eyes and the Blue-Scaled Snake's legs.
 - **1.2.2:** fixed battles on phones and narrow windows, where figures were small and cut off at the legs. New human-form art for 17 spirit beasts.

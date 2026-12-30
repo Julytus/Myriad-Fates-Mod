@@ -6,7 +6,7 @@ Mod hình ảnh cho *Vạn Kiếp Tu Tiên* (Myriad Fates), thử trên bản 0.
 
 - **Chân dung ghép** đổi hình của mọi người trong thế giới sang phong cách *Quỷ Cốc Bát Hoang*: mỗi người một khuôn mặt riêng, biết cử động.
 - **Tạo hình nhân vật** cho bạn tự chọn mặt, tóc, áo của nhân vật mình.
-- **Hình trọn** là kho 165 hình vẽ nguyên người, chọn được trong màn Tạo hình.
+- **Hình trọn** là kho hình vẽ nguyên người, chọn được trong màn Tạo hình: 23 hình có sẵn, thêm 142 hình khi bật mục Hình trọn bổ sung.
 - **Địa điểm** đổi bảng hiện ra khi vào thành trấn, tông môn, núi rừng, bí cảnh thành tranh có nhà cửa để bấm vào.
 - **Linh thú** vẽ lại 41 linh thú đã hóa hình người, biết cử động.
 
@@ -18,8 +18,8 @@ Mod chỉ thay đổi hình ảnh và giao diện. Chỉ số, sức chiến đ�
 
 | Tệp | Dùng cho | Bản |
 |---|---|---|
-| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Máy tính, đủ năm phần | 1.2.6 |
-| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Điện thoại, đủ năm phần | 1.2.6 |
+| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Máy tính, đủ năm phần | 1.2.7 |
+| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Điện thoại, đủ năm phần | 1.2.7 |
 
 Link GitHub báo lỗi (HTTP 503...) thì dùng link dự phòng: [máy tính](https://julytus.github.io/Myriad-Fates-Mod/chan_dung.zip), [điện thoại](https://julytus.github.io/Myriad-Fates-Mod/chan_dung-dien_thoai.zip). Từ bản 1.1.9 mod tự chuyển sang link này khi cập nhật và khi tải hình.
 
@@ -28,9 +28,10 @@ Tệp cài chỉ khoảng 3 MB. Lần đầu bật, mod tải thêm hình rồi 
 | Hình tải thêm | Máy tính | Điện thoại | Tắt được |
 |---|---|---|---|
 | Khuôn mặt, tóc, áo | 131,8 MB | 94,4 MB | Không |
-| Hình trọn | 33,7 MB | 19,8 MB | Có |
+| Hình trọn | 8,7 MB | 5,4 MB | Có |
 | Linh thú | 11,9 MB | 11,9 MB | Có |
-| **Tổng** | **177 MB** | **126 MB** | |
+| **Tổng** | **152 MB** | **112 MB** | |
+| Hình trọn bổ sung | thêm 25,3 MB | thêm 14,7 MB | Mặc định tắt |
 
 **Đang dùng các mod cũ?** Xem mục [Chuyển từ bốn mod cũ](#chuyển-từ-bốn-mod-cũ).
 
@@ -123,7 +124,9 @@ Mở ở **Nhân vật (phím K) → Tạo hình**. Chỉ đổi hình của nh�
 
 ### 165 hình vẽ trọn
 
-Dùng nguyên một hình có sẵn thay vì ghép: 53 nữ, 58 nam, 31 người thú, 23 thú.
+Dùng nguyên một hình có sẵn thay vì ghép. Mặc định có 23 hình: 16 nữ, 7 nam.
+
+Muốn đủ 165 hình (53 nữ, 58 nam, 31 người thú, 23 thú) thì bật **Hình trọn bổ sung** trong tùy chọn của mod rồi tải lại game. Tắt đi thì mod xóa phần này khỏi máy, hình bạn đang dùng vẫn giữ (từ bản 1.2.7).
 
 ![Hình vẽ trọn](anh/hinh_tron.jpg)
 
@@ -259,7 +262,7 @@ Trên iPhone cần iOS 16.4 trở lên và đừng mở game trong cửa sổ �
 
 Nếu mạng rớt giữa chừng, bấm **Thử lại** trên thanh báo, mod tải tiếp phần còn thiếu.
 
-Muốn tắt riêng Hình trọn, Linh thú, Địa điểm, chuột phải để lùi, khung bảng Quỷ Cốc, khung phẩm chất, khuôn mặt trên bản đồ, tự cập nhật hoặc nhắc cập nhật thì vào tùy chọn của mod trong màn Mods.
+Muốn tắt riêng Hình trọn, Hình trọn bổ sung, Linh thú, Địa điểm, chuột phải để lùi, khung bảng Quỷ Cốc, khung phẩm chất, khuôn mặt trên bản đồ, tự cập nhật hoặc nhắc cập nhật thì vào tùy chọn của mod trong màn Mods.
 
 Dùng chung được với mod đổi màu giao diện như Thiên Hạ Họa Cảnh: các màn riêng của mod này giữ kiểu của mình, bảng gốc của game thì theo mod kia.
 
@@ -267,7 +270,7 @@ Dùng chung được với mod đổi màu giao diện như Thiên Hạ Họa C�
 
 Gỡ mod thì mọi hình trở về tranh gốc của game, save vẫn chơi được.
 
-Hình đã tải nằm riêng trong máy (177 MB trên máy tính, 126 MB trên điện thoại), nên dọn trước khi gỡ (từ bản 1.1.16):
+Hình đã tải nằm riêng trong máy (152 MB trên máy tính, 112 MB trên điện thoại, chưa kể Hình trọn bổ sung), nên dọn trước khi gỡ (từ bản 1.1.16):
 
 1. Trong tùy chọn của mod, bật **Xóa kho hình** rồi tải lại game.
 2. Khi game báo đã xóa kho hình, gỡ mod trong màn Mods.
@@ -285,6 +288,7 @@ Hình đã tải nằm riêng trong máy (177 MB trên máy tính, 126 MB trên 
 
 **Quỷ Cốc Dị Dung (bản gộp)**
 
+- **1.2.7:** màn trận và màn trước trận mới phủ kín màn hình, chiêu thành ô tròn; Thiên Nhật Tế Ty đổi tên thành Mộ Khuynh Thành, thêm chân và váy xẻ tà; 142 hình trọn ít dùng chuyển sang mục Hình trọn bổ sung, mặc định tắt và tự xóa khỏi máy, hình đang dùng vẫn giữ; thẻ báo bản mới được vẽ lại, thấy từ lần cập nhật sau.
 - **1.2.6:** ô chiêu trong trận rộng hơn, máy tính thấy đủ 20 chiêu không phải cuộn, điện thoại thấy nhiều hơn; vẽ lại 68 trang phục nữ nét hơn, mỗi bộ có hoa văn riêng; thêm hình trọn Thiên Nhật Tế Ty biết nhấc tay, tỏa bụi vàng; đối thủ có thể mặc cùng kiểu áo với bạn.
 - **1.2.5:** phóng to bảng chọn linh thú (Khế vị, Thay), nhãn tư chất không còn đè lên khung chi tiết; sửa mí mắt Ngọc Thỏ và chân Thanh Lân Xà.
 - **1.2.2:** sửa màn trận trên điện thoại và cửa sổ hẹp, người to rõ và không còn cụt chân; thêm hình người cho 17 linh thú: Tam Mệnh, Cửu Mệnh, Mặc Ngọc, Huyền Dực Bức, Xích Diễm Cẩu, Thanh Giác Ngưu, Bạch Trạch, Đan Đỉnh Hạc, Ngân Nguyệt Lang, Thanh Lân Giao, Tử Điện Hầu, Nguyệt Ảnh Lang, Cửu Cao Tiên Hạc, Thực Thiết Thú, Thôn Kim Thử Tôn, Thanh Ngưu, Tam Bảo Điêu.
