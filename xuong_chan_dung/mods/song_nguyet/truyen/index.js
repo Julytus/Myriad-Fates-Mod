@@ -24,6 +24,7 @@
 //   neu: [sự kiện, nút]: bước chỉ hiện khi ở sự kiện ấy đã chọn đúng nút đó; đặt ở cả sự kiện thì không thỏa là bỏ qua, sự kiện sau nối thẳng vào cái đứng trước nó
 //   lua: 'kt' hoặc 'td' ở nút: chọn nút này là đã lừa người ấy; các chương sau tính lại từ xong, không ghi cờ riêng
 //   an: 1: chỉ nghe tiếng người ấy, không thấy người; đặt ở cả sự kiện, hoặc ở từng bước (cả bước ta và hoi)
+//   an_dong: 1 ở sự kiện: như an, nhưng chỉ trong những ngày Tuyết Dao đóng cửa (từ 2.2 tới DC2)
 //   vang: 1: người ấy không đứng trong khung và không nói gì · dong: chữ thay cho "... có chuyện" ở cột Trước mắt · lap: 1: cảnh nhỏ xem lại được, không ghi vào xong
 //   ngau: cảnh ghé thăm bất ngờ (tham_hoi.js), ghi vào ngau của kiếp chứ không vào xong; bi_thuong, da_cho, {ke_thu}, {doi_lai} chỉ dùng ở đó
 // Không viết lời kể trong khung đối thoại (người dùng chốt 24/12/2026): hai người đứng yên khi nói; việc gì cần thấy thì vẽ vào thẻ tranh. Lời kể chỉ nằm trong thẻ tranh, theo cách dẫn truyện của DLC Ngũ Đóa Kim Hoa.

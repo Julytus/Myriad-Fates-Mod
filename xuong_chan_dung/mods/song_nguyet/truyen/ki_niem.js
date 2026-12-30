@@ -153,6 +153,13 @@ export default {
       ] },
     ],
   },
+  DT: { // tông của truyện bị diệt, mọi người dời đi (ma/doi_tong.js): lần gặp lại đầu tiên, lời Julytus chốt 30/12/2026. Không có sau: keTiep tự gọi khi còn cờ doi, xem xong thì gỡ cờ. an_dong: đang những ngày cô đóng cửa thì chỉ nghe tiếng
+    ten: 'Nơi ở mới', ai: 'td', an_dong: 1,
+    buoc: [
+      { tranh: 'td4', ke: 'Tông cũ đã thành tro. Bạn tìm mấy ngày mới thấy họ ở đây.', nut: 'Lại gần' },
+      { noi: ['td', 'Còn sống là được. Chỗ ở thì đâu cũng vậy.'] },
+    ],
+  },
   BU: { // đưa bù quà cho kiếp đã qua các cảnh có quà từ trước 0.4.1 (Julytus chốt 27/12/2026). Không có sau: keTiep tự gọi khi còn thiếu (thieuQua)
     ten: 'Túi quà quên đưa', ai: 'kt',
     buoc: [

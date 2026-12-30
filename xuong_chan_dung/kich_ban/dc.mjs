@@ -40,7 +40,7 @@ export default async ({ chay, chup, sleep, gui }) => {
     la('DC2', await toi('Cửa tự mở', 182, 0, 'ra'), 'tranh:Sáng sớm, cửa phòng mở. Cô đứng ở bậc cửa, gầy đi nhiều.|td:Ta ra rồi.|ta:Sáu tháng. Tỷ có biết ta đợi bao lâu không?|td:Biết. Ngày nào ta cũng nghe tiếng bước chân ngươi.|tranh:Gió hất mái tóc cô sang bên. Trên cổ cô, một miếng ngọc sáng lên, rồi mờ đi.|' + NGOC);
     kiem('DC2 ghi vào kiếp', (await xong()).DC2 === 0, await xong()); await sleep(900); d = await dong(); kiem('cô ra rồi: không còn dòng Thăm, không diễn lại', !d.some((x) => DONG.test(x) || x.includes('Thăm Mộ')), d);
   } else {
-    kiem('xong cảnh: không còn bị đuổi, không diễn lại', !d.some((x) => DONG.test(x) || x.includes('Thăm Mộ')), d);
+    kiem('xong cảnh: không diễn lại, dòng Thăm ghi là cô đang ngủ', !d.some((x) => DONG.test(x)) && d.some((x) => x.includes('Cô đang ngủ')), d);
     la('tới thăm: cô đang ngủ', await mo('ngu', 0, a?.('ngu')), 'tranh:Cửa không còn khóa nữa. Bên trong, cô đang ngủ rất say.'); kiem('cảnh nhỏ không ghi vào kiếp', (await xong()).ngu === undefined);
   }
   const HAI = (n) => 'tranh:Sân luyện kiếm, sáng sớm. Cô tra kiếm vào vỏ, đi về phía bạn, rồi dừng lại.|ta:(Hai bước. Trước giờ tỷ ấy luôn đứng cách ba bước.)|' + (i ? 'td:Sáu tháng đó, sao ngươi không hỏi ta câu nào?|ta:Tỷ bảo đợi thì ta đợi.|td:…Ngốc. Có lúc ta đã mong ngươi gõ cửa thêm một lần.' : 'td:Viên đan đó đắt lắm, đúng không?|ta:Tỷ khỏe là được.|td:Lần sau ta bảo đừng vào thì đừng vào.|ta:Lần sau ta vẫn vào.') + '|td:Nhìn gì? Có gì muốn nói thì nói đi.|' + (n ? 'td:Không có gì thì luyện kiếm đi.' : 'td:…Ngươi đếm sai rồi.|ta:Vậy để ta đếm lại. Một, hai…|td:Không được đếm.') + '|tranh:Cô quay đi luyện kiếm tiếp. Suốt buổi sáng, khoảng cách ấy vẫn là hai bước.';

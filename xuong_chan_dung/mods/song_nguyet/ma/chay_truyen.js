@@ -5,6 +5,7 @@ import { dich, duLieu, goi, kiep, mod, nguoi, tenTong, tongTruyen } from './chun
 import { ac, im, keu, moKhoa, napTieng } from './giong.js';
 import { datCanh, dien, dungHop, hop } from './hop.js';
 import { noiHen, noiLich } from './noi_hen.js';
+import { coDongCua } from './tien_trinh.js';
 
 /** Trong mỗi cảnh, mỗi nhân vật chỉ lên tiếng ở câu có giọng đầu tiên của mình, các câu sau chỉ hiện chữ (Julytus chốt 25/12/2026). false: câu nào có tệp cũng đọc. */
 const CHI_MO_DAU = true;
@@ -12,7 +13,8 @@ const CHI_MO_DAU = true;
 export async function moTruyen(sk) {
   const T = TRUYEN[sk], ai = T?.ai; if (hop || !nguoi(ai)) return;
   const phang = (ds) => ds.flatMap((b) => [b, ...(b.hoi ?? []).flatMap((n) => phang(n.roi))]), het = phang(T.buoc), TIEP = [[dich('Tiếp'), 'tiep']], hanhDong = (c) => c.startsWith('('), vaiCua = (ds) => ds.find((b) => b.noi)?.noi[0], hop1 = (b) => (!b.neu || duLieu().xong?.[b.neu[0]] === b.neu[1]) && (!b.duoi || kiep().nhanVat.canhGioi < b.duoi) && (!b.tu || kiep().nhanVat.canhGioi >= b.tu) && (!b.da_hen || !!duLieu().hen) && (!b.bi_thuong || kiep().nhanVat.thuongThe > 0) && (!b.da_cho || (duLieu().ngau?.dan?.[0] === b.da_cho && kiep().nam - duLieu().ngau.dan[1] <= 1));
-  datCanh(sk); const h = dungHop(ai, dich(NGUOI[ai].ten), dich(NGUOI[ai].chuc), tenTong(kiep(), ai === 'kt' ? nguoi(ai).que : tongTruyen())); h.goc.dataset.ai = ai; h.goc.dataset.canh = sk; for (const k of ['vang', 'an']) if (T[k]) h.goc.classList.add(k); if (T.buoc[0].noi) h.doiVai(T.buoc[0].noi[0]);
+  const anMat = !!T.an || (!!T.an_dong && coDongCua());
+  datCanh(sk); const h = dungHop(ai, dich(NGUOI[ai].ten), dich(NGUOI[ai].chuc), tenTong(kiep(), ai === 'kt' ? nguoi(ai).que : tongTruyen())); h.goc.dataset.ai = ai; h.goc.dataset.canh = sk; for (const k of ['vang', 'an']) if (k === 'an' ? anMat : T[k]) h.goc.classList.add(k); if (T.buoc[0].noi) h.doiVai(T.buoc[0].noi[0]);
   h.giuCho(het.flatMap((b) => [b.ta, b.noi?.[1], ...(b.tranh ? [] : b.hoi ?? []).map((n) => n.chu)]).filter(Boolean).map(dien), [TIEP, ...het.filter((b) => b.hoi && !b.tranh).map((b) => b.hoi.map((n) => [dien(n.chu)]))]);
   if (mod.options.tieng !== false) { moKhoa(); const co = het.filter((b) => b.noi?.[2] && hop1(b)); if (ac) for (const b of CHI_MO_DAU ? co.filter((b, i) => co.findIndex((c) => c.noi[0] === b.noi[0]) === i) : co) napTieng(b.noi[2]).catch(() => {}); }
   const daKeu = new Set();
@@ -20,7 +22,7 @@ export async function moTruyen(sk) {
     const buoc = tatCa.filter(hop1);
     for (const [k, b] of buoc.entries()) {
       if (h.xong()) return;
-      if (!b.tranh) h.goc.classList.toggle('an', !!(T.an || b.an));
+      if (!b.tranh) h.goc.classList.toggle('an', !!(anMat || b.an));
       if (b.tranh) {
         let ds = b.hoi ?? [{ chu: b.nut, roi: [] }];
         for (;;) { // nút lai: nghe xong thì quay về thẻ, nút ấy không còn

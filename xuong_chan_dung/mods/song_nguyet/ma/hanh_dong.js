@@ -2,6 +2,7 @@
 import { NGUOI } from '../truyen/nhan_vat.js';
 import { TRUYEN } from '../truyen/index.js';
 import { dich, duLieu, giuThongBao, thieuQua, tongCon, tongTruyen, tt } from './chung.js';
+import { tachNguoi } from './tach.js';
 import { boVaoTui, chonCongPhap, traoQua } from './tang.js';
 
 /** Tông khác cùng phe, còn đứng, gần tông slot, không phải tông người chơi đang theo. Không còn tông cùng phe thì lấy tông phe khác: thiếu Khuynh Thành là truyện kẹt. */
@@ -19,14 +20,14 @@ function taoNguoi(ctx, h, F, ai, slot) {
   else n.namSinh = ctx.run.nam - Math.max(tuoi ?? 18, som()); // game cho người của mod tuổi khá cao
   if (tuVi && realm === tuVi[0]) n.tieuCanhGioi = tuVi[1];
   if (tuoi) n.menhDo = []; // người của cốt truyện: mệnh đồ rỗng thì game coi như nhân vật cố định, không tử nạn dọc đường, không tự đi xa
-  if (!F.placeInFaction(ctx, id, slot, bac)) throw new Error(`không xếp được ${ten} vào tông`);
+  tachNguoi(ctx, id, slot); // ở trong tông nhưng không giữ ghế nào của game; bac chỉ dùng để tính tu vi tối thiểu ở trên
   return id;
 }
 export function hanhGap(ctx, a, h) {
   const slot = ctx.run.flags.mon_phai;
   if (h.data()?.truyen && typeof slot === 'string') { // chưa gặp Tuyết Dao mà đã sang tông khác: hai người ấy là người của tông mới. Gặp rồi thì họ ở yên tông cũ
     const F = tt.src['core/world/faction'], d = JSON.parse(JSON.stringify(h.data())), doi = d.xong?.['1.1'] === undefined; if (!doi && ctx.run.npc[d.mo]) return giuThongBao(ctx, a); const toi = doi ? slot : tongTruyen(ctx.run);
-    for (const ai of ['td', 'mo']) { const n = ctx.run.npc[d[ai]]; if (!n || (doi && !n.song)) d[ai] = taoNguoi(ctx, h, F, ai, toi); else if (doi && n.que !== toi) { F.placeInFaction(ctx, d[ai], toi, NGUOI[ai].bac); n.que = n.home = n.noiGap = toi; } }
+    for (const ai of ['td', 'mo']) { const n = ctx.run.npc[d[ai]]; if (!n || (doi && !n.song)) d[ai] = taoNguoi(ctx, h, F, ai, toi); else if (doi && n.que !== toi) { tachNguoi(ctx, d[ai], toi); n.noiGap = toi; } }
     d.tong = toi; h.setData(d); return giuThongBao(ctx, a);
   }
   if (h.data()?.suong || h.data()?.dao || h.data()?.truyen || typeof slot !== 'string') return giuThongBao(ctx, a);
@@ -38,6 +39,7 @@ export function hanhGap(ctx, a, h) {
 export function hanhXong(ctx, a, h) {
   const d = JSON.parse(JSON.stringify(h.data() ?? {}));
   if (d.truyen && TRUYEN[a.sk]) { (d.xong ??= {})[a.sk] = a.chon; (d.luc ??= {})[a.sk] ??= ctx.run.nam; if (a.sk === '1.1' && ctx.run.nhanVat.canhGioi < 2) d.hen = 1; /* cô đã hẹn chờ Trúc Cơ, LL1 nhắc lại */ if (a.noi) d[a.sk === 'LL1' ? 'noi' : 'thanh'] = a.noi;
+    if (a.sk === 'DT') delete d.doi;
     const tong = tongTruyen(ctx.run); if ((a.sk === '2.1' || a.sk === '2.2') && !ctx.run.npc[d.kt]) { const F = tt.src['core/world/faction'], que = tongKhac(ctx, F, tong, h); if (que) d.kt = taoNguoi(ctx, h, F, 'kt', que); } // người của tông bên, gặp ở 2.2
     const kt = a.sk === '2.2' && ctx.run.npc[d.kt]; if (kt) kt.trip = chuyenKhach({ ...ctx.run, modData: { song_nguyet: d } }); // sang ở biệt viện của tông Tuyết Dao, vẫn là người của tông bên
     if (a.sk === 'CT') { // chia tay: bà về lại tông của mình, để lại một cuốn công pháp. Tặng ngay khi ghi nút, đóng khung giữa chừng cũng không mất
@@ -80,11 +82,11 @@ function chinh(r, k, n) {
 export const canCuu = (r) => { const d = r?.modData?.song_nguyet; return d?.truyen ? ['td', 'mo', 'kt'].filter((k) => { const n = r.npc[d[k]]; return n && !n.biGiet && (!n.song || lech(r, k, n) || (k === 'kt' && laKhach(r) && n.trip?.to !== tongTruyen(r))); }) : []; };
 export function hanhCuu(ctx, a, h) {
   if (!tongCon(ctx)) return giuThongBao(ctx, a);
-  const F = tt.src['core/world/faction'], d = h.data();
+  const d = h.data();
   for (const ai of canCuu(ctx.run)) {
     const id = d[ai], n = ctx.run.npc[id], nam = n.namMat; chinh(ctx.run, ai, n); if (n.song) { if (ai === 'kt' && laKhach(ctx.run)) n.trip = chuyenKhach(ctx.run); continue; } n.song = true; delete n.namMat; delete n.deathCause; delete n.killedBy; if (n.annals) n.annals = n.annals.filter((x) => x.kind !== 'chet');
     if (Array.isArray(ctx.run.sectNews)) ctx.run.sectNews = ctx.run.sectNews.filter((x) => x.who !== id || x.year !== Math.floor(nam)); // tin báo tử không còn đúng
-    const { noiGap } = n; F.placeInFaction(ctx, id, n.que, NGUOI[ai].bac); n.noiGap = noiGap ?? n.que; if (ai === 'kt' && laKhach(ctx.run)) n.trip = chuyenKhach(ctx.run);
+    tachNguoi(ctx, id, n.que); if (ai === 'kt' && laKhach(ctx.run)) n.trip = chuyenKhach(ctx.run);
   }
   return giuThongBao(ctx, a);
 }

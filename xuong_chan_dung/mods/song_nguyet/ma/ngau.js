@@ -3,7 +3,7 @@
 import { TRUYEN } from '../truyen/index.js';
 import { duLieu, giuThongBao, kiep, nguoi, tongCon, tt } from './chung.js';
 import { traoQua } from './tang.js';
-import { dangCho, diemThan } from './tien_trinh.js';
+import { choTimLai, dangCho, diemThan } from './tien_trinh.js';
 
 const THANG = 1 / 12, NGAY = 1 / 365;
 const TI_LE = { nhe: 0.2, nang: 0.5, thu: 0.5, ghen: 0.4 }, NGHI = { hoi: 5, ghen: 5, chung: 5, ve: 1, truyen: 10 * NGAY }; // tỉ lệ mỗi lần xét; số năm phải cách nhau. chung: giữa hai lần ghé bất kỳ, của bất kỳ ai (Julytus 30/12/2026: đi xa hay bế quan lâu xong thì cứ mỗi thành lại gặp một lần, vì trước đây chỉ cách một tháng); ve: chuyến đòi nợ đã hẹn; truyen: cách cảnh của cốt truyện vừa xem
@@ -60,7 +60,7 @@ export function hanhNgauXong(ctx, a, h) {
 /** Cảnh ghé thăm mở được ngay lúc này, nơi này. Không chen vào khi có chuyện của cốt truyện đang chờ tại đây hoặc vừa xem xong. */
 export function canhNgau(r = kiep()) {
   const d = duLieu(r), n = d?.ngau; if (!r?.oNoi || (!n?.cho && !n?.ve) || tat()) return undefined;
-  if (!NOI.includes(tt.game.env.world.info(r.oNoi)?.diaDanh?.loai) || !tongCon(tt.game.readCtx()) || dangCho().length) return undefined;
+  if (!NOI.includes(tt.game.env.world.info(r.oNoi)?.diaDanh?.loai) || !tongCon(tt.game.readCtx()) || dangCho().length || choTimLai()) return undefined;
   const cuoi = Math.max(-1e9, ...Object.values(d.luc ?? {})); if (r.nam - cuoi < NGHI.truyen) return undefined;
   return [n.ve, n.cho].find((x) => x && r.nam - (n.luc.chung ?? -1e9) >= (x === n.ve ? NGHI.ve : NGHI.chung) - 1e-6 && TRUYEN[x.canh] && r.nam >= x.tu - 1e-6 && !(r.nam > x.han) && aiDi(r, d, TRUYEN[x.canh].ngau === 'ghen').includes(TRUYEN[x.canh].ai) && (TRUYEN[x.canh].ngau !== 'hoi' || r.nhanVat.thuongThe > 0))?.canh;
 }

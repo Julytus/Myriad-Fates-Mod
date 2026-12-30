@@ -16,8 +16,10 @@ export function viecXa() {
   }
   return ra;
 }
+/** Tông vừa bị diệt, mọi người đã dời đi mà người chơi chưa tìm tới: gặp lại Tuyết Dao trước, mọi cảnh khác đợi sau. */
+export const choTimLai = () => !!duLieu()?.doi && !!nguoi('td');
 /** Sự kiện kế tiếp của người này, mở bằng Trò chuyện: chưa qua, và sự kiện đứng trước đã xong. Khuynh Thành còn nợ quà thì đưa bù trước, trừ lúc đã chia tay mà chưa gặp lại (CT tới CD). */
-export const keTiep = (ai) => { const x = duLieu()?.xong ?? {}; if (ai === 'kt' && (x.CT === undefined || x.CD !== undefined) && thieuQua(duLieu()).length) return 'BU'; return Object.keys(TRUYEN).find((k) => TRUYEN[k].ai === ai && TRUYEN[k].sau && x[k] === undefined && !boQuaSk(k) && x[sauCua(k)] !== undefined && duNghi(k) && duCanhGioi(k)); };
+export const keTiep = (ai) => { const x = duLieu()?.xong ?? {}; if (choTimLai()) return ai === 'td' ? 'DT' : undefined; if (ai === 'kt' && (x.CT === undefined || x.CD !== undefined) && thieuQua(duLieu()).length) return 'BU'; return Object.keys(TRUYEN).find((k) => TRUYEN[k].ai === ai && TRUYEN[k].sau && x[k] === undefined && !boQuaSk(k) && x[sauCua(k)] !== undefined && duNghi(k) && duCanhGioi(k)); };
 /** Điểm thân với một người: cộng than của các nút đã chọn, tính lại từ xong (nút chính) và phu (nút phụ). truoc: chỉ cộng các cảnh đứng trước cảnh này. */
 export const diemThan = (ai, truoc) => { const x = duLieu()?.xong ?? {}, p = duLieu()?.phu ?? {}, het = Object.keys(TRUYEN); return het.slice(0, truoc ? het.indexOf(truoc) : undefined).filter((k) => TRUYEN[k].ai === ai && x[k] !== undefined).reduce((t, k) => t + (TRUYEN[k].buoc.find((b) => b.hoi && !b.phu && (!b.tranh || b.ghi))?.hoi.find((n) => n.ma === x[k])?.than ?? 0) + TRUYEN[k].buoc.filter((b) => b.hoi && b.nho).reduce((c, b) => c + b.hoi.reduce((q, n) => q + ((p[`${k}.${b.nho}`] ?? []).includes(n.ma) ? n.than ?? 0 : 0), 0), 0), 0); };
 /** Đủ thân để có sự kiện này, chỉ tính các cảnh trước nó: thân thêm ở cảnh sau thì cũng không quay lại nữa. Cửa sổ chơi thử bỏ chờ thì bỏ luôn điều kiện này. */
@@ -37,6 +39,11 @@ let lanDuoi = 0;
 const doiCua = (x) => x.DC === 1 && x.DC2 === undefined;
 /** Cô còn đóng cửa: cột Trước mắt có dòng Thăm. */
 export const dongCua = () => { const x = duLieu()?.xong ?? {}; return x.TD5 !== undefined && (x.DC === undefined || doiCua(x)); };
-export const tham = () => { const x = duLieu()?.xong ?? {}; if (doiCua(x)) return 'cho'; if (x.DC !== undefined) return x.DC === 0 && x.TD6 === undefined ? 'ngu' : undefined; const ds = duCanhGioi('DC') ? DUOI : [DUOI_CANH_GIOI, ...DUOI]; return x.TD5 !== undefined ? ds[lanDuoi++ % ds.length] : x['2.2'] !== undefined ? 'cua' : undefined; };
+const dangNgu = (x) => x.DC === 0 && x.TD6 === undefined, khoaCua = (x) => x['2.2'] !== undefined && x.TD5 === undefined;
+/** Những ngày cô đóng cửa, không gặp mặt ai. */
+export const coDongCua = () => { const x = duLieu()?.xong ?? {}; return dongCua() || khoaCua(x) || dangNgu(x); };
+/** Ghi chú của dòng Thăm ở cột Trước mắt, undefined là không có dòng ấy. Cô không còn trong danh sách người ở nơi chốn nên mọi cảnh thăm đều phải mở được từ đây. */
+export const dongTham = () => { const x = duLieu()?.xong ?? {}; return dangNgu(x) ? 'Cô đang ngủ' : dongCua() || (khoaCua(x) && !dangCho().length) /* ở đây đang có chuyện khác thì khỏi hiện */ ? 'Cô không muốn gặp ai' : undefined; };
+export const tham = () => { const x = duLieu()?.xong ?? {}; if (doiCua(x)) return 'cho'; if (x.DC !== undefined) return dangNgu(x) ? 'ngu' : undefined; const ds = duCanhGioi('DC') ? DUOI : [DUOI_CANH_GIOI, ...DUOI]; return x.TD5 !== undefined ? ds[lanDuoi++ % ds.length] : x['2.2'] !== undefined ? 'cua' : undefined; };
 /** Trong đó, việc mở được ngay chỗ người chơi đứng: hiện thành một dòng trong cột Trước mắt. */
 export const dangCho = () => dangViec().filter(([, sk]) => dungCho(sk));

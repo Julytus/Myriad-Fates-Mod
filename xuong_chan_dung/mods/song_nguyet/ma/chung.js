@@ -18,8 +18,10 @@ export const nguoi = (ai, r = kiep()) => { const id = duLieu(r)?.[ai], n = id &&
 export const aiCua = (id) => { const d = duLieu(); return d && Object.keys(NGUOI).find((k) => d[k] === id); };
 /** Tông của cốt truyện: tông của Tuyết Dao, KHÔNG phải tông người chơi đang theo. Người chơi rời tông, bị đuổi hay sang tông khác thì truyện vẫn ở đây. */
 export const tongTruyen = (r = kiep()) => { const d = duLieu(r); return d?.tong ?? r?.npc?.[d?.td]?.que ?? r?.flags?.mon_phai; };
-/** Tông của cốt truyện còn đứng. Bị diệt thì truyện dừng. */
-export function tongCon(ctx) { try { const F = tt.src['core/world/faction'], t = tongTruyen(ctx.run); return !t || F.destroyedYear(ctx, F.canonKey(ctx, t)) === undefined; } catch { return true; } }
+/** Tông ở slot này còn đứng (nơi không phải tông thì luôn còn). */
+export function conDung(ctx, slot) { try { const F = tt.src['core/world/faction']; return !slot || F.destroyedYear(ctx, F.canonKey(ctx, slot)) === undefined; } catch { return true; } }
+/** Tông của cốt truyện còn đứng. Bị diệt thì truyện tạm dừng tới khi ma/doi_tong.js dời mọi người đi. */
+export const tongCon = (ctx) => conDung(ctx, tongTruyen(ctx.run));
 /** Người chơi đang ở trong đúng nơi người ấy đang ở. */
 export function coMat(ai) {
   const r = kiep(), n = nguoi(ai, r); if (!n || !r.oNoi) return false;

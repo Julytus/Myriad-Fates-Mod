@@ -29,6 +29,8 @@
 | `luc_hien.js` | Chọn lúc tự mở khung |
 | `hop.js`, `hop.css` | Khung đối thoại |
 | `duyen.js` | Khóa Kết giao, Tỏ lòng, Ngỏ ý với ba người tới khi truyện cho phép; mở bằng `mo_duyen` trong `nhan_vat.js` |
+| `doi_tong.js` | Tông của truyện hoặc tông của Khuynh Thành bị diệt: người của truyện dời sang tông gần đó (hết tông thì thành trấn), truyện chạy tiếp sau cảnh gặp lại `DT` (ki_niem.js). Bài thử: `doi_tong.mjs` |
+| `tach.js` | Ba người của truyện chỉ sống trong cốt truyện: cờ `story` của game, ghế giả, không thế lực, rút khỏi bảng thiên kiêu; tách cả kiếp cũ. Chỉ gặp họ qua cột Trước mắt và dấu trên bản đồ, không bấm vào người để Trò chuyện. Bài thử: `tach.mjs` |
 | `hoa_khi.js` | Ba người của truyện không đánh nhau với người chơi: giấu nút đánh, không tranh đoạt trong bí cảnh, gỡ thù và truy đuổi. Bài thử: `hoa_khi.mjs` |
 | `tang.js` | Chọn công pháp Khuynh Thành tặng ở `CT` |
 | `cap_nhat.js`, `nhac.js` | Tự cập nhật từ `ban.json` trên nhánh, thẻ nhắc |

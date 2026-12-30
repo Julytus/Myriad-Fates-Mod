@@ -4,7 +4,7 @@
 export const EN = {
   // chữ của mod
   'Tiếp': 'Next', 'Đóng': 'Close', 'Đại đệ tử': 'Senior Disciple', 'Trưởng lão': 'Elder', 'Đại trưởng lão': 'Grand Elder', 'Mộ trưởng lão': 'Elder Mu', 'Mộ Tuyết Dao': 'Mu Xueyao', 'Cơ Khuynh Thành': 'Ji Qingcheng', 'Đồng môn': 'Fellow Disciple', 'Quản sự': 'Steward', 'Người hầu': 'Servant', 'Đứa trẻ': 'Child',
-  '{ai} có chuyện': '{ai} wants a word', 'Thăm Mộ Tuyết Dao': 'Visit Mu Xueyao', 'Cô không muốn gặp ai': 'She doesn\'t want to see anyone', 'duyên chưa tới': 'the time has not come',
+  '{ai} có chuyện': '{ai} wants a word', 'Thăm Mộ Tuyết Dao': 'Visit Mu Xueyao', 'Cô không muốn gặp ai': 'She doesn\'t want to see anyone', 'Cô đang ngủ': 'She is asleep', 'duyên chưa tới': 'the time has not come',
   'hắn': 'he', 'muội ấy': 'she', 'bản tông': 'our sect', 'tông ta': 'my sect', 'tông bên': 'the neighboring sect', 'Vô Danh Tâm Pháp': 'Nameless Heart Method', 'Băng Phách Đan': 'Ice Soul Pill', 'Băng Phách Đan, Dưỡng Anh Đan': 'Ice Soul Pill, Infant Nurturing Pill', 'đan trị thương': 'a healing pill', 'kẻ đó': 'that person',
   'Bà ấy nhét vào tay mình một viên {mon}.': 'She pressed something into my hand: {mon}.', 'Linh khí chạy thông hẳn. Tu vi tăng lên rồi.': 'My qi is flowing freely. My cultivation has grown.', 'Trong túi có {mon}.': 'In the bag: {mon}.', 'Linh khí tràn vào người, tu vi tăng lên rồi.': 'Spiritual energy floods in. My cultivation has grown.', 'Mình phải cất kỹ mới được.': 'I should keep this safe.',
   // 1.1
@@ -536,6 +536,7 @@ export const EN = {
   'Để ta vớt lên.': 'Let me fish it out.',
   'Thôi, để nó trôi. Chữ ngươi xấu, chẳng ai đọc ra đâu.': 'No, let it drift. Your handwriting is so bad no one could read it anyway.',
   // BU
+  'Nơi ở mới': 'A New Home', 'Tông cũ đã thành tro. Bạn tìm mấy ngày mới thấy họ ở đây.': 'The old sect is ash. It took you days to find them here.', 'Còn sống là được. Chỗ ở thì đâu cũng vậy.': 'We\'re alive. That\'s enough. One place is as good as another.',
   'Túi quà quên đưa': 'The Forgotten Gift Bag',
   'Lần nào cũng quên. Cầm hết đi.': 'I keep forgetting. Here, take it all.',
   '(Nhận lấy)': '(Accept it)',

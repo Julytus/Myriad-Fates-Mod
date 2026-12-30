@@ -1,4 +1,5 @@
 // Nhân vật của mod: tên, hình, bậc trong tông, màu tên. Khóa (td, mo, kt...) là tên dùng trong noi, ai và trong modData của kiếp: đừng đổi.
+// bac: chỉ để tính tu vi tối thiểu lúc tạo; họ không giữ ghế nào trong tông của game (ma/tach.js).
 // mo_duyen: mã cảnh mở khóa tình duyên của người ấy (ma/duyen.js). Chưa ghi thì khóa: không Kết giao, Tỏ lòng, Ngỏ ý được.
 export const NGUOI = {
   td: { ten: 'Mộ Tuyết Dao', hinh: 'woman/body/10010103', bac: 'core_disciple', chuc: 'Đại đệ tử', tuoi: 25, tuChat: 'thien_kieu', tuVi: [2, 2], mau: '#8fb8d8' }, // cốt truyện, lời ở các chương. tuVi: [cảnh giới, tiểu cảnh giới] lúc xuất hiện, ít nhất chừng này; 2,2 là Trúc Cơ Hậu kỳ (Julytus chốt 26/12/2026). Sau đó tự lên theo năm tháng và theo người chơi (ma/hanh_dong.js, mucTuVi)
