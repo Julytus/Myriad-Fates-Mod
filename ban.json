@@ -1,15 +1,15 @@
 {
- "ban": "1.2.15",
- "vi": "Sửa khung mặt nhỏ của 9 màu áo: áo rắn hết mảng màu che người, áo quạt hết mẩu rồng cắt cụt; Bản 1.2.14: vẽ lại 315 màu áo, Nhạc Sư và đệ tử ma môn có mặt Quỷ Cốc",
- "en": "Fixed small portraits of 9 outfits: no more colour block on snake outfits or cut-off art on fan outfits; From 1.2.14: 315 outfit colours redrawn, Musicians have Guigu faces",
+ "ban": "1.2.16",
+ "vi": "Đổi áo trong Tạo hình không còn giật hình, văng tay hay hiện hai người; Hình tải lần đầu nhẹ hơn 30 MB: máy tính 121 MB, điện thoại 79 MB, chất lượng giữ nguyên",
+ "en": "Changing outfits no longer flashes a broken pose or two figures; First download is 30 MB smaller: 121 MB on desktop, 79 MB on phones, same quality",
  "goi": {
   "chan_dung.zip": [
-   3731964,
-   "ec4c6124efbe5375e0d7c4810b4f9899b4d903dfa783df51c113cab5ae77f2b3"
+   3734418,
+   "94885dd48831f2f3e890ee14a1496b94b9a69935b704cd0832bf620b4c69735b"
   ],
   "chan_dung-dien_thoai.zip": [
-   3731341,
-   "12cef1c923d331400839834e93604f6e9b14e985d940c978b410cd17e6ab5c5c"
+   3732854,
+   "bf882e7176b7005fea55f1bfaaaf423b41977bafb184b926f5557ca50c811828"
   ]
  }
 }
