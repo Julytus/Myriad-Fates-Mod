@@ -18,8 +18,8 @@ Mod chỉ thay đổi hình ảnh và giao diện. Chỉ số, sức chiến đ�
 
 | Tệp | Dùng cho | Bản |
 |---|---|---|
-| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Máy tính, đủ năm phần | 1.2.11 |
-| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Điện thoại, đủ năm phần | 1.2.11 |
+| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Máy tính, đủ năm phần | 1.2.12 |
+| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Điện thoại, đủ năm phần | 1.2.12 |
 
 Link GitHub báo lỗi (HTTP 503...) thì dùng link dự phòng: [máy tính](https://julytus.github.io/Myriad-Fates-Mod/chan_dung.zip), [điện thoại](https://julytus.github.io/Myriad-Fates-Mod/chan_dung-dien_thoai.zip). Từ bản 1.1.9 mod tự chuyển sang link này khi cập nhật và khi tải hình.
 
@@ -185,7 +185,7 @@ Các bảng của game (sự kiện, cửa tiệm, đấu giá, bảng treo thư
 ![Cửa tiệm](anh/bang_cua_tiem.jpg)
 
 - **Nhận và chỉ đường:** trên bảng treo thưởng, bấm một nút là nhận việc, đóng bảng và ra bản đồ với chỉ đường tới nơi làm việc. Việc hộ tống vẫn hỏi lại trước khi nhận. Nút Nhận cũ vẫn còn.
-- **Thiên kiêu kỳ ngộ (từ bản 1.2.11):** mỗi lần tới một nơi mới có 4% gặp một NPC mang hình trọn, cách nhau ít nhất 5 năm trong game. Họ đều là thiên kiêu, từ Kim Đan trở lên và không thấp hơn cảnh giới của bạn. Mỗi hình chỉ một người mang trong cả kiếp. Đây là phần duy nhất thêm người vào thế giới; tắt được trong tùy chọn, cần bật Hình trọn.
+- **Thiên kiêu kỳ ngộ (từ bản 1.2.11):** mỗi lần tới một nơi mới có 4% gặp một NPC mang hình trọn, cách nhau ít nhất 5 năm trong game. Họ đều là thiên kiêu, từ Kim Đan trở lên và không thấp hơn cảnh giới của bạn. Mỗi hình chỉ một người mang trong cả kiếp; hình của mod Song Nguyệt và Thiên Nhật Khôi Lỗi không xuất hiện. Đây là phần duy nhất thêm người vào thế giới; tắt được trong tùy chọn, cần bật Hình trọn.
 - **Màn trận Quỷ Cốc (từ bản 1.2.11):** tắt mục này trong tùy chọn thì trận đấu dùng giao diện gốc của game, nhân vật vẫn cử động.
 - **Chuột phải để lùi lại:** bấm chuột phải để đóng bảng đang mở, như phím Esc. Trong trận, phiên đấu giá và sự kiện chỉ gặp một lần thì chuột phải không làm gì, để khỏi lỡ tay. Tắt được trong tùy chọn.
 
@@ -290,6 +290,7 @@ Hình đã tải nằm riêng trong máy (152 MB trên máy tính, 112 MB trên 
 
 **Quỷ Cốc Dị Dung (bản gộp)**
 
+- **1.2.12:** Thiên kiêu kỳ ngộ: các hình của mod Song Nguyệt và Thiên Nhật Khôi Lỗi không còn xuất hiện ở NPC; NPC trùng hình với bạn vẫn giữ nguyên hình của họ.
 - **1.2.11:** thêm Thiên kiêu kỳ ngộ, đi đường có tỉ lệ thấp gặp NPC thiên kiêu cảnh giới cao mang hình trọn, mỗi hình một người; thêm mục bật tắt Màn trận Quỷ Cốc trong tùy chọn.
 - **1.2.10:** thêm hình trọn Hàn Lập, biết thở nhẹ và chớp mắt; con rối tóc trắng mũ vàng (trước là Thiên Nhật Tế Ty, rồi Mộ Khuynh Thành) nay mang tên Thiên Nhật Khôi Lỗi; ba hình của mod Song Nguyệt hiện đúng tên Cơ Khuynh Thành thay vì Hình đã lưu.
 - **1.2.9:** bảng Auto trên điện thoại không còn tràn ra ngoài màn, nút Auto luôn nằm cạnh Kết lượt; lưới kinh mạch lớn (11 hay 13 cột) hiện đủ, không mất góc; nhãn phạm vi của chiêu (Đồng đội, Mọi địch...) không còn bị hàng nút che.

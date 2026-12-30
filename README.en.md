@@ -18,8 +18,8 @@ The mod changes only the art and the interface. Stats, combat strength, cultivat
 
 | File | For | Version |
 |---|---|---|
-| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Desktop, all five parts | 1.2.11 |
-| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Phone, all five parts | 1.2.11 |
+| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Desktop, all five parts | 1.2.12 |
+| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Phone, all five parts | 1.2.12 |
 
 If the GitHub links fail (HTTP 503 and the like), use the backup links: [desktop](https://julytus.github.io/Myriad-Fates-Mod/chan_dung.zip), [phone](https://julytus.github.io/Myriad-Fates-Mod/chan_dung-dien_thoai.zip). From version 1.1.9 the mod switches to them by itself for updates and for its art files.
 
@@ -187,7 +187,7 @@ The game's panels (events, shops, auctions, the Bounty Board, relations, combat,
 ![Shop](anh/bang_cua_tiem.jpg)
 
 - **Accept and guide me:** on the Bounty Board, one button accepts the job, closes the board and opens the map with directions to the job. Escort jobs still ask you to confirm first. The original Accept button is still there.
-- **Rare prodigies (from 1.2.11):** each time you reach a new place there is a 4% chance to meet an NPC who wears a full-art picture, at least 5 in-game years apart. They are all prodigies, Core Formation or higher and never below your own realm. Each picture belongs to one person per life. This is the only part that adds people to the world; you can turn it off in the options, and it needs Full art on.
+- **Rare prodigies (from 1.2.11):** each time you reach a new place there is a 4% chance to meet an NPC who wears a full-art picture, at least 5 in-game years apart. They are all prodigies, Core Formation or higher and never below your own realm. Each picture belongs to one NPC per life; Song Nguyet's pictures and Sun Puppet never appear. This is the only part that adds people to the world; you can turn it off in the options, and it needs Full art on.
 - **Guigu-style battle (from 1.2.11):** turn this option off to use the game's own battle screen; characters stay animated.
 - **Right-click to go back:** right-click closes the open panel, like the Esc key. It does nothing in combat, auctions and one-time events, so you cannot leave those by accident. You can turn it off in the options.
 
@@ -292,6 +292,7 @@ The downloaded pictures are stored separately (152 MB on desktop, 112 MB on phon
 
 **Guigu Visuals (merged mod)**
 
+- **1.2.12:** Rare prodigies: Song Nguyet's pictures and Sun Puppet no longer appear on NPCs; an NPC who shares your picture now keeps it.
 - **1.2.11:** Rare prodigies: a low chance to meet high-realm prodigy NPCs with full art while travelling, one person per picture; new option to turn the Guigu-style battle screen on or off.
 - **1.2.10:** new full art: Han Li, with gentle breathing and blinking; the white-haired puppet with the golden crown (first Priestess of the Sun, then Mu Qingcheng) is now named Sun Puppet; the three portraits from the Song Nguyet mod show the name Ji Qingcheng instead of Saved art.
 - **1.2.9:** the Auto panel on phones no longer runs off the screen, and the Auto button always sits next to End turn; large meridian grids (11 or 13 columns) show in full; skill range tags (Allies, All enemies...) are no longer hidden behind the buttons.
