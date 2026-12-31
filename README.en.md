@@ -18,8 +18,8 @@ The mod changes only the art and the interface. Stats, combat strength, cultivat
 
 | File | For | Version |
 |---|---|---|
-| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Desktop, all five parts | 1.2.18 |
-| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Phone, all five parts | 1.2.18 |
+| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Desktop, all five parts | 1.2.19 |
+| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Phone, all five parts | 1.2.19 |
 
 If the GitHub links fail (HTTP 503 and the like), use the backup links: [desktop](https://julytus.github.io/Myriad-Fates-Mod/chan_dung.zip), [phone](https://julytus.github.io/Myriad-Fates-Mod/chan_dung-dien_thoai.zip). From version 1.1.9 the mod switches to them by itself for updates and for its art files.
 
@@ -162,7 +162,7 @@ Entering a town, sect, wild place, ruin, secret realm or lair opens a painted vi
 
 ![List of people](anh/dia_diem_dong_nguoi.jpg)
 
-Phones and windows smaller than 1280×700 keep the original panel, with picture tiles for the activities:
+Phones and windows smaller than 1100×620 keep the original panel, with picture tiles for the activities:
 
 ![Places on a phone](anh/dia_diem_dien_thoai.jpg)
 
@@ -188,6 +188,7 @@ The game's panels (events, shops, auctions, the Bounty Board, relations, combat,
 
 - **Accept and guide me:** on the Bounty Board, one button accepts the job, closes the board and opens the map with directions to the job. Escort jobs still ask you to confirm first. The original Accept button is still there.
 - **Rare prodigies (from 1.2.11):** each time you reach a new place there is a 2% chance to meet an NPC who wears a full-art picture, at least 15 in-game years apart. They are all prodigies, Core Formation or higher and never below your own realm. Each picture belongs to one NPC per life; Song Nguyet's pictures, Sun Puppet, Phong Lý Hi (immortal) and the Extra full art pack never appear. This is the only part that adds people to the world; you can turn it off in the options, and it needs Full art on.
+- **Guigu-style player UI (from 1.2.19):** turn this option off to use the game's own player card, Character screen and Connections screen. Faces, full art and animated fighters stay, and the Appearance button sits next to the close button on the Character screen; the Journal tab and the large portrait are only available when it is on.
 - **Guigu-style battle (from 1.2.11):** turn this option off to use the game's own battle screen; characters stay animated.
 - **Right-click to go back:** right-click closes the open panel, like the Esc key. It does nothing in combat, auctions and one-time events, so you cannot leave those by accident. You can turn it off in the options.
 
@@ -292,6 +293,7 @@ The downloaded pictures are stored separately (123 MB on desktop, 79 MB on phone
 
 **Guigu Visuals (merged mod)**
 
+- **1.2.19:** Places: the full scene now also shows in medium windows, from 1100×620 (it used to need 1280×700, smaller ones fell back to the original panel); buildings are no longer cut off at the sides after shrinking the window. New option to turn the Guigu-style player UI on or off. Fixed the place scene hiding the map when picking a teleport destination. Women's outfit 116 and its two color variants are redrawn, without the leaf branch on the chest.
 - **1.2.18:** Rare prodigies: NPCs now wear only the main full-art pictures, never the extra full art pack or Phong Lý Hi (immortal); people you already met with those pictures go back to a composed face; prodigies appear less than half as often. Connections: the large figure no longer shrinks when the outfit is wide, and cards are no longer cut off in windows 1500 to 1600 wide.
 - **1.2.17:** every male and female face repainted (head, eyes, brows, nose, lips, beard) with sharper lines and the same features, and bearded faces now show age lines; male and female snake outfits no longer look warped; the zoom slider in Character Appearance now centres on the face; painted places gain a button to chat with everyone you know there at once. This update downloads about 38 MB of art on desktop, 34 MB on phones.
 - **1.2.16:** changing outfits in Character Appearance no longer flashes a broken pose or two overlapping figures; the first download is 30 MB smaller with the same quality. This update downloads the faces and outfits again once: about 85 MB on desktop.
