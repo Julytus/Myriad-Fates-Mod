@@ -1,15 +1,15 @@
 {
- "ban": "1.2.19",
- "vi": "Sửa truyền tống bị tranh che mất bản đồ; Tùy chọn mới: tắt Giao diện nhân vật Quỷ Cốc để về bản gốc; Tranh địa điểm hiện cả ở cửa sổ vừa; Thẻ này có link Discord để báo lỗi, góp ý",
- "en": "Fixed place art hiding the teleport map; New option: turn off the Guigu-style player UI; Place scenes also show in medium windows; This card links to Discord for bug reports and feedback",
+ "ban": "1.2.20",
+ "vi": "Vẽ lại toàn bộ 248 mảnh tóc nam nữ, cả tai sói, sừng, trâm; Nới cỡ màn hình: màn vừa và máy tính bảng nay cũng có giao diện đầy đủ; Lần đầu mở, mod tải lại phần hình có thay đổi",
+ "en": "All 248 hair pieces redrawn, wolf ears and horns too; Wider screen support: medium screens and tablets now get the full UI; Changed art downloads once on first launch",
  "goi": {
   "chan_dung.zip": [
-   3735978,
-   "cbfb218a15491de3d71c62b2fa907713b2cb5385021fcf007620b3e92513e60e"
+   3736875,
+   "f26e8007989637a49e06b6cb123098e5a5c5cf31a97beb1d5b78b75fb308e727"
   ],
   "chan_dung-dien_thoai.zip": [
-   3734287,
-   "2be20a31b73c1b5038e188d73011ffca9c654f6a063d331b7c09251ef6ecd938"
+   3735350,
+   "852978005f3ecfad2002739ad9386322db8867eb6e215b6eca17cbea45d8dffa"
   ]
  }
 }

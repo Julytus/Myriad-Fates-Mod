@@ -18,8 +18,10 @@ Mod chỉ thay đổi hình ảnh và giao diện. Chỉ số, sức chiến đ�
 
 | Tệp | Dùng cho | Bản |
 |---|---|---|
-| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Máy tính, đủ năm phần | 1.2.19 |
-| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Điện thoại, đủ năm phần | 1.2.19 |
+| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Máy tính, đủ năm phần | 1.2.20 |
+| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Điện thoại, đủ năm phần | 1.2.20 |
+
+**Báo lỗi, góp ý:** [bài viết về mod trên Discord](https://discord.com/channels/1558849526528221196/1585255954893512775).
 
 Link GitHub báo lỗi (HTTP 503...) thì dùng link dự phòng: [máy tính](https://julytus.github.io/Myriad-Fates-Mod/chan_dung.zip), [điện thoại](https://julytus.github.io/Myriad-Fates-Mod/chan_dung-dien_thoai.zip). Từ bản 1.1.9 mod tự chuyển sang link này khi cập nhật và khi tải hình.
 
@@ -27,10 +29,10 @@ Tệp cài chỉ khoảng 3 MB. Lần đầu bật, mod tải thêm hình rồi 
 
 | Hình tải thêm | Máy tính | Điện thoại | Tắt được |
 |---|---|---|---|
-| Khuôn mặt, tóc, áo | 101,7 MB | 61,6 MB | Không |
+| Khuôn mặt, tóc, áo | 108,9 MB | 63,9 MB | Không |
 | Hình trọn | 9,3 MB | 5,8 MB | Có |
 | Linh thú | 11,9 MB | 11,9 MB | Có |
-| **Tổng** | **123 MB** | **79 MB** | |
+| **Tổng** | **130 MB** | **82 MB** | |
 | Hình trọn bổ sung | thêm 25,3 MB | thêm 14,7 MB | Mặc định tắt |
 
 **Đang dùng các mod cũ?** Xem mục [Chuyển từ bốn mod cũ](#chuyển-từ-bốn-mod-cũ).
@@ -160,7 +162,7 @@ Vào thành trấn, tông môn, núi rừng, di tích, bí cảnh hay sào huy�
 
 ![Bảng khi đông người](anh/dia_diem_dong_nguoi.jpg)
 
-Trên điện thoại và cửa sổ nhỏ hơn 1100×620, bảng gốc được giữ lại, các việc thành ô có hình:
+Trên điện thoại và cửa sổ nhỏ hơn 800×560, bảng gốc được giữ lại, các việc thành ô có hình:
 
 ![Địa điểm trên điện thoại](anh/dia_diem_dien_thoai.jpg)
 
@@ -211,6 +213,12 @@ Chạy trên app Android và trên trình duyệt (Chrome Android, Safari iPhone
 ![Tạo hình khi xoay ngang](anh/dien_thoai_ngang.jpg)
 
 ![Góc nhân vật trên điện thoại](anh/goc_dien_thoai.jpg)
+
+**Màn gập và máy tính bảng (từ bản 1.2.20):** cầm ngang, màn rộng từ 800×560 trở lên thì dùng giao diện như trên máy tính. Ảnh dưới là cỡ màn trong của Galaxy Z Fold.
+
+![Giao diện trên màn gập](anh/man_gap.jpg)
+
+Cầm dọc (rộng không quá 700) thì game dùng bố cục điện thoại, mod cũng theo như vậy.
 
 ## Ngôn ngữ
 
@@ -273,7 +281,7 @@ Dùng chung được với mod đổi màu giao diện như Thiên Hạ Họa C�
 
 Gỡ mod thì mọi hình trở về tranh gốc của game, save vẫn chơi được.
 
-Hình đã tải nằm riêng trong máy (123 MB trên máy tính, 79 MB trên điện thoại, chưa kể Hình trọn bổ sung), nên dọn trước khi gỡ (từ bản 1.1.16):
+Hình đã tải nằm riêng trong máy (130 MB trên máy tính, 82 MB trên điện thoại, chưa kể Hình trọn bổ sung), nên dọn trước khi gỡ (từ bản 1.1.16):
 
 1. Trong tùy chọn của mod, bật **Xóa kho hình** rồi tải lại game.
 2. Khi game báo đã xóa kho hình, gỡ mod trong màn Mods.
@@ -281,7 +289,7 @@ Hình đã tải nằm riêng trong máy (123 MB trên máy tính, 79 MB trên �
 ## Giới hạn đã biết
 
 - Màn Mod của game không dịch được tên và mô tả mod, nên hai chỗ đó ghi sẵn cả tiếng Việt lẫn tiếng Anh.
-- Màn hình nhỏ hơn 1100×620 thì màn Nhân vật giữ bố cục gốc, nút Tạo hình nằm cạnh nút đóng.
+- Màn hình nhỏ hơn 800×560 thì màn Nhân vật giữ bố cục gốc, nút Tạo hình nằm cạnh nút đóng.
 - Bản điện thoại mới thử bằng máy giả lập (app Android giả lập và nhân WebKit của Safari), chưa thử trên máy thật.
 - Yêu tộc nam có tuổi trên mặt sát 60 có thể đổi kiểu đầu một lần khi từ khách lạ thành người quen.
 - Hình vẽ trọn được cất trên máy. Chép save sang máy khác thì máy đó cũng cần cài mod này.
@@ -291,6 +299,7 @@ Hình đã tải nằm riêng trong máy (123 MB trên máy tính, 79 MB trên �
 
 **Quỷ Cốc Dị Dung (bản gộp)**
 
+- **1.2.20:** vẽ lại toàn bộ tóc nam nữ, 248 mảnh, nét rõ và hợp với khuôn mặt, trang phục đã vẽ lại; tai sói, sừng, trâm cài, đầu cạo cũng được vẽ lại. Kiểu tóc của từng người giữ nguyên. Lần cập nhật này tải lại phần hình có thay đổi: khoảng 30 MB trên máy tính. Giao diện như trên máy tính (thẻ nhân vật, cuộn giấy, tranh địa điểm) nay hiện từ cỡ 800×560 thay vì 1100×620, nên màn gập mở ra cầm ngang (Galaxy Z Fold) và máy tính bảng cũng dùng được; màn Tạo hình ở cỡ này vẫn giữ nút to, dễ chạm.
 - **1.2.19:** Địa điểm: tranh toàn cảnh nay hiện cả ở cửa sổ vừa, từ 1100×620 (trước đây phải từ 1280×700, nhỏ hơn là về bảng gốc); thu nhỏ cửa sổ thì nhà cửa không còn bị cắt hai bên. Thêm mục bật tắt Giao diện nhân vật Quỷ Cốc trong tùy chọn. Sửa lỗi truyền tống chọn trên bản đồ bị tranh địa điểm che mất bản đồ. Áo nữ mẫu 116 và hai bản màu của nó được vẽ lại, bỏ cành lá ở ngực.
 - **1.2.18:** Thiên kiêu kỳ ngộ: NPC chỉ còn mang các hình trọn chính, không mang hình của gói Hình trọn bổ sung hay Phong Lý Hi (tiên), người đã gặp đang mang các hình ấy trở về khuôn mặt ghép; tỉ lệ gặp giảm còn chưa tới một nửa. Nhân mạch: hình lớn không còn bị thu bé khi áo xòe rộng, thẻ nhân vật không bị cắt mép ở cửa sổ rộng 1500 tới 1600.
 - **1.2.17:** vẽ lại toàn bộ khuôn mặt nam nữ (đầu, mắt, mày, mũi, môi, râu) nét hơn, giữ đúng nét từng người, đầu có râu thêm nét tuổi; áo rắn nam nữ hết bị méo hình; trong màn Tạo hình, thanh kéo lại gần đưa đúng vào mặt; các nơi có tranh có thêm nút trò chuyện một lượt với mọi người quen đang ở đó. Lần cập nhật này tải thêm khoảng 38 MB hình trên máy tính, 34 MB trên điện thoại.
