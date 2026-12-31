@@ -1,15 +1,15 @@
 {
- "ban": "1.2.17",
- "vi": "Vẽ lại toàn bộ khuôn mặt nam nữ nét hơn, giữ đúng nét từng người; Áo rắn hết bị méo hình; Tạo hình: kéo lại gần vào đúng mặt; Thêm nút trò chuyện một lượt với mọi người quen ở nơi đang đứng",
- "en": "All faces repainted, sharper, same features; Snake outfits no longer warped; Appearance zoom now centres on the face; New button to chat with everyone you know in a place at once",
+ "ban": "1.2.18",
+ "vi": "Thiên kiêu kỳ ngộ: NPC chỉ mang hình trọn chính; Ai đang mang hình bổ sung sẽ về khuôn mặt ghép, quan hệ giữ nguyên; Gặp thiên kiêu ít hơn trước; Nhân mạch: hình lớn hết bị thu bé, thẻ hết bị cắt",
+ "en": "Rare prodigies use only the main full art; Those wearing extra-pack art return to a composed face; Prodigies appear less often; Connections: large figures no longer shrink, cards no longer cut off",
  "goi": {
   "chan_dung.zip": [
-   3734590,
-   "626333866e408238d9366ef69635a833675a8983bac866bb5229d042a2762995"
+   3734990,
+   "2e33bb8d4204dde87ff146124c1723ce2f2a26daa8eaa45eb8e64b9d6a8448c3"
   ],
   "chan_dung-dien_thoai.zip": [
-   3732978,
-   "2a993a3b8f067c37f645f7c62bfedafc799587b51ca601bde005d45855a41d42"
+   3733378,
+   "5f152489175d44a9d1941a0d048668dc5f4c21aba1a1c0881ed59007a5676992"
   ]
  }
 }

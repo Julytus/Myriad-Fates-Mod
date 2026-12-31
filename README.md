@@ -18,8 +18,8 @@ Mod chỉ thay đổi hình ảnh và giao diện. Chỉ số, sức chiến đ�
 
 | Tệp | Dùng cho | Bản |
 |---|---|---|
-| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Máy tính, đủ năm phần | 1.2.17 |
-| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Điện thoại, đủ năm phần | 1.2.17 |
+| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Máy tính, đủ năm phần | 1.2.18 |
+| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Điện thoại, đủ năm phần | 1.2.18 |
 
 Link GitHub báo lỗi (HTTP 503...) thì dùng link dự phòng: [máy tính](https://julytus.github.io/Myriad-Fates-Mod/chan_dung.zip), [điện thoại](https://julytus.github.io/Myriad-Fates-Mod/chan_dung-dien_thoai.zip). Từ bản 1.1.9 mod tự chuyển sang link này khi cập nhật và khi tải hình.
 
@@ -185,7 +185,7 @@ Các bảng của game (sự kiện, cửa tiệm, đấu giá, bảng treo thư
 ![Cửa tiệm](anh/bang_cua_tiem.jpg)
 
 - **Nhận và chỉ đường:** trên bảng treo thưởng, bấm một nút là nhận việc, đóng bảng và ra bản đồ với chỉ đường tới nơi làm việc. Việc hộ tống vẫn hỏi lại trước khi nhận. Nút Nhận cũ vẫn còn.
-- **Thiên kiêu kỳ ngộ (từ bản 1.2.11):** mỗi lần tới một nơi mới có 4% gặp một NPC mang hình trọn, cách nhau ít nhất 5 năm trong game. Họ đều là thiên kiêu, từ Kim Đan trở lên và không thấp hơn cảnh giới của bạn. Mỗi hình chỉ một người mang trong cả kiếp; hình của mod Song Nguyệt và Thiên Nhật Khôi Lỗi không xuất hiện. Đây là phần duy nhất thêm người vào thế giới; tắt được trong tùy chọn, cần bật Hình trọn.
+- **Thiên kiêu kỳ ngộ (từ bản 1.2.11):** mỗi lần tới một nơi mới có 2% gặp một NPC mang hình trọn, cách nhau ít nhất 15 năm trong game. Họ đều là thiên kiêu, từ Kim Đan trở lên và không thấp hơn cảnh giới của bạn. Mỗi hình chỉ một người mang trong cả kiếp; hình của mod Song Nguyệt, Thiên Nhật Khôi Lỗi, Phong Lý Hi (tiên) và gói Hình trọn bổ sung không xuất hiện. Đây là phần duy nhất thêm người vào thế giới; tắt được trong tùy chọn, cần bật Hình trọn.
 - **Màn trận Quỷ Cốc (từ bản 1.2.11):** tắt mục này trong tùy chọn thì trận đấu dùng giao diện gốc của game, nhân vật vẫn cử động.
 - **Chuột phải để lùi lại:** bấm chuột phải để đóng bảng đang mở, như phím Esc. Trong trận, phiên đấu giá và sự kiện chỉ gặp một lần thì chuột phải không làm gì, để khỏi lỡ tay. Tắt được trong tùy chọn.
 
@@ -290,6 +290,7 @@ Hình đã tải nằm riêng trong máy (123 MB trên máy tính, 79 MB trên �
 
 **Quỷ Cốc Dị Dung (bản gộp)**
 
+- **1.2.18:** Thiên kiêu kỳ ngộ: NPC chỉ còn mang các hình trọn chính, không mang hình của gói Hình trọn bổ sung hay Phong Lý Hi (tiên), người đã gặp đang mang các hình ấy trở về khuôn mặt ghép; tỉ lệ gặp giảm còn chưa tới một nửa. Nhân mạch: hình lớn không còn bị thu bé khi áo xòe rộng, thẻ nhân vật không bị cắt mép ở cửa sổ rộng 1500 tới 1600.
 - **1.2.17:** vẽ lại toàn bộ khuôn mặt nam nữ (đầu, mắt, mày, mũi, môi, râu) nét hơn, giữ đúng nét từng người, đầu có râu thêm nét tuổi; áo rắn nam nữ hết bị méo hình; trong màn Tạo hình, thanh kéo lại gần đưa đúng vào mặt; các nơi có tranh có thêm nút trò chuyện một lượt với mọi người quen đang ở đó. Lần cập nhật này tải thêm khoảng 38 MB hình trên máy tính, 34 MB trên điện thoại.
 - **1.2.16:** đổi áo trong màn Tạo hình không còn giật hình, văng tay hay hiện hai người chồng nhau; hình tải lần đầu nhẹ hơn 30 MB, chất lượng giữ nguyên. Lần cập nhật này tải lại phần mặt và áo một lần: khoảng 85 MB trên máy tính.
 - **1.2.15:** sửa khung mặt nhỏ (góc nhân vật ngoài bản đồ, vòng mặt trong trận) của 9 màu áo: áo rắn nam hết mảng màu ô liu che người, áo quạt nam nữ hết mẩu rồng bị cắt cụt. Lần cập nhật này chỉ tải thêm khoảng 6 MB hình.
