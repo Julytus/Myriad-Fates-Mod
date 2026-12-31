@@ -18,8 +18,8 @@ The mod changes only the art and the interface. Stats, combat strength, cultivat
 
 | File | For | Version |
 |---|---|---|
-| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Desktop, all five parts | 1.2.16 |
-| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Phone, all five parts | 1.2.16 |
+| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Desktop, all five parts | 1.2.17 |
+| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Phone, all five parts | 1.2.17 |
 
 If the GitHub links fail (HTTP 503 and the like), use the backup links: [desktop](https://julytus.github.io/Myriad-Fates-Mod/chan_dung.zip), [phone](https://julytus.github.io/Myriad-Fates-Mod/chan_dung-dien_thoai.zip). From version 1.1.9 the mod switches to them by itself for updates and for its art files.
 
@@ -27,10 +27,10 @@ The install file is only about 3 MB. On first use the mod downloads its art and 
 
 | Downloaded art | Desktop | Phone | Can be turned off |
 |---|---|---|---|
-| Faces, hair and outfits | 99.5 MB | 61 MB | No |
+| Faces, hair and outfits | 101.7 MB | 61.6 MB | No |
 | Full art | 9.3 MB | 5.8 MB | Yes |
 | Spirit beasts | 11.9 MB | 11.9 MB | Yes |
-| **Total** | **121 MB** | **79 MB** | |
+| **Total** | **123 MB** | **79 MB** | |
 | Extra full art | 25.3 MB more | 14.7 MB more | Off by default |
 
 **Already using the older mods?** See [Moving from the four older mods](#moving-from-the-four-older-mods).
@@ -274,7 +274,7 @@ This mod works alongside mods that recolor the interface, such as Thiên Hạ H�
 
 All art goes back to the game's original, and your saves still work.
 
-The downloaded pictures are stored separately (121 MB on desktop, 79 MB on phones, not counting Extra full art), so clean up first (from 1.1.16):
+The downloaded pictures are stored separately (123 MB on desktop, 79 MB on phones, not counting Extra full art), so clean up first (from 1.1.16):
 
 1. In the mod's options, turn on **Delete pictures**, then reload the game.
 2. When the game says the pictures have been deleted, remove the mod on the Mods screen.
@@ -292,6 +292,7 @@ The downloaded pictures are stored separately (121 MB on desktop, 79 MB on phone
 
 **Guigu Visuals (merged mod)**
 
+- **1.2.17:** every male and female face repainted (head, eyes, brows, nose, lips, beard) with sharper lines and the same features, and bearded faces now show age lines; male and female snake outfits no longer look warped; the zoom slider in Character Appearance now centres on the face; painted places gain a button to chat with everyone you know there at once. This update downloads about 38 MB of art on desktop, 34 MB on phones.
 - **1.2.16:** changing outfits in Character Appearance no longer flashes a broken pose or two overlapping figures; the first download is 30 MB smaller with the same quality. This update downloads the faces and outfits again once: about 85 MB on desktop.
 - **1.2.15:** fixed the small portraits (map corner and battle circles) of 9 outfit colours: male snake outfits no longer show an olive block, male and female fan outfits no longer show a cut-off dragon. This update only downloads about 6 MB of art.
 - **1.2.14:** all 315 outfit colours for men and women redrawn with cleaner lines and richer patterns; fan and glowing outfits have their own effects; old outfit art removed, and every character keeps the same outfit in its new drawing; Musicians and demonic disciples now have Guigu faces in battle. This update downloads the faces and outfits again: 130 MB on desktop, 89 MB on phones.

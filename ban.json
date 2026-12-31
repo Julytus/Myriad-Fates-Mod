@@ -1,15 +1,15 @@
 {
- "ban": "1.2.16",
- "vi": "Đổi áo trong Tạo hình không còn giật hình, văng tay hay hiện hai người; Hình tải lần đầu nhẹ hơn 30 MB: máy tính 121 MB, điện thoại 79 MB, chất lượng giữ nguyên",
- "en": "Changing outfits no longer flashes a broken pose or two figures; First download is 30 MB smaller: 121 MB on desktop, 79 MB on phones, same quality",
+ "ban": "1.2.17",
+ "vi": "Vẽ lại toàn bộ khuôn mặt nam nữ nét hơn, giữ đúng nét từng người; Áo rắn hết bị méo hình; Tạo hình: kéo lại gần vào đúng mặt; Thêm nút trò chuyện một lượt với mọi người quen ở nơi đang đứng",
+ "en": "All faces repainted, sharper, same features; Snake outfits no longer warped; Appearance zoom now centres on the face; New button to chat with everyone you know in a place at once",
  "goi": {
   "chan_dung.zip": [
-   3734418,
-   "94885dd48831f2f3e890ee14a1496b94b9a69935b704cd0832bf620b4c69735b"
+   3734590,
+   "626333866e408238d9366ef69635a833675a8983bac866bb5229d042a2762995"
   ],
   "chan_dung-dien_thoai.zip": [
-   3732854,
-   "bf882e7176b7005fea55f1bfaaaf423b41977bafb184b926f5557ca50c811828"
+   3732978,
+   "2a993a3b8f067c37f645f7c62bfedafc799587b51ca601bde005d45855a41d42"
   ]
  }
 }
