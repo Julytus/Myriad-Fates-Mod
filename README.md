@@ -18,8 +18,8 @@ Mod chỉ thay đổi hình ảnh và giao diện. Chỉ số, sức chiến đ�
 
 | Tệp | Dùng cho | Bản |
 |---|---|---|
-| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Máy tính, đủ năm phần | 1.2.20 |
-| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Điện thoại, đủ năm phần | 1.2.20 |
+| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Máy tính, đủ năm phần | 1.2.21 |
+| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Điện thoại, đủ năm phần | 1.2.21 |
 
 **Báo lỗi, góp ý:** [bài viết về mod trên Discord](https://discord.com/channels/1558849526528221196/1585255954893512775).
 
@@ -29,10 +29,10 @@ Tệp cài chỉ khoảng 3 MB. Lần đầu bật, mod tải thêm hình rồi 
 
 | Hình tải thêm | Máy tính | Điện thoại | Tắt được |
 |---|---|---|---|
-| Khuôn mặt, tóc, áo | 108,9 MB | 63,9 MB | Không |
+| Khuôn mặt, tóc, áo | 110,1 MB | 64,6 MB | Không |
 | Hình trọn | 9,3 MB | 5,8 MB | Có |
 | Linh thú | 11,9 MB | 11,9 MB | Có |
-| **Tổng** | **130 MB** | **82 MB** | |
+| **Tổng** | **131 MB** | **82 MB** | |
 | Hình trọn bổ sung | thêm 25,3 MB | thêm 14,7 MB | Mặc định tắt |
 
 **Đang dùng các mod cũ?** Xem mục [Chuyển từ bốn mod cũ](#chuyển-từ-bốn-mod-cũ).
@@ -117,7 +117,7 @@ Mở ở **Nhân vật (phím K) → Tạo hình**. Chỉ đổi hình của nh�
 
 ### Ghép từng phần
 
-- Chọn mũ, kiểu tóc, tóc gáy, mắt, lông mày, miệng, mũi, khuôn mặt, đồ sau lưng, trang phục, trang sức, sẹo.
+- Chọn mũ, kiểu tóc, tóc gáy, mắt, lông mày, miệng, mũi, khuôn mặt, đồ sau lưng, trang phục, trang sức, sẹo. Nhân vật nữ có thêm mạng che mặt (từ bản 1.2.21).
 - Đổi màu áo với những bộ có nhiều màu.
 - Nâng hoặc hạ mắt, lông mày, mũi, miệng bằng thanh trượt.
 - Kéo lại gần để ngắm mặt. Xúc xắc rút ngẫu nhiên một bộ hợp với phái và tuổi.
@@ -281,7 +281,7 @@ Dùng chung được với mod đổi màu giao diện như Thiên Hạ Họa C�
 
 Gỡ mod thì mọi hình trở về tranh gốc của game, save vẫn chơi được.
 
-Hình đã tải nằm riêng trong máy (130 MB trên máy tính, 82 MB trên điện thoại, chưa kể Hình trọn bổ sung), nên dọn trước khi gỡ (từ bản 1.1.16):
+Hình đã tải nằm riêng trong máy (131 MB trên máy tính, 82 MB trên điện thoại, chưa kể Hình trọn bổ sung), nên dọn trước khi gỡ (từ bản 1.1.16):
 
 1. Trong tùy chọn của mod, bật **Xóa kho hình** rồi tải lại game.
 2. Khi game báo đã xóa kho hình, gỡ mod trong màn Mods.
@@ -299,6 +299,7 @@ Hình đã tải nằm riêng trong máy (130 MB trên máy tính, 82 MB trên �
 
 **Quỷ Cốc Dị Dung (bản gộp)**
 
+- **1.2.21:** thêm 4 mạng che mặt cho nữ, bay nhẹ theo gió, có ô riêng trong Tạo hình, và 3 bộ tóc nữ mới. Nữ tu gặp lần đầu từ bản này có thể mang chúng, nhiều nhất là phái ám sát và Hợp Hoan; người đã gặp giữ nguyên dung mạo. Lưới kinh mạch của mọi thể chất nay to hết khung: Kiếm cốt, Vạn Độc, Thiết cốt, Âm Hồn... hết bị thu nhỏ, Thú Tâm hết phải cuộn, bóng người ngồi đúng giữa đan điền. Lần cập nhật này tải thêm vài MB hình.
 - **1.2.20:** vẽ lại toàn bộ tóc nam nữ, 248 mảnh, nét rõ và hợp với khuôn mặt, trang phục đã vẽ lại; tai sói, sừng, trâm cài, đầu cạo cũng được vẽ lại. Kiểu tóc của từng người giữ nguyên. Lần cập nhật này tải lại phần hình có thay đổi: khoảng 30 MB trên máy tính. Giao diện như trên máy tính (thẻ nhân vật, cuộn giấy, tranh địa điểm) nay hiện từ cỡ 800×560 thay vì 1100×620, nên màn gập mở ra cầm ngang (Galaxy Z Fold) và máy tính bảng cũng dùng được; màn Tạo hình ở cỡ này vẫn giữ nút to, dễ chạm.
 - **1.2.19:** Địa điểm: tranh toàn cảnh nay hiện cả ở cửa sổ vừa, từ 1100×620 (trước đây phải từ 1280×700, nhỏ hơn là về bảng gốc); thu nhỏ cửa sổ thì nhà cửa không còn bị cắt hai bên. Thêm mục bật tắt Giao diện nhân vật Quỷ Cốc trong tùy chọn. Sửa lỗi truyền tống chọn trên bản đồ bị tranh địa điểm che mất bản đồ. Áo nữ mẫu 116 và hai bản màu của nó được vẽ lại, bỏ cành lá ở ngực.
 - **1.2.18:** Thiên kiêu kỳ ngộ: NPC chỉ còn mang các hình trọn chính, không mang hình của gói Hình trọn bổ sung hay Phong Lý Hi (tiên), người đã gặp đang mang các hình ấy trở về khuôn mặt ghép; tỉ lệ gặp giảm còn chưa tới một nửa. Nhân mạch: hình lớn không còn bị thu bé khi áo xòe rộng, thẻ nhân vật không bị cắt mép ở cửa sổ rộng 1500 tới 1600.

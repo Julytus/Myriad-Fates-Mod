@@ -18,8 +18,8 @@ The mod changes only the art and the interface. Stats, combat strength, cultivat
 
 | File | For | Version |
 |---|---|---|
-| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Desktop, all five parts | 1.2.20 |
-| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Phone, all five parts | 1.2.20 |
+| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Desktop, all five parts | 1.2.21 |
+| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Phone, all five parts | 1.2.21 |
 
 **Bug reports and feedback:** [the mod's post on Discord](https://discord.com/channels/1558849526528221196/1585255954893512775).
 
@@ -29,10 +29,10 @@ The install file is only about 3 MB. On first use the mod downloads its art and 
 
 | Downloaded art | Desktop | Phone | Can be turned off |
 |---|---|---|---|
-| Faces, hair and outfits | 108.9 MB | 63.9 MB | No |
+| Faces, hair and outfits | 110.1 MB | 64.6 MB | No |
 | Full art | 9.3 MB | 5.8 MB | Yes |
 | Spirit beasts | 11.9 MB | 11.9 MB | Yes |
-| **Total** | **130 MB** | **82 MB** | |
+| **Total** | **131 MB** | **82 MB** | |
 | Extra full art | 25.3 MB more | 14.7 MB more | Off by default |
 
 **Already using the older mods?** See [Moving from the four older mods](#moving-from-the-four-older-mods).
@@ -119,7 +119,7 @@ Open it from **Character (K) → Appearance**. It changes only the character you
 
 ### Build your own look
 
-- Choose a hat, hairstyle, back hair, eyes, brows, mouth, nose, face, back item, outfit, jewelry and scar.
+- Choose a hat, hairstyle, back hair, eyes, brows, mouth, nose, face, back item, outfit, jewelry and scar. Women can also wear a veil (from 1.2.21).
 - Change the color of outfits that come in several colors.
 - Move the eyes, brows, nose and mouth up or down with sliders.
 - Zoom in on the face. The dice draws a random look that suits your path and age.
@@ -283,7 +283,7 @@ This mod works alongside mods that recolor the interface, such as Thiên Hạ H�
 
 All art goes back to the game's original, and your saves still work.
 
-The downloaded pictures are stored separately (130 MB on desktop, 82 MB on phones, not counting Extra full art), so clean up first (from 1.1.16):
+The downloaded pictures are stored separately (131 MB on desktop, 82 MB on phones, not counting Extra full art), so clean up first (from 1.1.16):
 
 1. In the mod's options, turn on **Delete pictures**, then reload the game.
 2. When the game says the pictures have been deleted, remove the mod on the Mods screen.
@@ -301,6 +301,7 @@ The downloaded pictures are stored separately (130 MB on desktop, 82 MB on phone
 
 **Guigu Visuals (merged mod)**
 
+- **1.2.21:** 4 new veils for women that sway in the wind, with their own slot in Character Appearance, and 3 new women's hairstyles. Women you first meet from this version on may wear them, most often in assassin sects and the Joyous Union sect; people you already know keep their look. Every physique's meridian grid now fills the panel: Sword Bones and several others are no longer shrunk, one that needed scrolling now fits, and the seated figure lines up with the dantian. This update downloads a few MB of new art.
 - **1.2.20:** all male and female hair redrawn, 248 pieces, with clean lines that match the redrawn faces and outfits; wolf ears, horns, hairpins and shaved heads are redrawn too. Everyone keeps their own hairstyle. This update downloads the changed art again: about 30 MB on desktop. The desktop-style UI (character card, scroll screens, place scenes) now starts at 800×560 instead of 1100×620, so unfolded foldables held in landscape (Galaxy Z Fold) and tablets get it too; the Appearance screen keeps its large, touch-friendly buttons at these sizes.
 - **1.2.19:** Places: the full scene now also shows in medium windows, from 1100×620 (it used to need 1280×700, smaller ones fell back to the original panel); buildings are no longer cut off at the sides after shrinking the window. New option to turn the Guigu-style player UI on or off. Fixed the place scene hiding the map when picking a teleport destination. Women's outfit 116 and its two color variants are redrawn, without the leaf branch on the chest.
 - **1.2.18:** Rare prodigies: NPCs now wear only the main full-art pictures, never the extra full art pack or Phong Lý Hi (immortal); people you already met with those pictures go back to a composed face; prodigies appear less than half as often. Connections: the large figure no longer shrinks when the outfit is wide, and cards are no longer cut off in windows 1500 to 1600 wide.
