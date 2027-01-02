@@ -177,5 +177,37 @@
  "DA": {
   "0": "(Thổi nốt phần của cô)",
   "1": "Để ta thay dây cho tỷ."
- }
+ },
+ "DD": {},
+ "BV": {},
+ "DH": {},
+ "BVS.noi_that": {
+  "0": "Miếng ngọc của tỷ.",
+  "1": "Ta không biết."
+ },
+ "BVS": {
+  "0": "(Ôm lấy cô)",
+  "1": "Tỷ có giận người không?"
+ },
+ "XA": {
+  "0": "Phải.",
+  "1": "(Không nói được gì)"
+ },
+ "BB": {
+  "0": "Sư phụ xin ta giữ kín.",
+  "1": "Ta xin lỗi tỷ."
+ },
+ "BMN": {
+  "0": "Có.",
+  "1": "Tỷ ở đâu, ta tìm tới đó.",
+  "2": "Tìm tới khi nào thấy mới thôi."
+ },
+ "BT": {
+  "0": "Tỷ ấy tự đoán ra.",
+  "1": "Người nên tự nói với tỷ ấy."
+ },
+ "CGD": {},
+ "TDH": {},
+ "CCH": {},
+ "BTT": {}
 }
