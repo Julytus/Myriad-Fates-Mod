@@ -14,7 +14,7 @@
 //   hoi: [{ chu, roi }] nút chọn; chữ đặt trong ngoặc tròn là hành động, không phải lời nói
 //   tranh kèm hoi: thẻ có nhiều nút thay cho nut, không ghi vào xong. lai: 1 là nói xong thì về lại thẻ, nút ấy biến mất. ghi: 1 ở thẻ: đây là lượt chọn chính, có ghi vào xong
 //   người nói 'dm': đồng môn, người trẻ nhất đang ở tông của người chơi (mod tự chọn), KHÔNG có giọng: chỉ nhân vật chính có giọng (người dùng chốt 25/12/2026)
-//   người nói 'qs': quản sự, người lớn tuổi nhất tông ngoài cốt truyện; 'hau': người hầu, 'tre': đứa trẻ, chỉ nghe tiếng, không hiện hình; cũng không có giọng
+//   người nói 'qs': quản sự, người lớn tuổi nhất tông ngoài cốt truyện; 'hau': người hầu, 'tre': đứa trẻ, 'ol': ông lão, chỉ nghe tiếng, không hiện hình; cũng không có giọng
 //   ma: mã của nút, là số được ghi vào kiếp của người chơi. ĐÃ PHÁT HÀNH THÌ KHÔNG ĐỔI, KHÔNG DÙNG LẠI, KHÔNG BỎ; đổi chữ hay đổi thứ tự nút thì được, nút mới lấy số chưa dùng (kich_ban/kiem_ma.mjs so với kich_ban/nut_da_phat.json)
 //   phu: 1 ở bước có hoi: lượt chọn phụ, không ghi vào xong (xong chỉ giữ nút của lượt chọn chính). nho: tên của lượt chọn phụ, ghi vào phu của kiếp; thẻ có nhiều nút mà không có ghi cũng phải có nho
 //   Chèn cảnh vào giữa mạch: người đã qua một cảnh đứng sau nó thì tự bỏ qua (ma/tien_trinh.js, daQua)
@@ -22,6 +22,7 @@
 //   {cong_phap} trong câu: tên công pháp Khuynh Thành tặng (ma/tang.js)
 //   qua: đặt ở sự kiện, Khuynh Thành cho gì khi ghi nút: 'tu_vi', 'dan' (đan tăng tu vi), 'dot_pha' (đan đột phá cảnh giới kế), 'linh_thach' ({linh_thach} là số viên); ghi vào qua của kiếp, mỗi cảnh một lần. {qua}, {duoc}, {bu}: lời theo món thật đã nhận (ma/hop.js)
 //   neu: [sự kiện, nút]: bước chỉ hiện khi ở sự kiện ấy đã chọn đúng nút đó; đặt ở cả sự kiện thì không thỏa là bỏ qua, sự kiện sau nối thẳng vào cái đứng trước nó
+//   hai_doi: 1 hoặc 0: bước (hoặc cả sự kiện, chỉ nhận 1) chỉ có khi đã, hoặc chưa, nói dối Tuyết Dao hai lần: giấu cô ở Ấm trà đóng băng rồi lại bảo không biết ở Ba viên sỏi · khong_hoi: ở sự kiện có ngả không gặp lượt chọn chính: mã ghi vào xong cho ngả ấy
 //   lua: 'kt' hoặc 'td' ở nút: chọn nút này là đã lừa người ấy; các chương sau tính lại từ xong, không ghi cờ riêng
 //   an: 1: chỉ nghe tiếng người ấy, không thấy người; đặt ở cả sự kiện, hoặc ở từng bước (cả bước ta và hoi)
 //   an_dong: 1 ở sự kiện: như an, nhưng chỉ trong những ngày Tuyết Dao đóng cửa (từ 2.2 tới DC2)
@@ -37,8 +38,9 @@ import chuong5 from './chuong_5.js';
 import kiNiem from './ki_niem.js';
 import biMat from './bi_mat.js';
 import kiNiem2 from './ki_niem_2.js';
+import baVienSoi from './ba_vien_soi.js';
 import thamHoi from './tham_hoi.js';
 import thamTuyetDao from './tham_tuyet_dao.js';
 
-export const TRUYEN = { ...chuong1, ...chuong2, ...chuong3, ...chuong4, ...chuong5, ...kiNiem, ...biMat, ...kiNiem2, ...thamTuyetDao, ...thamHoi };
+export const TRUYEN = { ...chuong1, ...chuong2, ...chuong3, ...chuong4, ...chuong5, ...kiNiem, ...biMat, ...kiNiem2, ...baVienSoi, ...thamTuyetDao, ...thamHoi };
 export { DUOI, DUOI_CANH_GIOI } from './tham_tuyet_dao.js';

@@ -173,3 +173,9 @@ Nằm giữa `TD6` và Lời khẩn cầu, mã ở `truyen/ki_niem.js`. Số th�
 - Kẻ thù là NPC thật, mod không đổi gì ở người ấy, nên lời không kể là chết hay tàn phế.
 - `hoi_kt0` (núi lọ đan) đã bỏ theo lời Julytus 27/12/2026, tranh gốc còn ở `nguon/gemini/gt_kt_hoi2*`, giọng ở `giong_mau/tieng_bo/`.
 - 12 tranh `gt_*` vẽ riêng (Julytus duyệt 27/12/2026, không dùng ảnh cũ), prompt ở `prompt_ghe_tham.md`, dựng bằng `tranh_kn.py`; 5 cảnh `hoi_td2`, `hoi_kt2`, `thu_td1`, `thu_kt1`, `ve_td1` không có tranh. Chơi thử: `choi_thu/ghe_tham.bat` (nút ◀ ▶ đi qua đủ 17 cảnh). Thử: `bash kich_ban/chay.sh ngau`; các bài khác được `chay.sh` tắt phần này bằng `song_nguyet:tat_ngau`.
+
+## Mạch Ba viên sỏi (Julytus bảo đưa vào mod 02/01/2027, bản 0.6.0)
+
+- 13 cảnh ở `truyen/ba_vien_soi.js`: DD BV DH BVS (XA BB chỉ khi nói dối hai lần) BMN BT CGD TDH CCH BTT. Truyện dừng ở Báo tin, đoạn sau Julytus đang viết.
+- Từ `BMN` Tuyết Dao mất tích (`matTich` ở `ma/tien_trinh.js`): cô không ghé thăm, không ai ghen, Khuynh Thành chỉ ghé lại sau `BTT`, tông bị diệt thì không mở `DT`. **Viết cảnh tìm thấy cô thì phải sửa `matTich`.**
+- Nói dối hai lần: `AT` nút 1 rồi `BVS.noi_that` nút 1. Ngả ấy không có lượt ôm cô, `xong.BVS` ghi 2.

@@ -10,6 +10,7 @@
 | `main.js` | Chỉ nối mod vào game (boot, ready, vá, sự kiện của game) |
 | `truyen/index.js` | Gộp các chương. **Đầu tệp ghi cách viết một bước** (noi, ta, tranh, hoi, nghi, neu...) |
 | `truyen/chuong_<n>.js` | Cốt truyện, mỗi chương một tệp |
+| `truyen/ba_vien_soi.js` | Mạch Ba viên sỏi, từ Đi dạo tới Báo tin. Tranh: `cong_cu_song_nguyet/tranh_bvs.py`. Bài thử: `ba_vien_soi.mjs` |
 | `truyen/tham_tuyet_dao.js` | Cửa khóa, bị đuổi khi tới thăm lúc cô không có chuyện |
 | `truyen/tham_hoi.js` | Ghé thăm bất ngờ: hỏi thăm, trả thù, đòi nợ về, ghen (17 cảnh) |
 | `truyen/tieng_anh.js` | Bản tiếng Anh của mọi câu; thêm hay sửa câu thì sửa cả ở đây |

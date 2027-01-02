@@ -23,7 +23,7 @@ export function dien(goc) {
   return cau.replace(/\{(\w+)\}/g, (_, k) => bien[k] ?? '');
 }
 /** Đồng môn góp chuyện: người trẻ nhất đang ở tông của người chơi, không phải người của cốt truyện hay đối thủ. */
-const KHACH = { dm: { chuc: 'Đồng môn', tim: () => dongMon() }, qs: { chuc: 'Quản sự', tim: () => dongMon(true) }, hau: { chuc: 'Người hầu', tim: () => undefined /* chỉ nghe tiếng: đệ tử nào đứng ra cũng ăn mặc quá sang */ }, tre: { chuc: 'Đứa trẻ', tim: () => undefined } }; // người phụ, không có giọng
+const KHACH = { dm: { chuc: 'Đồng môn', tim: () => dongMon() }, qs: { chuc: 'Quản sự', tim: () => dongMon(true) }, hau: { chuc: 'Người hầu', tim: () => undefined /* chỉ nghe tiếng: đệ tử nào đứng ra cũng ăn mặc quá sang */ }, tre: { chuc: 'Đứa trẻ', tim: () => undefined }, ol: { chuc: 'Ông lão', tim: () => undefined } }; // người phụ, không có giọng
 /** gia: người lớn tuổi nhất, làm quản sự. */
 function dongMon(gia) {
   const r = kiep(), tong = tongTruyen(r), L = tt.src['core/character/npc_place'].npcLocation, c = tt.game.readCtx();

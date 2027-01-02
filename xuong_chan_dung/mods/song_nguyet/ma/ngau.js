@@ -3,14 +3,16 @@
 import { TRUYEN } from '../truyen/index.js';
 import { duLieu, giuThongBao, kiep, nguoi, tongCon, tt } from './chung.js';
 import { traoQua } from './tang.js';
-import { choTimLai, dangCho, diemThan } from './tien_trinh.js';
+import { choTimLai, dangCho, diemThan, matTich } from './tien_trinh.js';
 
 const THANG = 1 / 12, NGAY = 1 / 365;
 const TI_LE = { nhe: 0.2, nang: 0.5, thu: 0.5, ghen: 0.4 }, NGHI = { hoi: 5, ghen: 5, chung: 5, ve: 1, truyen: 10 * NGAY }; // tỉ lệ mỗi lần xét; số năm phải cách nhau. chung: giữa hai lần ghé bất kỳ, của bất kỳ ai (Julytus 30/12/2026: đi xa hay bế quan lâu xong thì cứ mỗi thành lại gặp một lần, vì trước đây chỉ cách một tháng); ve: chuyến đòi nợ đã hẹn; truyen: cách cảnh của cốt truyện vừa xem
 const NOI = ['tong_mon', 'thanh', 'tran', 'kinh_do']; // chỉ tìm tới ở nơi có người, không giữa rừng
 /** Người ấy lúc này có đi tìm người chơi được không. Tuyết Dao: trong những ngày đóng cửa thì không. Ghen thì phải thân hơn: sau Hai bước, sau hội ngộ. Khuynh Thành: từ lúc chia tay (CT) tới Câu để dành (CD) thì không, vì ở đó bà mới gặp lại bạn ("Hóa ra còn sống"). */
 const DI_DUOC = { td: (x, ghen) => x.TD6 !== undefined || (!ghen && x.TD2 !== undefined && x['2.1'] === undefined), kt: (x, ghen) => x.CD !== undefined || (!ghen && x.KT3 !== undefined && x.CT === undefined) };
-const aiDi = (r, d, ghen) => ['td', 'kt'].filter((k) => nguoi(k, r) && DI_DUOC[k](d.xong ?? {}, ghen));
+/** Tuyết Dao mất tích: cô không ghé nữa, không ai ghen; Khuynh Thành thì từ lúc ấy tới khi báo tin xong (BTT) mới ghé lại. */
+const vang = (k, x, ghen) => matTich(x) && (k === 'td' || ghen || x.BTT === undefined);
+const aiDi = (r, d, ghen) => ['td', 'kt'].filter((k) => nguoi(k, r) && !vang(k, d.xong ?? {}, ghen) && DI_DUOC[k](d.xong ?? {}, ghen));
 const oanMoi = (r) => (r.grudges ?? []).reduce((m, g) => Math.max(m, g.nam), -1), soCanh = (d) => Object.keys(d.xong ?? {}).length;
 const tat = () => !!localStorage.getItem('song_nguyet:tat_ngau'); // chỉ dùng khi thử các bài khác: khách ghé bất ngờ làm bài thử lạc
 

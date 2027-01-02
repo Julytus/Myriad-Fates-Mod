@@ -16,8 +16,12 @@ export function viecXa() {
   }
   return ra;
 }
+/** Tuyết Dao đang mất tích: từ cuối Múa kiếm dưới trăng tới khi truyện viết tới cảnh tìm thấy cô (chưa có). Lúc này tông bị diệt thì không có cảnh gặp lại cô. */
+export const matTich = (x = duLieu()?.xong) => x?.BMN !== undefined;
+/** Đã nói dối Tuyết Dao hai lần: giấu cô ở Ấm trà đóng băng, rồi lại bảo không biết ở Ba viên sỏi. */
+export const noiDoiHaiLan = (d = duLieu()) => d?.xong?.AT === 1 && !!d.phu?.['BVS.noi_that']?.includes(1);
 /** Tông vừa bị diệt, mọi người đã dời đi mà người chơi chưa tìm tới: gặp lại Tuyết Dao trước, mọi cảnh khác đợi sau. */
-export const choTimLai = () => !!duLieu()?.doi && !!nguoi('td');
+export const choTimLai = () => !!duLieu()?.doi && !!nguoi('td') && !matTich(duLieu()?.xong);
 /** Sự kiện kế tiếp của người này, mở bằng Trò chuyện: chưa qua, và sự kiện đứng trước đã xong. Khuynh Thành còn nợ quà thì đưa bù trước, trừ lúc đã chia tay mà chưa gặp lại (CT tới CD). */
 export const keTiep = (ai) => { const x = duLieu()?.xong ?? {}; if (choTimLai()) return ai === 'td' ? 'DT' : undefined; if (ai === 'kt' && (x.CT === undefined || x.CD !== undefined) && thieuQua(duLieu()).length) return 'BU'; return Object.keys(TRUYEN).find((k) => TRUYEN[k].ai === ai && TRUYEN[k].sau && x[k] === undefined && !boQuaSk(k) && x[sauCua(k)] !== undefined && duNghi(k) && duCanhGioi(k)); };
 /** Điểm thân với một người: cộng than của các nút đã chọn, tính lại từ xong (nút chính) và phu (nút phụ). truoc: chỉ cộng các cảnh đứng trước cảnh này. */
@@ -29,7 +33,7 @@ const duCanhGioi = (k) => { const { canh_gioi: cg = 0, tieu = 0 } = TRUYEN[k], n
 /** Đã qua một cảnh đứng sau cảnh này trong cùng mạch. Nhờ vậy bản mới chèn thêm cảnh vào giữa thì người đã đi quá không bị kéo ngược lại. */
 const daQua = (k) => Object.keys(duLieu()?.xong ?? {}).some((m) => { for (let s = TRUYEN[m]?.sau; s; s = TRUYEN[s]?.sau) if (s === k) return true; return false; });
 /** Sự kiện có điều kiện neu hoặc du_than mà kiếp này không thỏa: không bao giờ mở; sự kiện đứng sau nối vào cái đứng trước nó. */
-const boQuaSk = (k) => { const { neu } = TRUYEN[k], x = duLieu()?.xong ?? {}; if (x[k] === undefined && (!duThan(k) || daQua(k))) return true; return !!neu && x[neu[0]] !== undefined && x[neu[0]] !== neu[1]; }, sauCua = (k) => { let s = TRUYEN[k].sau; while (s && boQuaSk(s)) s = TRUYEN[s].sau; return s; };
+const boQuaSk = (k) => { const { neu } = TRUYEN[k], x = duLieu()?.xong ?? {}; if (x[k] === undefined && (!duThan(k) || daQua(k))) return true; if (TRUYEN[k].hai_doi && x.BVS !== undefined && !noiDoiHaiLan()) return true; return !!neu && x[neu[0]] !== undefined && x[neu[0]] !== neu[1]; }, sauCua = (k) => { let s = TRUYEN[k].sau; while (s && boQuaSk(s)) s = TRUYEN[s].sau; return s; };
 /** Đã đủ khoảng nghỉ kể từ sự kiện đứng trước. Xong từ trước khi có khoảng nghỉ thì coi như đủ. localStorage['song_nguyet:bo_cho']: bỏ chờ, chỉ dùng khi thử. */
 function duNghi(k) { const sau = sauCua(k); let { nghi = 0, sau: s } = TRUYEN[k]; for (; s !== sau; s = TRUYEN[s].sau) if (TRUYEN[s].du_than) nghi += TRUYEN[s].nghi; /* bỏ qua cảnh vì chưa đủ thân thì vẫn chờ cả phần của nó */ const luc = duLieu()?.luc?.[sau]; return !nghi || luc === undefined || kiep().nam >= luc + nghi - 1e-6 || !!localStorage.getItem('song_nguyet:bo_cho'); }
 /** [người, sự kiện] đang chờ người chơi ở bất cứ đâu, kể cả 1.1 đã đóng giữa chừng. */

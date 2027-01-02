@@ -4,7 +4,7 @@ export default async ({ chay, sleep, gui }) => {
   const chon = (n) => P === 1 ? 0 : P === 2 ? n - 1 : (hat = (hat * 1103515245 + 12345) % 2147483648, Math.floor(hat / 65536) % n);
   if (process.env.DT) await gui('Emulation.setDeviceMetricsOverride', { width: 390, height: 844, deviceScaleFactor: 2, mobile: true });
   const doi = async (f, ms = 12000) => { for (const h = Date.now() + ms; Date.now() < h; await sleep(50)) { const v = await chay(f).catch(() => 0); if (v) return v; } };
-  const T = await doi(() => window.songNguyet?.truyen && Object.fromEntries(Object.entries(window.songNguyet.truyen).filter(([, t]) => !t.lap).map(([k, t]) => [k, { ai: t.ai, sau: t.sau, nghi: t.nghi ?? 0, neu: t.neu, du: t.du_than ?? 0, nut: t.buoc.filter((b) => b.hoi).flatMap((b) => b.hoi.map((n) => [n.chu, n.than ?? 0])) }])));
+  const T = await doi(() => window.songNguyet?.truyen && Object.fromEntries(Object.entries(window.songNguyet.truyen).filter(([, t]) => !t.lap).map(([k, t]) => [k, { ai: t.ai, sau: t.sau, nghi: t.nghi ?? 0, neu: t.neu, hai: t.hai_doi, du: t.du_than ?? 0, nut: t.buoc.filter((b) => b.hoi).flatMap((b) => b.hoi.map((n) => [n.chu, n.than ?? 0])) }])));
   /** Đi hết cảnh đang mở. Trả về các nút đã bấm và những chỗ sai. */
   const di = async () => { const bam = [], sai = []; let so = 0; for (; so < 60; so++) {
     const x = await doi(() => { const h = document.querySelector('.sn-hop:not(.khuat)'); if (!h) return { het: 1 }; const t = [...h.querySelectorAll('.sn-tranh:not(.khuat)')].at(-1), gon = (e) => { const q = e.getBoundingClientRect(); return q.left >= 0 && q.right <= innerWidth && q.top >= 0 && q.bottom <= innerHeight; };
@@ -21,7 +21,7 @@ export default async ({ chay, sleep, gui }) => {
   await ghi('1.1');
   /** Đứng ngoài mọi nơi, cho trôi từng 3 ngày tới khi bản đồ có dấu; hai năm không có gì là kẹt. */
   const cho = () => chay(async () => { const S = window.songNguyet, g = window.tuTien.game; for (let n = 0; n < 250; n++) { g.act((c) => { c.run.nam += n ? 3 / 365 : 0; c.run.oNoi = null; return 'khong_tick'; }); const v = S.viecXa().map((x) => [x.slot, x.ten]); if (v.length) return v; if (n % 25 === 24) await new Promise((k) => setTimeout(k, 0)); } return []; });
-  for (let n = 0; n < 70; n++) {
+  for (let n = 0; n < 95; n++) {
     let v = await cho();
     if (!v.length) { kep.push(qua.at(-1)); if (cg === 2) break; const [c, t] = [[2, 0], [2, 3]][cg++]; await chay((c, t) => { window.tuTien.game.act((x) => { x.run.nhanVat.canhGioi = c; x.run.nhanVat.tieuCanhGioi = t; return 'khong_tick'; }); }, c, t); continue; }
     if (P >= 4 && P % 2 === 0 && v.length > 1) v = [...v.filter((x) => !/Tuyết Dao/.test(x[1])), ...v];
@@ -30,12 +30,12 @@ export default async ({ chay, sleep, gui }) => {
     const sk = bam && await doi(() => document.querySelector('.sn-hop:not(.khuat)')?.dataset.canh, 5000); if (!sk) { kiem('tới nơi có dấu thì có dòng để bấm', false, [qua.at(-1), v, bam]); break; }
     if (qua.includes(sk)) { kiem('không diễn lại cảnh cũ', false, [sk, qua]); break; } await ghi(sk);
   }
-  const d = await chay(() => { const { xong, luc } = window.tuTien.state().run.modData.song_nguyet; return { xong, luc }; });
+  const d = await chay(() => { const { xong, luc, phu } = window.tuTien.state().run.modData.song_nguyet; return { xong, luc, phu }; });
   const than = bamHet.filter(([sk]) => T[sk].ai === 'kt' && Object.keys(T).indexOf(sk) < Object.keys(T).indexOf('KT4')).reduce((t, [sk, b]) => t + (T[sk].nut.find(([c]) => c === b)?.[1] ?? 0), 0);
-  const can = Object.keys(T).filter((k) => k !== 'BU' && k !== 'DT' && (!T[k].neu || d.xong[T[k].neu[0]] === T[k].neu[1]) && (k !== 'KT4' || than >= T.KT4.du)), thieu = can.filter((k) => !qua.includes(k)), thua = qua.filter((k) => !can.includes(k));
+  const can = Object.keys(T).filter((k) => k !== 'BU' && k !== 'DT' && (!T[k].neu || d.xong[T[k].neu[0]] === T[k].neu[1]) && (!T[k].hai || (d.xong.AT === 1 && d.phu?.['BVS.noi_that']?.[0] === 1)) && (k !== 'KT4' || than >= T.KT4.du)), thieu = can.filter((k) => !qua.includes(k)), thua = qua.filter((k) => !can.includes(k));
   kiem(`đủ cảnh theo nút đã chọn: ${qua.length} cảnh`, !thieu.length && !thua.length /* BU chỉ dành cho kiếp cũ còn thiếu quà: kiếp mới mà thấy là sai */, { thieu, thua, than }); kiem('ghi vào kiếp đúng các cảnh đã qua', JSON.stringify(Object.keys(d.xong).sort()) === JSON.stringify([...qua].sort()), Object.keys(d.xong));
   const som = qua.filter((k) => { let s = T[k].sau, n = T[k].nghi; while (s && !qua.includes(s)) s = T[s].sau; return s && (qua.indexOf(s) > qua.indexOf(k) || d.luc[k] < d.luc[s] + n - 1e-6); }); kiem('đúng thứ tự, đủ ngày nghỉ', !som.length, som);
-  kiem('chỉ dừng ở ba chỗ: chờ Trúc Cơ, chờ Đại viên mãn, hết truyện', JSON.stringify(kep) === JSON.stringify(['1.1', T.TD5 && qua.indexOf('TD5') > qua.indexOf('CT') ? 'TD5' : 'CT', qua.at(-1)]) && qua.at(-1) === 'DA', kep);
+  kiem('chỉ dừng ở ba chỗ: chờ Trúc Cơ, chờ Đại viên mãn, hết truyện', JSON.stringify(kep) === JSON.stringify(['1.1', T.TD5 && qua.indexOf('TD5') > qua.indexOf('CT') ? 'TD5' : 'CT', qua.at(-1)]) && qua.at(-1) === 'BTT', kep);
   const g = await chay(() => ({ loi: window.tuTien.state().error ?? null, dev: window.tuTien.state().run.devUsed ?? null })); kiem('không lỗi, không cờ Dev', !g.loi && !g.dev, g);
   console.log('mạch:', qua.join(' '), '| nút:', JSON.stringify(d.xong), '| số năm:', (d.luc[qua.at(-1)] - d.luc['1.1']).toFixed(1)); console.log(hong ? `HỎNG ${hong}` : 'TẤT CẢ ĐẠT');
 };

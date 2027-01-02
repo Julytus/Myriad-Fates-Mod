@@ -2,7 +2,7 @@
 
 [Tiếng Việt](README.md) | **English**
 
-A voiced story mod for *Myriad Fates* (Vạn Kiếp Tu Tiên) by **Julytus**. Version **0.5.3**: 43 scenes and surprise visits, with more to come. The dialogue follows the game's language: Vietnamese, or English for every other language. The voices are in Chinese.
+A voiced story mod for *Myriad Fates* (Vạn Kiếp Tu Tiên) by **Julytus**. Version **0.6.0**: 56 scenes and surprise visits, with more to come. The dialogue follows the game's language: Vietnamese, or English for every other language. The voices are in Chinese.
 
 Two women were born with a freezing body. Twenty years ago a whole city died in one night, and both of them are tied to it.
 
@@ -68,7 +68,7 @@ Voice, voice volume (45% by default, multiplied by the game's effects volume), a
 
 ## Tested
 
-Tested on the 30 Dec 2026 build, alone and with Guigu Visuals 1.1.14, at desktop and phone sizes. Not tested on a real iPhone.
+Tested on the 2 Jan 2027 build, alone and with Guigu Visuals 1.2.21, at desktop and phone sizes. Not tested on a real iPhone.
 
 ## Credits
 
@@ -76,6 +76,7 @@ Character art and most pictures come from *Tale of Immortal* (鬼谷八荒) and 
 
 ## History
 
+- **0.6.0:** thirteen new scenes, the Three Pebbles arc: Xueyao pieces together what happened years ago and then disappears, and Qingcheng learns everything. What you told Xueyao over the frozen tea now has consequences. The reunion scene after a sect falls is now voiced.
 - **0.5.3:** the three story characters now live only in the story: no sect posts or rivalries, no friendships, secret realms or prodigy ranking; you meet them through the At Hand list and the "!" on the map, no longer by clicking them to Chat or give gifts. If their sect is destroyed they move elsewhere and the story goes on, with a new reunion scene. Existing lives are converted automatically.
 - **0.5.2:** Xueyao and Qingcheng no longer turn up in every city after a long journey or seclusion: visits are at least five years apart (one year when returning from settling a score); fight buttons are hidden for the three story characters, who no longer contest your finds, become your enemies or chase you, and lives already being chased are fixed.
 - **0.5.1:** the whole story and all mod text are now available in English and follow the game's language.

@@ -1,11 +1,11 @@
 {
- "ban": "0.5.3",
- "vi": "Ba nhân vật chỉ còn sống trong cốt truyện, không dính vào tông môn, kết giao hay bí cảnh. Gặp họ qua cột Trước mắt và dấu \"!\". Tông của họ bị diệt thì họ dời đi, truyện vẫn chạy tiếp.",
- "en": "The three story characters now live only in the story, outside sects, bonds and secret realms. Meet them via At Hand and the \"!\". If their sect falls, they move and the story goes on.",
+ "ban": "0.6.0",
+ "vi": "Mười ba sự kiện mới: Tuyết Dao tự lần ra chuyện năm xưa rồi mất tích, Khuynh Thành biết hết mọi chuyện. Lời bạn từng nói với Tuyết Dao ở Ấm trà đóng băng giờ có hậu quả.",
+ "en": "Thirteen new scenes: Xueyao uncovers what happened years ago, then disappears, and Qingcheng learns everything. What you told Xueyao over the frozen tea now has consequences.",
  "goi": {
   "song_nguyet.zip": [
-   7834996,
-   "43e1e1f9cacccb751dfe266ed2046d6c981d9de18ca9e63ad87fced3224edd0b"
+   9362627,
+   "12d7b3663c318a030c6ab19e3112fc89c000f97885f28a107f9e046d68da971d"
   ]
  }
 }

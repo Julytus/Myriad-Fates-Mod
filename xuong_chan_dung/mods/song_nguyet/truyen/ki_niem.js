@@ -157,7 +157,7 @@ export default {
     ten: 'Nơi ở mới', ai: 'td', an_dong: 1,
     buoc: [
       { tranh: 'td4', ke: 'Tông cũ đã thành tro. Bạn tìm mấy ngày mới thấy họ ở đây.', nut: 'Lại gần' },
-      { noi: ['td', 'Còn sống là được. Chỗ ở thì đâu cũng vậy.'] },
+      { noi: ['td', 'Còn sống là được. Chỗ ở thì đâu cũng vậy.', 'td_dt'], zh: '活着就好。住在哪里，都一样。' },
     ],
   },
   BU: { // đưa bù quà cho kiếp đã qua các cảnh có quà từ trước 0.4.1 (Julytus chốt 27/12/2026). Không có sau: keTiep tự gọi khi còn thiếu (thieuQua)
