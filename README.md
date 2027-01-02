@@ -18,8 +18,8 @@ Mod chỉ thay đổi hình ảnh và giao diện. Chỉ số, sức chiến đ�
 
 | Tệp | Dùng cho | Bản |
 |---|---|---|
-| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Máy tính, đủ năm phần | 1.2.21 |
-| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Điện thoại, đủ năm phần | 1.2.21 |
+| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Máy tính, đủ năm phần | 1.2.22 |
+| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Điện thoại, đủ năm phần | 1.2.22 |
 
 **Báo lỗi, góp ý:** [bài viết về mod trên Discord](https://discord.com/channels/1558849526528221196/1585255954893512775).
 
@@ -299,6 +299,7 @@ Hình đã tải nằm riêng trong máy (131 MB trên máy tính, 82 MB trên �
 
 **Quỷ Cốc Dị Dung (bản gộp)**
 
+- **1.2.22:** hợp với game 0.3.7e. Khi chọn nền Tối của game, chữ trong màn Nhân vật, Ngự linh và mọi kiểu khung đọc rõ, mặt nhân vật trên điện thoại không còn bị cháy trắng. Nút Nhận và chỉ đường không còn mất khi tải lại game lúc đang mở bảng treo thưởng. Cửa sổ nhỏ: gợi ý dài không còn lấn chỗ nhà cửa. Không phải tải thêm hình.
 - **1.2.21:** thêm 4 mạng che mặt cho nữ, bay nhẹ theo gió, có ô riêng trong Tạo hình, và 3 bộ tóc nữ mới. Nữ tu gặp lần đầu từ bản này có thể mang chúng, nhiều nhất là phái ám sát và Hợp Hoan; người đã gặp giữ nguyên dung mạo. Lưới kinh mạch của mọi thể chất nay to hết khung: Kiếm cốt, Vạn Độc, Thiết cốt, Âm Hồn... hết bị thu nhỏ, Thú Tâm hết phải cuộn, bóng người ngồi đúng giữa đan điền. Lần cập nhật này tải thêm vài MB hình.
 - **1.2.20:** vẽ lại toàn bộ tóc nam nữ, 248 mảnh, nét rõ và hợp với khuôn mặt, trang phục đã vẽ lại; tai sói, sừng, trâm cài, đầu cạo cũng được vẽ lại. Kiểu tóc của từng người giữ nguyên. Lần cập nhật này tải lại phần hình có thay đổi: khoảng 30 MB trên máy tính. Giao diện như trên máy tính (thẻ nhân vật, cuộn giấy, tranh địa điểm) nay hiện từ cỡ 800×560 thay vì 1100×620, nên màn gập mở ra cầm ngang (Galaxy Z Fold) và máy tính bảng cũng dùng được; màn Tạo hình ở cỡ này vẫn giữ nút to, dễ chạm.
 - **1.2.19:** Địa điểm: tranh toàn cảnh nay hiện cả ở cửa sổ vừa, từ 1100×620 (trước đây phải từ 1280×700, nhỏ hơn là về bảng gốc); thu nhỏ cửa sổ thì nhà cửa không còn bị cắt hai bên. Thêm mục bật tắt Giao diện nhân vật Quỷ Cốc trong tùy chọn. Sửa lỗi truyền tống chọn trên bản đồ bị tranh địa điểm che mất bản đồ. Áo nữ mẫu 116 và hai bản màu của nó được vẽ lại, bỏ cành lá ở ngực.

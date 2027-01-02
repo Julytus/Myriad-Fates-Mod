@@ -1,15 +1,15 @@
 {
- "ban": "1.2.21",
- "vi": "Thêm 4 mạng che mặt cho nữ, có ô riêng trong Tạo hình; Thêm 3 bộ tóc nữ mới; Kinh mạch: mọi thể chất nay hiện lưới to, trọn khung, Kiếm cốt hết bị thu nhỏ; Người đã gặp giữ nguyên dung mạo",
- "en": "4 new veils for women, with a slot in Appearance; 3 new women's hairstyles; Meridians: every physique's grid now fills the panel, Sword Bones no longer shrinks; People you know keep their look",
+ "ban": "1.2.22",
+ "vi": "Nền Tối của game: chữ trong màn Nhân vật, Ngự linh và mọi kiểu khung nay đọc rõ; Nút Nhận và chỉ đường không còn mất khi tải lại game; Cửa sổ nhỏ: gợi ý dài không còn lấn chỗ nhà cửa",
+ "en": "Dark background: text in Character, Spirit Beasts and every frame style is readable; The accept-and-guide button survives a reload; Small windows: long tips no longer crowd out buildings",
  "goi": {
   "chan_dung.zip": [
-   3738470,
-   "9ad279c169d26262c04b9dae21fa98c87f170b9000c9987553433ee48f4a4c8c"
+   3741520,
+   "3dba632458ab9e00006571c14227e4119c4dedde385990a22ef2cd6654e1b3e8"
   ],
   "chan_dung-dien_thoai.zip": [
-   3736905,
-   "75e6718a4f38f06cf24da24eed495bb4150608ff63a3d0066bb6e0933ba93931"
+   3739955,
+   "6dbcde10460e86a1e1e6a0443273bb5398b3e0eba92b5c14a71ed4c86cfbb1c8"
   ]
  }
 }
