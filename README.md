@@ -18,8 +18,8 @@ Mod chỉ thay đổi hình ảnh và giao diện. Chỉ số, sức chiến đ�
 
 | Tệp | Dùng cho | Bản |
 |---|---|---|
-| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Máy tính, đủ năm phần | 1.2.24 |
-| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Điện thoại, đủ năm phần | 1.2.24 |
+| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Máy tính, đủ năm phần | 1.2.25 |
+| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Điện thoại, đủ năm phần | 1.2.25 |
 
 **Báo lỗi, góp ý:** [bài viết về mod trên Discord](https://discord.com/channels/1558849526528221196/1585255954893512775).
 
@@ -83,7 +83,7 @@ Tệp cài chỉ khoảng 3 MB. Lần đầu bật, mod tải thêm hình rồi 
 
 ![Khuôn mặt trên bản đồ](anh/mat_ban_do.jpg)
 
-**Bản đồ thế giới vẽ lại** (từ bản 1.2.23): chọn nền **Quỷ Cốc** (sơn thủy mực nhạt, mặc định), **Vẽ tay** (màu tươi) hoặc bản gốc của game trong bảng Cài đặt. Mỗi loại nơi có một hình riêng; viền màu dưới chân hình là mức nguy hiểm: xanh, vàng, đỏ, tím. Mỗi máy chỉ tải nền đang chọn. Từ bản 1.2.24 có thanh chỉnh nền bản đồ đậm hay nhạt (50% đến 160%), đổi ngay khi kéo.
+**Bản đồ thế giới vẽ lại** (từ bản 1.2.23): chọn nền **Quỷ Cốc** (sơn thủy mực nhạt, mặc định), **Vẽ tay** (màu tươi) hoặc bản gốc của game trong bảng Cài đặt. Mỗi loại nơi có một hình riêng; viền màu dưới chân hình là mức nguy hiểm: xanh, vàng, đỏ, tím. Mỗi máy chỉ tải nền đang chọn. Từ bản 1.2.24 có thanh chỉnh nền bản đồ đậm hay nhạt (50% đến 160%), đổi ngay khi kéo. Nơi đang có kỳ ngộ, trận đánh hay hàng quán mang thêm dấu tròn ở góc hình; từ bản 1.2.25 chỉnh được cỡ và độ rõ của dấu.
 
 ![Bản đồ thế giới nền Quỷ Cốc](anh/ban_do_quy_coc.jpg)
 
@@ -307,6 +307,7 @@ Hình đã tải nằm riêng trong máy (131 MB trên máy tính, 82 MB trên �
 
 **Quỷ Cốc Dị Dung (bản gộp)**
 
+- **1.2.25:** dấu tròn báo kỳ ngộ (dấu ?, kiếm, hàng quán...) trở lại trên bản đồ, có thanh chỉnh cỡ và độ rõ trong bảng Cài đặt. Thêm lối vào đổi mặt, tóc, trang phục trong Cài đặt, mục Nhân vật, hình đang tải thì báo rõ. Nút Tán công bị khóa vì đang dở việc khác thì ghi lý do ngay dưới nút.
 - **1.2.24:** thêm thanh chỉnh độ đậm nhạt của nền bản đồ thế giới và bí cảnh trong bảng Cài đặt, mục Bản đồ. Kéo là đổi ngay, hình địa điểm và tên giữ nguyên.
 - **1.2.23:** bản đồ thế giới vẽ lại với hai nền Quỷ Cốc và Vẽ tay, mỗi loại nơi một hình, viền màu dưới chân hình báo mức nguy hiểm. Ở nền Quỷ Cốc, bản đồ các bí cảnh cũng vẽ lại núi, cây và cảnh lớn. Mọi tùy chọn dời vào bảng Cài đặt (màn Nhân vật, phím K), có hình xem trước, chỗ dọn dung lượng và trang Ủng hộ. Lần cập nhật này tải thêm hình nền bản đồ đang chọn.
 - **1.2.22:** hợp với game 0.3.7e. Khi chọn nền Tối của game, chữ trong màn Nhân vật, Ngự linh và mọi kiểu khung đọc rõ, mặt nhân vật trên điện thoại không còn bị cháy trắng. Nút Nhận và chỉ đường không còn mất khi tải lại game lúc đang mở bảng treo thưởng. Cửa sổ nhỏ: gợi ý dài không còn lấn chỗ nhà cửa. Không phải tải thêm hình.

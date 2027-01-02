@@ -18,8 +18,8 @@ The mod changes only the art and the interface. Stats, combat strength, cultivat
 
 | File | For | Version |
 |---|---|---|
-| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Desktop, all five parts | 1.2.24 |
-| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Phone, all five parts | 1.2.24 |
+| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Desktop, all five parts | 1.2.25 |
+| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Phone, all five parts | 1.2.25 |
 
 **Bug reports and feedback:** [the mod's post on Discord](https://discord.com/channels/1558849526528221196/1585255954893512775).
 
@@ -85,7 +85,7 @@ The **character corner on the map** sits at the bottom left and has a portrait r
 
 ![Portrait on the map](anh/mat_ban_do.jpg)
 
-**Repainted world map** (since 1.2.23): pick **Guigu ink** (pale ink landscape, the default), **Hand-painted** (rich colour) or the game's original in Settings. Each kind of place has its own picture; the coloured rim under it shows the danger: green, yellow, red, purple. Only the map you pick is downloaded. Since 1.2.24 a slider makes the map background stronger or fainter (50% to 160%), and the change shows at once.
+**Repainted world map** (since 1.2.23): pick **Guigu ink** (pale ink landscape, the default), **Hand-painted** (rich colour) or the game's original in Settings. Each kind of place has its own picture; the coloured rim under it shows the danger: green, yellow, red, purple. Only the map you pick is downloaded. Since 1.2.24 a slider makes the map background stronger or fainter (50% to 160%), and the change shows at once. A place with an event, a fight or a shop carries a round mark on its picture; since 1.2.25 you can set the size and visibility of that mark.
 
 ![World map in Guigu ink](anh/ban_do_quy_coc.jpg)
 
@@ -309,6 +309,7 @@ The downloaded pictures are stored separately (131 MB on desktop, 82 MB on phone
 
 **Guigu Visuals (merged mod)**
 
+- **1.2.25:** the round event marks (?, swords, shop...) are back on the map, with size and visibility sliders in Settings. Settings, Characters tab, now opens the face, hair and outfit editor and says so while pictures are still downloading. When Disperse Cultivation is locked because something else is going on, the reason is shown under the button.
 - **1.2.24:** a slider for how strong or faint the world and secret realm map backgrounds look, in Settings, Map tab. It applies at once; place pictures and names stay the same.
 - **1.2.23:** repainted world map in two styles, Guigu ink and Hand-painted, with a picture for each kind of place and a coloured rim that shows its danger. With Guigu ink, the mountains, trees and landmarks of secret realms are repainted too. All options moved to the Settings panel (Character screen, K key), with previews, storage cleanup and a Support page. This update downloads the map background you use.
 - **1.2.22:** updated for game 0.3.7e. With the game's Dark background, text in the Character and Spirit Beasts screens and in every frame style is readable, and the portrait on phones is no longer washed out. The accept-and-guide button no longer disappears when you reload with the bounty board open. Small windows: long tips no longer crowd out buildings. No extra art to download.

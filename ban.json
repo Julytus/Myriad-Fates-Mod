@@ -1,15 +1,15 @@
 {
- "ban": "1.2.24",
- "vi": "Chỉnh được độ đậm nhạt của bản đồ: màn Nhân vật (K), nút Cài đặt, mục Bản đồ; Kéo là đổi ngay, có cả bản đồ bí cảnh, không cần tải lại game",
- "en": "Map strength slider: Character screen (K), Settings, Map tab; Changes show at once, in secret realms too, no reload needed",
+ "ban": "1.2.25",
+ "vi": "Dấu ? báo kỳ ngộ đã trở lại trên bản đồ, chỉnh to nhỏ, mờ rõ trong Cài đặt; Đổi mặt, trang phục: có lối vào ngay trong Cài đặt, mục Nhân vật; Tán công bị khóa thì ghi rõ lý do",
+ "en": "Event marks (?) are back on the map, with size and visibility sliders in Settings; Change face and outfit from Settings, Characters tab; A locked Disperse button now says why",
  "goi": {
   "chan_dung.zip": [
-   8310699,
-   "f4a48320c85c0987cb87abd1d85bb478600f2d27f27f8a16c094f8dbeea895b4"
+   8313393,
+   "cf8dbb9a5de5aa111fb7fa22ea61594063e3ac076afd4658b41e32fd0d9363e3"
   ],
   "chan_dung-dien_thoai.zip": [
-   8309133,
-   "bab4c1c64191b6296620507aace962e42803bad003afee11c95a12a9f8fd6fe5"
+   8311827,
+   "288279f27d85d3275f81146f3df3e94abb73e4a50454f300c858af69faf92314"
   ]
  }
 }
