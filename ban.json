@@ -1,15 +1,15 @@
 {
- "ban": "1.2.22",
- "vi": "Nền Tối của game: chữ trong màn Nhân vật, Ngự linh và mọi kiểu khung nay đọc rõ; Nút Nhận và chỉ đường không còn mất khi tải lại game; Cửa sổ nhỏ: gợi ý dài không còn lấn chỗ nhà cửa",
- "en": "Dark background: text in Character, Spirit Beasts and every frame style is readable; The accept-and-guide button survives a reload; Small windows: long tips no longer crowd out buildings",
+ "ban": "1.2.23",
+ "vi": "Bản đồ thế giới vẽ lại: chọn nền Vẽ tay hoặc Quỷ Cốc, mỗi loại nơi một hình nổi khối; Viền màu dưới chân hình báo mức nguy hiểm; Mọi tùy chọn dời vào bảng Cài đặt: màn Nhân vật (K), nút Cài đặt",
+ "en": "Repainted world map: Hand-painted or Guigu ink, with a 3D picture for each kind of place; The rim under each place shows its danger; All options now live in Settings, on the Character screen (K)",
  "goi": {
   "chan_dung.zip": [
-   3741520,
-   "3dba632458ab9e00006571c14227e4119c4dedde385990a22ef2cd6654e1b3e8"
+   8308549,
+   "77af83d032499b6759fadc95a50422e59f3d4addac50ca0d9df6b7eba471f6e9"
   ],
   "chan_dung-dien_thoai.zip": [
-   3739955,
-   "6dbcde10460e86a1e1e6a0443273bb5398b3e0eba92b5c14a71ed4c86cfbb1c8"
+   8306983,
+   "78cec1b44246bc7bc2d5ef2189f71e39bce54981418c71dc9b445dfd6b6c80ef"
   ]
  }
 }

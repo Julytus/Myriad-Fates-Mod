@@ -10,7 +10,7 @@ A visual mod for *Myriad Fates* (Vạn Kiếp Tu Tiên), tested on version 0.3.6
 - **Places** turns the panel for towns, sects, wild places and secret realms into a painted view with buildings to click.
 - **Spirit Beasts** redraws 41 spirit beasts that have taken human form, with animation.
 
-The mod changes only the art and the interface. Stats, combat strength, cultivation and event outcomes stay the same as in the base game. The one exception is Rare prodigies, which adds a few rare NPCs to the world and can be turned off in the options.
+The mod changes only the art and the interface. Stats, combat strength, cultivation and event outcomes stay the same as in the base game. The one exception is Rare prodigies, which adds a few rare NPCs to the world and can be turned off in the mod's Settings.
 
 ![Combat](anh/tran_dau.jpg)
 
@@ -18,8 +18,8 @@ The mod changes only the art and the interface. Stats, combat strength, cultivat
 
 | File | For | Version |
 |---|---|---|
-| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Desktop, all five parts | 1.2.22 |
-| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Phone, all five parts | 1.2.22 |
+| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Desktop, all five parts | 1.2.23 |
+| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Phone, all five parts | 1.2.23 |
 
 **Bug reports and feedback:** [the mod's post on Discord](https://discord.com/channels/1558849526528221196/1585255954893512775).
 
@@ -51,7 +51,7 @@ The screenshots show the game in Vietnamese. The mod also has English text, see 
 
 ### True to who they are
 
-- Outfits follow sect, trade and realm. Older people look older: past 70% of their lifespan most people start to grey, and from 85% their hair turns white, with beards on men. Those with a frozen face stay young. Turn it off under **Faces grow old** in the options (from 1.1.15).
+- Outfits follow sect, trade and realm. Older people look older: past 70% of their lifespan most people start to grey, and from 85% their hair turns white, with beards on men. Those with a frozen face stay young. Turn it off under **Faces grow old** in the mod's Settings (from 1.1.15).
 - Monks and nuns have no hair, including warrior monks you fight. People of the beast tribes carry the marks of their tribe: wolf ears, jiao horns, snake scales, a spider mark and so on.
 - Children under 16 keep the original art.
 
@@ -73,7 +73,7 @@ The screenshots show the game in Vietnamese. The mod also has English text, see 
 - Prodigies get a gold cloud frame and geniuses get a jade one. Other ranks have no frame.
 - A frame appears only after you have used **Probe roots** on that person, so the mod never reveals what the game still hides.
 - A framed person no longer has the colored relationship border, but the Close Friend, Mortal Enemy and other labels stay. You will see the frame on the row of people in each place and on the relations screen; on person cards it is a glow behind the figure.
-- To hide the frames, turn off **Talent frames** in the mod's options.
+- To hide the frames, turn off **Talent frames** in the mod's Settings.
 
 ### New interface
 
@@ -81,9 +81,17 @@ The **character corner on the map** sits at the bottom left and has a portrait r
 
 ![Character corner on the map](anh/goc_ban_do.jpg)
 
-**Portrait on the map:** the marker showing where you stand is your character's face in a red frame instead of the red seal. It follows any change you make in Character Appearance. You can turn it off with **Portrait on the map** in the mod's options.
+**Portrait on the map:** the marker showing where you stand is your character's face in a red frame instead of the red seal. It follows any change you make in Character Appearance. You can turn it off with **Portrait on the map** in the mod's Settings.
 
 ![Portrait on the map](anh/mat_ban_do.jpg)
+
+**Repainted world map** (since 1.2.23): pick **Guigu ink** (pale ink landscape, the default), **Hand-painted** (rich colour) or the game's original in Settings. Each kind of place has its own picture; the coloured rim under it shows the danger: green, yellow, red, purple. Only the map you pick is downloaded.
+
+![World map in Guigu ink](anh/ban_do_quy_coc.jpg)
+
+**Secret realm maps:** with Guigu ink, the mountains, trees and landmarks of secret realms are repainted too. Hand-painted keeps the game's own realm maps.
+
+![Secret realm map](anh/bi_canh.jpg)
 
 The **Character screen** is a paper scroll with a large figure that blinks and moves gently. Click the magnifying glass to see the full figure. On displays of 1400×800 and up there is also a stat chart.
 
@@ -130,7 +138,7 @@ Open it from **Character (K) → Appearance**. It changes only the character you
 
 Use a finished character instead of building one. You get 24 by default: 16 female and 8 male.
 
-For all 166 (53 female, 59 male, 31 beastfolk and 23 beasts), turn on **Extra full art** in the mod's options and reload the game. Turning it off deletes those pictures from your device, but the one you are using stays (from 1.2.7).
+For all 166 (53 female, 59 male, 31 beastfolk and 23 beasts), turn on **Extra full art** in the mod's Settings and reload the game. Turning it off deletes those pictures from your device, but the one you are using stays (from 1.2.7).
 
 ![Full art](anh/hinh_tron.jpg)
 
@@ -172,7 +180,7 @@ Phones and windows smaller than 800×560 keep the original panel, with picture t
 
 41 spirit beasts have new art once they take human form. They breathe and blink, and their hair and robes move in the wind: 4 foxes, 5 Golden Crows, 5 White-Striped Tigers, the Koi, the Blue-Scaled Snake, the Silver-Antlered Deer, the Green Jade Spirit Snake, the Jade Rabbit, the Cloud-Soaring Crane, the White Crane Spirit, the Night Shadow Owl, the Azure Bird, 4 spirit cats, the Dark-Winged Bat, the Red Flame Hound, the Green-Horned Ox, the Bai Ze, the Red-Crowned Crane, the Silver Moon Wolf, the Blue-Scaled Flood Dragon, the Violet Lightning Monkey, the Moon Shadow Wolf, the Nine-Marsh Crane, the Iron-Eating Beast, the Gold-Swallowing Rat Lord, the Azure Ox and the Three-Treasure Marten. Beasts that have not taken human form keep the game's own art.
 
-Turn off **Spirit beasts** in the options and the mod deletes these pictures and goes back to the original art.
+Turn off **Spirit beasts** in the mod's Settings and the mod deletes these pictures and goes back to the original art.
 
 The **spirit beast screen** is now a paper scroll like the Character screen. Beasts in human form get a large figure on the left; click it to view it full screen. Other beasts keep the small picture.
 
@@ -180,19 +188,19 @@ The **spirit beast screen** is now a paper scroll like the Character screen. Bea
 
 ## Guigu-style panels
 
-The game's panels (events, shops, auctions, the Bounty Board, relations, combat, confirmations and so on) get an ink frame with gold trim, titles on a brush stroke, and dark buttons with gold text, on phones too. The menu bar, hint cards, the Enter town box, tabs and secondary buttons share the same look. The paper background and the text inside stay as in the base game. To go back, turn off **Guigu-style panels** in the mod's options.
+The game's panels (events, shops, auctions, the Bounty Board, relations, combat, confirmations and so on) get an ink frame with gold trim, titles on a brush stroke, and dark buttons with gold text, on phones too. The menu bar, hint cards, the Enter town box, tabs and secondary buttons share the same look. The paper background and the text inside stay as in the base game. To go back, turn off **Guigu-style panels** in the mod's Settings.
 
-**Changing the frame (from 1.1.12):** under **Frame style** in the mod's options, pick ink and gold or one of six frames from *Tale of Immortal*: golden clouds, bronze, moss brocade, silver lines, wood, brushed ink. Panel frames, main buttons, the menu bar, the Mods screen and the inside of the Character scroll (Connections, Journal, bag) change together; reload the game afterwards.
+**Changing the frame (from 1.1.12):** under **Frame style** in the mod's Settings, pick ink and gold or one of six frames from *Tale of Immortal*: golden clouds, bronze, moss brocade, silver lines, wood, brushed ink. Panel frames, main buttons, the menu bar, the Mods screen and the inside of the Character scroll (Connections, Journal, bag) change together; reload the game afterwards.
 
 ![Six frame styles](anh/kieu_vien.jpg)
 
 ![Shop](anh/bang_cua_tiem.jpg)
 
 - **Accept and guide me:** on the Bounty Board, one button accepts the job, closes the board and opens the map with directions to the job. Escort jobs still ask you to confirm first. The original Accept button is still there.
-- **Rare prodigies (from 1.2.11):** each time you reach a new place there is a 2% chance to meet an NPC who wears a full-art picture, at least 15 in-game years apart. They are all prodigies, Core Formation or higher and never below your own realm. Each picture belongs to one NPC per life; Song Nguyet's pictures, Sun Puppet, Phong Lý Hi (immortal) and the Extra full art pack never appear. This is the only part that adds people to the world; you can turn it off in the options, and it needs Full art on.
-- **Guigu-style player UI (from 1.2.19):** turn this option off to use the game's own player card, Character screen and Connections screen. Faces, full art and animated fighters stay, and the Appearance button sits next to the close button on the Character screen; the Journal tab and the large portrait are only available when it is on.
-- **Guigu-style battle (from 1.2.11):** turn this option off to use the game's own battle screen; characters stay animated.
-- **Right-click to go back:** right-click closes the open panel, like the Esc key. It does nothing in combat, auctions and one-time events, so you cannot leave those by accident. You can turn it off in the options.
+- **Rare prodigies (from 1.2.11):** each time you reach a new place there is a 2% chance to meet an NPC who wears a full-art picture, at least 15 in-game years apart. They are all prodigies, Core Formation or higher and never below your own realm. Each picture belongs to one NPC per life; Song Nguyet's pictures, Sun Puppet, Phong Lý Hi (immortal) and the Extra full art pack never appear. This is the only part that adds people to the world; you can turn it off in the mod's Settings, and it needs Full art on.
+- **Guigu-style player UI (from 1.2.19):** turn this off to use the game's own player card, Character screen and Connections screen. Faces, full art and animated fighters stay, and the Appearance button sits next to the close button on the Character screen; the Journal tab and the large portrait are only available when it is on.
+- **Guigu-style battle (from 1.2.11):** turn this off to use the game's own battle screen; characters stay animated.
+- **Right-click to go back:** right-click closes the open panel, like the Esc key. It does nothing in combat, auctions and one-time events, so you cannot leave those by accident. You can turn it off in the mod's Settings.
 
 ![Bounty Board](anh/bang_treo_thuong.jpg)
 
@@ -252,7 +260,7 @@ To update by hand, open **Mods**, click the mod and choose **Check for update**,
 
 **Automatic updates (from version 1.1.11):** each time the game starts, the mod looks in this repository for a new version. If there is one, it downloads it, verifies its checksum, installs it, and shows a small card when done. The new version runs the next time you open the game, or right away if you press **Reload now**. Nothing is sent. This only works if you installed the mod from a link above; if you installed from a file, the mod only shows a reminder card with an **Open Mods** button.
 
-Turn it off with **Automatic updates** in the mod options, and the mod will only remind you. To stop the reminder as well, turn off **Update reminder**.
+Turn it off with **Automatic updates** in the mod's Settings, and the mod will only remind you. To stop the reminder as well, turn off **Update reminder**.
 
 ### Install from a file
 
@@ -267,7 +275,7 @@ You still need to be online the first time so the art can download.
 2. Remove the separate Character Appearance, Full Art and Places mods, since this one includes them. The game reminds you if you miss one.
 3. On desktop, if the game's `mods` folder still has older copies of `chan_dung`, `tao_hinh`, `hinh_tron` or `dia_diem`, delete them, or the game will use those instead.
 
-The four separate mods are no longer published, so "Check for update" on the old Character Appearance, Full Art and Places mods will fail. If you only want some of the parts, install this mod and turn off Full Art or Places in its options.
+The four separate mods are no longer published, so "Check for update" on the old Character Appearance, Full Art and Places mods will fail. If you only want some of the parts, install this mod and turn off Full Art or Places in its Settings.
 
 ### Notes
 
@@ -275,7 +283,7 @@ iPhones need iOS 16.4 or later. Do not use a private browsing window, because Sa
 
 If the connection drops, press **Try again** on the download bar and the mod fetches only what is missing.
 
-To turn off Full Art, Extra full art, Spirit Beasts, Places, right-click to go back, the Guigu-style panels, the talent frames, the portrait on the map, automatic updates or the update reminder, open the mod's options in the Mods screen.
+To turn off Full Art, Extra full art, Spirit Beasts, Places, right-click to go back, the Guigu-style panels, the talent frames, the portrait on the map, automatic updates or the update reminder, press **Settings** on the Character screen (K), or **Open settings** under this mod on the Mods screen.
 
 This mod works alongside mods that recolor the interface, such as Thiên Hạ Họa Cảnh: its own screens keep their look, and the game's original panels follow the other mod.
 
@@ -285,8 +293,8 @@ All art goes back to the game's original, and your saves still work.
 
 The downloaded pictures are stored separately (131 MB on desktop, 82 MB on phones, not counting Extra full art), so clean up first (from 1.1.16):
 
-1. In the mod's options, turn on **Delete pictures**, then reload the game.
-2. When the game says the pictures have been deleted, remove the mod on the Mods screen.
+1. Open the mod's Settings, go to **Storage** and press **Delete all**.
+2. When it finishes, remove the mod on the Mods screen.
 
 ## Known limits
 
@@ -301,6 +309,7 @@ The downloaded pictures are stored separately (131 MB on desktop, 82 MB on phone
 
 **Guigu Visuals (merged mod)**
 
+- **1.2.23:** repainted world map in two styles, Guigu ink and Hand-painted, with a picture for each kind of place and a coloured rim that shows its danger. With Guigu ink, the mountains, trees and landmarks of secret realms are repainted too. All options moved to the Settings panel (Character screen, K key), with previews, storage cleanup and a Support page. This update downloads the map background you use.
 - **1.2.22:** updated for game 0.3.7e. With the game's Dark background, text in the Character and Spirit Beasts screens and in every frame style is readable, and the portrait on phones is no longer washed out. The accept-and-guide button no longer disappears when you reload with the bounty board open. Small windows: long tips no longer crowd out buildings. No extra art to download.
 - **1.2.21:** 4 new veils for women that sway in the wind, with their own slot in Character Appearance, and 3 new women's hairstyles. Women you first meet from this version on may wear them, most often in assassin sects and the Joyous Union sect; people you already know keep their look. Every physique's meridian grid now fills the panel: Sword Bones and several others are no longer shrunk, one that needed scrolling now fits, and the seated figure lines up with the dantian. This update downloads a few MB of new art.
 - **1.2.20:** all male and female hair redrawn, 248 pieces, with clean lines that match the redrawn faces and outfits; wolf ears, horns, hairpins and shaved heads are redrawn too. Everyone keeps their own hairstyle. This update downloads the changed art again: about 30 MB on desktop. The desktop-style UI (character card, scroll screens, place scenes) now starts at 800×560 instead of 1100×620, so unfolded foldables held in landscape (Galaxy Z Fold) and tablets get it too; the Appearance screen keeps its large, touch-friendly buttons at these sizes.

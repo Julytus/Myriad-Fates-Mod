@@ -10,7 +10,7 @@ Mod hình ảnh cho *Vạn Kiếp Tu Tiên* (Myriad Fates), thử trên bản 0.
 - **Địa điểm** đổi bảng hiện ra khi vào thành trấn, tông môn, núi rừng, bí cảnh thành tranh có nhà cửa để bấm vào.
 - **Linh thú** vẽ lại 41 linh thú đã hóa hình người, biết cử động.
 
-Mod chỉ thay đổi hình ảnh và giao diện. Chỉ số, sức chiến đấu, tu luyện và kết quả sự kiện giữ nguyên như game gốc. Riêng mục Thiên kiêu kỳ ngộ có thêm vài NPC hiếm vào thế giới, tắt được trong tùy chọn.
+Mod chỉ thay đổi hình ảnh và giao diện. Chỉ số, sức chiến đấu, tu luyện và kết quả sự kiện giữ nguyên như game gốc. Riêng mục Thiên kiêu kỳ ngộ có thêm vài NPC hiếm vào thế giới, tắt được trong bảng Cài đặt.
 
 ![Màn trận](anh/tran_dau.jpg)
 
@@ -18,8 +18,8 @@ Mod chỉ thay đổi hình ảnh và giao diện. Chỉ số, sức chiến đ�
 
 | Tệp | Dùng cho | Bản |
 |---|---|---|
-| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Máy tính, đủ năm phần | 1.2.22 |
-| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Điện thoại, đủ năm phần | 1.2.22 |
+| [`chan_dung.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung.zip) | Máy tính, đủ năm phần | 1.2.23 |
+| [`chan_dung-dien_thoai.zip`](https://raw.githubusercontent.com/Julytus/Myriad-Fates-Mod/chan-dung-tao-hinh/chan_dung-dien_thoai.zip) | Điện thoại, đủ năm phần | 1.2.23 |
 
 **Báo lỗi, góp ý:** [bài viết về mod trên Discord](https://discord.com/channels/1558849526528221196/1585255954893512775).
 
@@ -49,7 +49,7 @@ Tệp cài chỉ khoảng 3 MB. Lần đầu bật, mod tải thêm hình rồi 
 
 ### Đúng với thân phận
 
-- Trang phục theo môn phái, nghề và cảnh giới. Người lớn tuổi có nét già: qua 70% thọ nguyên, phần lớn mọi người điểm bạc, từ 85% thì bạc hẳn, nam có thêm râu. Ai dùng Định Nhan Đan hay trẻ mãi tự nhiên thì không già. Tắt được ở mục **Dung nhan già đi** trong tùy chọn (từ bản 1.1.15).
+- Trang phục theo môn phái, nghề và cảnh giới. Người lớn tuổi có nét già: qua 70% thọ nguyên, phần lớn mọi người điểm bạc, từ 85% thì bạc hẳn, nam có thêm râu. Ai dùng Định Nhan Đan hay trẻ mãi tự nhiên thì không già. Tắt được ở mục **Dung nhan già đi** trong bảng Cài đặt (từ bản 1.1.15).
 - Tăng ni không có tóc, kể cả võ tăng gặp trong trận. Người yêu tộc mang dấu của tộc mình: tai sói, sừng giao, vảy rắn, dấu nhện...
 - Trẻ dưới 16 tuổi giữ tranh gốc.
 
@@ -71,7 +71,7 @@ Tệp cài chỉ khoảng 3 MB. Lần đầu bật, mod tải thêm hình rồi 
 - Thiên kiêu có khung mây vàng, thiên tài có khung ngọc. Các bậc khác không có khung.
 - Chỉ hiện sau khi bạn đã **Dò căn cốt** người đó, nên mod không làm lộ điều game còn giấu.
 - Người có khung thì không còn viền màu quan hệ, nhãn chữ Bằng hữu, Tử thù vẫn giữ. Thấy ở hàng người trong mỗi nơi và ở Nhân mạch; trong thẻ người là quầng sáng sau lưng.
-- Không thích thì tắt **Khung phẩm chất** trong tùy chọn của mod.
+- Không thích thì tắt **Khung phẩm chất** trong bảng Cài đặt của mod.
 
 ### Giao diện mới
 
@@ -79,9 +79,17 @@ Tệp cài chỉ khoảng 3 MB. Lần đầu bật, mod tải thêm hình rồi 
 
 ![Góc nhân vật trên bản đồ](anh/goc_ban_do.jpg)
 
-**Khuôn mặt trên bản đồ:** dấu chỗ bạn đứng là khuôn mặt nhân vật trong khung son, thay cho ấn đỏ. Đổi hình ở màn Tạo hình thì dấu đổi theo. Tắt được ở mục **Khuôn mặt trên bản đồ** trong tùy chọn của mod.
+**Khuôn mặt trên bản đồ:** dấu chỗ bạn đứng là khuôn mặt nhân vật trong khung son, thay cho ấn đỏ. Đổi hình ở màn Tạo hình thì dấu đổi theo. Tắt được ở mục **Khuôn mặt trên bản đồ** trong bảng Cài đặt của mod.
 
 ![Khuôn mặt trên bản đồ](anh/mat_ban_do.jpg)
+
+**Bản đồ thế giới vẽ lại** (từ bản 1.2.23): chọn nền **Quỷ Cốc** (sơn thủy mực nhạt, mặc định), **Vẽ tay** (màu tươi) hoặc bản gốc của game trong bảng Cài đặt. Mỗi loại nơi có một hình riêng; viền màu dưới chân hình là mức nguy hiểm: xanh, vàng, đỏ, tím. Mỗi máy chỉ tải nền đang chọn.
+
+![Bản đồ thế giới nền Quỷ Cốc](anh/ban_do_quy_coc.jpg)
+
+**Bản đồ bí cảnh:** ở nền Quỷ Cốc, các bí cảnh cũng được vẽ lại núi, cây và cảnh lớn. Nền Vẽ tay giữ bí cảnh gốc của game.
+
+![Bản đồ bí cảnh Hàn Băng Động](anh/bi_canh.jpg)
 
 **Màn Nhân vật** dạng cuộn giấy, hình lớn chớp mắt và cử động nhẹ. Bấm kính lúp để xem trọn hình. Màn hình từ 1400×800 trở lên có thêm đa giác chỉ số.
 
@@ -128,7 +136,7 @@ Mở ở **Nhân vật (phím K) → Tạo hình**. Chỉ đổi hình của nh�
 
 Dùng nguyên một hình có sẵn thay vì ghép. Mặc định có 24 hình: 16 nữ, 8 nam.
 
-Muốn đủ 166 hình (53 nữ, 59 nam, 31 người thú, 23 thú) thì bật **Hình trọn bổ sung** trong tùy chọn của mod rồi tải lại game. Tắt đi thì mod xóa phần này khỏi máy, hình bạn đang dùng vẫn giữ (từ bản 1.2.7).
+Muốn đủ 166 hình (53 nữ, 59 nam, 31 người thú, 23 thú) thì bật **Hình trọn bổ sung** trong bảng Cài đặt của mod rồi tải lại game. Tắt đi thì mod xóa phần này khỏi máy, hình bạn đang dùng vẫn giữ (từ bản 1.2.7).
 
 ![Hình vẽ trọn](anh/hinh_tron.jpg)
 
@@ -170,7 +178,7 @@ Trên điện thoại và cửa sổ nhỏ hơn 800×560, bảng gốc được 
 
 41 linh thú khi đã hóa hình người có tranh mới, biết thở, chớp mắt, tóc áo bay theo gió: 4 hồ ly, 5 Kim Ô, 5 Bạch Văn Hổ, Cẩm Lý, Thanh Lân Xà, Ngân Giác Lộc, Thanh Ngọc Linh Xà, Ngọc Thỏ, Lăng Vân Hạc, Bạch Hạc Linh, Dạ Ảnh Kiêu, Thanh Điểu, 4 linh miêu (Lục Mệnh, Tam Mệnh, Cửu Mệnh, Mặc Ngọc), Huyền Dực Bức, Xích Diễm Cẩu, Thanh Giác Ngưu, Bạch Trạch, Đan Đỉnh Hạc, Ngân Nguyệt Lang, Thanh Lân Giao, Tử Điện Hầu, Nguyệt Ảnh Lang, Cửu Cao Tiên Hạc, Thực Thiết Thú, Thôn Kim Thử Tôn, Thanh Ngưu và Tam Bảo Điêu. Linh thú chưa hóa hình giữ tranh gốc của game.
 
-Tắt mục **Linh thú hóa hình** trong tùy chọn thì mod xóa phần hình này khỏi máy và dùng lại tranh gốc.
+Tắt mục **Linh thú hóa hình** trong bảng Cài đặt thì mod xóa phần hình này khỏi máy và dùng lại tranh gốc.
 
 Màn **Ngự linh** cũng là cuộn giấy như màn Nhân vật. Con đã hóa hình người đứng hình lớn bên trái, bấm vào hình để xem cả màn; con chưa hóa hình giữ hình nhỏ.
 
@@ -178,19 +186,19 @@ Màn **Ngự linh** cũng là cuộn giấy như màn Nhân vật. Con đã hóa
 
 ## Khung bảng Quỷ Cốc
 
-Các bảng của game (sự kiện, cửa tiệm, đấu giá, bảng treo thưởng, nhân mạch, trận, hộp hỏi lại...) có viền mực chỉ vàng, tựa đề trên nét mực và nút mực chữ vàng, có trên cả điện thoại. Thanh menu, thẻ gợi ý, ô Vào trấn, các tab và nút phụ cũng cùng một kiểu. Nền giấy và chữ bên trong giữ như game gốc. Không thích thì tắt **Khung bảng Quỷ Cốc** trong tùy chọn của mod.
+Các bảng của game (sự kiện, cửa tiệm, đấu giá, bảng treo thưởng, nhân mạch, trận, hộp hỏi lại...) có viền mực chỉ vàng, tựa đề trên nét mực và nút mực chữ vàng, có trên cả điện thoại. Thanh menu, thẻ gợi ý, ô Vào trấn, các tab và nút phụ cũng cùng một kiểu. Nền giấy và chữ bên trong giữ như game gốc. Không thích thì tắt **Khung bảng Quỷ Cốc** trong bảng Cài đặt của mod.
 
-**Đổi kiểu khung (từ bản 1.1.12):** ở mục **Kiểu khung** trong tùy chọn của mod, chọn mực vàng hoặc một trong sáu khung lấy từ Quỷ Cốc Bát Hoang: gấm mây vàng, khung đồng, gấm rêu, ngân tuyến, khung gỗ, mực loang. Viền bảng, nút chính, thanh menu, màn Mods và ruột cuộn giấy Nhân vật (Nhân mạch, Kinh lịch, túi đồ) đổi cùng nhau; đổi xong thì tải lại game.
+**Đổi kiểu khung (từ bản 1.1.12):** ở mục **Kiểu khung** trong bảng Cài đặt của mod, chọn mực vàng hoặc một trong sáu khung lấy từ Quỷ Cốc Bát Hoang: gấm mây vàng, khung đồng, gấm rêu, ngân tuyến, khung gỗ, mực loang. Viền bảng, nút chính, thanh menu, màn Mods và ruột cuộn giấy Nhân vật (Nhân mạch, Kinh lịch, túi đồ) đổi cùng nhau; đổi xong thì tải lại game.
 
 ![Sáu kiểu viền](anh/kieu_vien.jpg)
 
 ![Cửa tiệm](anh/bang_cua_tiem.jpg)
 
 - **Nhận và chỉ đường:** trên bảng treo thưởng, bấm một nút là nhận việc, đóng bảng và ra bản đồ với chỉ đường tới nơi làm việc. Việc hộ tống vẫn hỏi lại trước khi nhận. Nút Nhận cũ vẫn còn.
-- **Thiên kiêu kỳ ngộ (từ bản 1.2.11):** mỗi lần tới một nơi mới có 2% gặp một NPC mang hình trọn, cách nhau ít nhất 15 năm trong game. Họ đều là thiên kiêu, từ Kim Đan trở lên và không thấp hơn cảnh giới của bạn. Mỗi hình chỉ một người mang trong cả kiếp; hình của mod Song Nguyệt, Thiên Nhật Khôi Lỗi, Phong Lý Hi (tiên) và gói Hình trọn bổ sung không xuất hiện. Đây là phần duy nhất thêm người vào thế giới; tắt được trong tùy chọn, cần bật Hình trọn.
-- **Giao diện nhân vật Quỷ Cốc (từ bản 1.2.19):** tắt mục này trong tùy chọn thì thẻ nhân vật, màn Nhân vật và Nhân mạch dùng giao diện gốc của game. Khuôn mặt, hình trọn và người cử động trong trận vẫn giữ, nút Tạo hình nằm cạnh nút đóng của màn Nhân vật; mục Kinh lịch và hình lớn chỉ có khi bật.
-- **Màn trận Quỷ Cốc (từ bản 1.2.11):** tắt mục này trong tùy chọn thì trận đấu dùng giao diện gốc của game, nhân vật vẫn cử động.
-- **Chuột phải để lùi lại:** bấm chuột phải để đóng bảng đang mở, như phím Esc. Trong trận, phiên đấu giá và sự kiện chỉ gặp một lần thì chuột phải không làm gì, để khỏi lỡ tay. Tắt được trong tùy chọn.
+- **Thiên kiêu kỳ ngộ (từ bản 1.2.11):** mỗi lần tới một nơi mới có 2% gặp một NPC mang hình trọn, cách nhau ít nhất 15 năm trong game. Họ đều là thiên kiêu, từ Kim Đan trở lên và không thấp hơn cảnh giới của bạn. Mỗi hình chỉ một người mang trong cả kiếp; hình của mod Song Nguyệt, Thiên Nhật Khôi Lỗi, Phong Lý Hi (tiên) và gói Hình trọn bổ sung không xuất hiện. Đây là phần duy nhất thêm người vào thế giới; tắt được trong bảng Cài đặt, cần bật Hình trọn.
+- **Giao diện nhân vật Quỷ Cốc (từ bản 1.2.19):** tắt mục này trong bảng Cài đặt thì thẻ nhân vật, màn Nhân vật và Nhân mạch dùng giao diện gốc của game. Khuôn mặt, hình trọn và người cử động trong trận vẫn giữ, nút Tạo hình nằm cạnh nút đóng của màn Nhân vật; mục Kinh lịch và hình lớn chỉ có khi bật.
+- **Màn trận Quỷ Cốc (từ bản 1.2.11):** tắt mục này trong bảng Cài đặt thì trận đấu dùng giao diện gốc của game, nhân vật vẫn cử động.
+- **Chuột phải để lùi lại:** bấm chuột phải để đóng bảng đang mở, như phím Esc. Trong trận, phiên đấu giá và sự kiện chỉ gặp một lần thì chuột phải không làm gì, để khỏi lỡ tay. Tắt được trong bảng Cài đặt.
 
 ![Bảng treo thưởng](anh/bang_treo_thuong.jpg)
 
@@ -250,7 +258,7 @@ Cập nhật bằng tay: vào **Mods**, bấm vào mod rồi bấm **Kiểm bả
 
 **Tự cập nhật (từ bản 1.1.11):** mỗi lần mở game, mod xem trên kho này có bản mới không. Có thì mod tự tải về, đối chiếu mã kiểm rồi cài, và hiện một thẻ nhỏ báo đã xong. Bản mới chạy từ lần mở game sau, hoặc ngay khi bấm **Tải lại ngay**. Mod không gửi gì đi. Phần này chỉ dùng được khi cài mod bằng link ở trên; cài bằng tệp thì mod chỉ hiện thẻ nhắc với nút **Mở Mods**.
 
-Tắt được ở mục **Tự cập nhật** trong tùy chọn của mod, khi đó mod chỉ nhắc. Không muốn cả lời nhắc thì tắt thêm mục **Nhắc khi có bản mới**.
+Tắt được ở mục **Tự cập nhật** trong bảng Cài đặt của mod, khi đó mod chỉ nhắc. Không muốn cả lời nhắc thì tắt thêm mục **Nhắc khi có bản mới**.
 
 ### Cài bằng tệp
 
@@ -265,7 +273,7 @@ Cài bằng tệp thì lần đầu vẫn cần mạng để tải hình.
 2. Gỡ ba mod lẻ Tạo hình, Hình trọn và Địa điểm, vì mod này đã có đủ. Còn quên mod nào thì game sẽ nhắc.
 3. Trên máy tính, nếu trong thư mục `mods` của game còn `chan_dung`, `tao_hinh`, `hinh_tron` hoặc `dia_diem` bản cũ thì xóa đi, không thì game dùng bản trong thư mục.
 
-Bốn mod lẻ không còn phát hành riêng, "Kiểm bản mới" của ba mod Tạo hình, Hình trọn và Địa điểm cũ sẽ báo lỗi. Chỉ muốn dùng một phần thì cài mod này rồi tắt Hình trọn hoặc Địa điểm trong tùy chọn.
+Bốn mod lẻ không còn phát hành riêng, "Kiểm bản mới" của ba mod Tạo hình, Hình trọn và Địa điểm cũ sẽ báo lỗi. Chỉ muốn dùng một phần thì cài mod này rồi tắt Hình trọn hoặc Địa điểm trong bảng Cài đặt.
 
 ### Lưu ý
 
@@ -273,7 +281,7 @@ Trên iPhone cần iOS 16.4 trở lên và đừng mở game trong cửa sổ �
 
 Nếu mạng rớt giữa chừng, bấm **Thử lại** trên thanh báo, mod tải tiếp phần còn thiếu.
 
-Muốn tắt riêng Hình trọn, Hình trọn bổ sung, Linh thú, Địa điểm, chuột phải để lùi, khung bảng Quỷ Cốc, khung phẩm chất, khuôn mặt trên bản đồ, tự cập nhật hoặc nhắc cập nhật thì vào tùy chọn của mod trong màn Mods.
+Muốn tắt riêng Hình trọn, Hình trọn bổ sung, Linh thú, Địa điểm, chuột phải để lùi, khung bảng Quỷ Cốc, khung phẩm chất, khuôn mặt trên bản đồ, tự cập nhật hoặc nhắc cập nhật thì bấm **Cài đặt** ở màn Nhân vật (phím K), hoặc **Mở Cài đặt** ở mod này trong màn Mods.
 
 Dùng chung được với mod đổi màu giao diện như Thiên Hạ Họa Cảnh: các màn riêng của mod này giữ kiểu của mình, bảng gốc của game thì theo mod kia.
 
@@ -283,8 +291,8 @@ Gỡ mod thì mọi hình trở về tranh gốc của game, save vẫn chơi đ
 
 Hình đã tải nằm riêng trong máy (131 MB trên máy tính, 82 MB trên điện thoại, chưa kể Hình trọn bổ sung), nên dọn trước khi gỡ (từ bản 1.1.16):
 
-1. Trong tùy chọn của mod, bật **Xóa kho hình** rồi tải lại game.
-2. Khi game báo đã xóa kho hình, gỡ mod trong màn Mods.
+1. Mở bảng Cài đặt của mod, vào **Dung lượng**, bấm **Xóa hết**.
+2. Xóa xong thì gỡ mod trong màn Mods.
 
 ## Giới hạn đã biết
 
@@ -299,6 +307,7 @@ Hình đã tải nằm riêng trong máy (131 MB trên máy tính, 82 MB trên �
 
 **Quỷ Cốc Dị Dung (bản gộp)**
 
+- **1.2.23:** bản đồ thế giới vẽ lại với hai nền Quỷ Cốc và Vẽ tay, mỗi loại nơi một hình, viền màu dưới chân hình báo mức nguy hiểm. Ở nền Quỷ Cốc, bản đồ các bí cảnh cũng vẽ lại núi, cây và cảnh lớn. Mọi tùy chọn dời vào bảng Cài đặt (màn Nhân vật, phím K), có hình xem trước, chỗ dọn dung lượng và trang Ủng hộ. Lần cập nhật này tải thêm hình nền bản đồ đang chọn.
 - **1.2.22:** hợp với game 0.3.7e. Khi chọn nền Tối của game, chữ trong màn Nhân vật, Ngự linh và mọi kiểu khung đọc rõ, mặt nhân vật trên điện thoại không còn bị cháy trắng. Nút Nhận và chỉ đường không còn mất khi tải lại game lúc đang mở bảng treo thưởng. Cửa sổ nhỏ: gợi ý dài không còn lấn chỗ nhà cửa. Không phải tải thêm hình.
 - **1.2.21:** thêm 4 mạng che mặt cho nữ, bay nhẹ theo gió, có ô riêng trong Tạo hình, và 3 bộ tóc nữ mới. Nữ tu gặp lần đầu từ bản này có thể mang chúng, nhiều nhất là phái ám sát và Hợp Hoan; người đã gặp giữ nguyên dung mạo. Lưới kinh mạch của mọi thể chất nay to hết khung: Kiếm cốt, Vạn Độc, Thiết cốt, Âm Hồn... hết bị thu nhỏ, Thú Tâm hết phải cuộn, bóng người ngồi đúng giữa đan điền. Lần cập nhật này tải thêm vài MB hình.
 - **1.2.20:** vẽ lại toàn bộ tóc nam nữ, 248 mảnh, nét rõ và hợp với khuôn mặt, trang phục đã vẽ lại; tai sói, sừng, trâm cài, đầu cạo cũng được vẽ lại. Kiểu tóc của từng người giữ nguyên. Lần cập nhật này tải lại phần hình có thay đổi: khoảng 30 MB trên máy tính. Giao diện như trên máy tính (thẻ nhân vật, cuộn giấy, tranh địa điểm) nay hiện từ cỡ 800×560 thay vì 1100×620, nên màn gập mở ra cầm ngang (Galaxy Z Fold) và máy tính bảng cũng dùng được; màn Tạo hình ở cỡ này vẫn giữ nút to, dễ chạm.
