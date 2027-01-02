@@ -1,15 +1,15 @@
 {
- "ban": "1.2.23",
- "vi": "Bản đồ thế giới vẽ lại: chọn nền Vẽ tay hoặc Quỷ Cốc, mỗi loại nơi một hình nổi khối; Viền màu dưới chân hình báo mức nguy hiểm; Mọi tùy chọn dời vào bảng Cài đặt: màn Nhân vật (K), nút Cài đặt",
- "en": "Repainted world map: Hand-painted or Guigu ink, with a 3D picture for each kind of place; The rim under each place shows its danger; All options now live in Settings, on the Character screen (K)",
+ "ban": "1.2.24",
+ "vi": "Chỉnh được độ đậm nhạt của bản đồ: màn Nhân vật (K), nút Cài đặt, mục Bản đồ; Kéo là đổi ngay, có cả bản đồ bí cảnh, không cần tải lại game",
+ "en": "Map strength slider: Character screen (K), Settings, Map tab; Changes show at once, in secret realms too, no reload needed",
  "goi": {
   "chan_dung.zip": [
-   8308549,
-   "77af83d032499b6759fadc95a50422e59f3d4addac50ca0d9df6b7eba471f6e9"
+   8310699,
+   "f4a48320c85c0987cb87abd1d85bb478600f2d27f27f8a16c094f8dbeea895b4"
   ],
   "chan_dung-dien_thoai.zip": [
-   8306983,
-   "78cec1b44246bc7bc2d5ef2189f71e39bce54981418c71dc9b445dfd6b6c80ef"
+   8309133,
+   "bab4c1c64191b6296620507aace962e42803bad003afee11c95a12a9f8fd6fe5"
   ]
  }
 }
